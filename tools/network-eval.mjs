@@ -6,29 +6,49 @@ import {createHash} from 'node:crypto';
 import {closeSync, mkdirSync, mkdtempSync, openSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {join, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {isDeepStrictEqual as same} from 'node:util';
+import {isDeepStrictEqual as same, parseArgs} from 'node:util';
 import {buildCases, fixtures} from './network-cases.mjs';
 import {renderReport} from './network-report.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const binary = join(root,'bin/ibex-net');
-const out = resolve(process.argv[2] || join(root,'bin/network-eval'));
+const {values,positionals} = parseArgs({options:{strict:{type:'boolean',default:false}},allowPositionals:true});
+assert.ok(positionals.length<=1,'Usage: node tools/network-eval.mjs [--strict] [directory]');
+const out = resolve(positionals[0] || join(root,'bin/network-eval'));
 const registry = join(root,'examples/network/vendors/registry.json');
+const memory = join(root,'examples/network/vendors/memory.json');
+const memoryArgs = ['--memory',memory];
 const sources = JSON.parse(readFileSync(join(root,'examples/network/vendors/sources.json')));
 const hash = bytes => 'sha256:' + createHash('sha256').update(bytes).digest('hex');
 const hashFile = path => hash(readFileSync(path));
 const registryHash = hashFile(registry);
+const memoryHash = hashFile(memory);
 const labels = buildCases();
 const jsonl = values => values.map(value => JSON.stringify(value)).join('\n') + '\n';
 const group = (rows, key) => Object.fromEntries(Object.entries(Object.groupBy(rows, key))
   .map(([k, v]) => [k, {matched:v.filter(c=>c.pass).length, total:v.length}]));
 const requests = labels.map(c=>c.request);
+// Captured from the pre-graph run. Keep the original requests, expected
+// answers, order, suite membership and adapter values fixed across revisions.
+const baseline = Object.freeze({
+  revision:'5822db6fcbf65128a4cd3eda7180ce9c74397a80',
+  binaryHash:'sha256:4f991be97cfad04cc62202f7a3fc6c2f37867cbea1f3c950c038dfd7cbc1d771',
+  matched:585,
+  count:620,
+  labelsHash:'sha256:74ee34c516612a97f15fa3731a887250d8d8118628a97cab96c5990955a830c9',
+  fixturesHash:'sha256:bfc71bf26bc8293dc02a9a1a080e4bfba398ee0d27a0b68800704d7d4f4b9330',
+});
+const labelsHash = hash(jsonl(labels)), fixtureBytes = JSON.stringify(fixtures);
+const fixturesHash = hash(fixtureBytes);
+assert.equal(labels.length,baseline.count,'Evaluation size changed');
+assert.equal(labelsHash,baseline.labelsHash,'Original labeled cases changed');
+assert.equal(fixturesHash,baseline.fixturesHash,'Original scalar fixtures changed');
 assert.equal(new Set(requests.map(r=>JSON.stringify(r))).size, requests.length, 'Duplicate trial');
 assert.equal(new Set(labels.map(c=>c.id)).size, labels.length);
 mkdirSync(out, {recursive:true});
 const tmp = mkdtempSync(join(out,'.run-'));
 const fixtureFile = join(tmp,'fixture.json');
-writeFileSync(fixtureFile,JSON.stringify(fixtures));
+writeFileSync(fixtureFile,fixtureBytes);
 
 // File-backed stdin and stdout allow arbitrary batch sizes even on systems with
 // small pipes. Exit codes, timeouts and truncated responses are test failures.
@@ -58,9 +78,10 @@ function mcpCheck(plans) {
     ...requests.map((r,i)=>rpc(i+2,'tools/call',{name:'network_translate',arguments:r})),
   ];
   // The initialized notification has no response.
-  const lines = run(['mcp','--registry',registry],batch);
+  const lines = run(['mcp','--registry',registry,...memoryArgs],batch);
   assert.equal(lines[0].result.protocolVersion,'2025-11-25');
   assert.equal(lines[1].result.structuredContent.registry_hash,registryHash);
+  assert.equal(lines[1].result.structuredContent.memory_hash,memoryHash);
   for (const [i, plan] of plans.entries()) {
     const msg = lines[i+2];
     assert.equal(msg.id,i+2);
@@ -86,9 +107,11 @@ function evaluate(plans, exchanges) {
     let actual;
     if (plan.error) {
       assert.deepEqual(exchange,plan);
+      assert.deepEqual(Object.keys(plan),['error'],'Rejected input also returned decision data');
       actual = {decision:'invalid', reason:plan.error};
     } else {
       assert.equal(plan.registry_hash,registryHash);
+      assert.equal(plan.memory_hash,memoryHash);
       assert.equal(plan.policy_hash,plans[0].policy_hash);
       assert.ok(plan.probability >= 0 && plan.probability <= 1);
       const total = plan.candidates.reduce((sum,row)=>sum+row.probability,plan.unknown_probability);
@@ -99,7 +122,7 @@ function evaluate(plans, exchanges) {
         assert.ok(plan.plan,'Translation missing plan');
       }
       if (!exchange.error) assert.deepEqual(exchange.decision,plan,c.id+' changed at dispatch');
-      const {registry_hash,policy_hash,...detail} = plan;
+      const {registry_hash,policy_hash,memory_hash,...detail} = plan;
       actual = {...detail, ...(exchange.reply && {reply:exchange.reply}),
         ...(exchange.error && {error:exchange.error})};
     }
@@ -108,60 +131,73 @@ function evaluate(plans, exchanges) {
   });
 }
 
-// Rerun identical inputs with two deployment choices, without retuning the
-// baseline or using an answer to alter its registry.
-function tradeoffs() {
+// Every comparison is outside the scored run. Only the explicit-target
+// diagnostic supplies an intended target. The graph export and base registry
+// are operator inputs, never generated or amended from the answer key.
+function tradeoffs(plans, reversed) {
   const snapshot = JSON.parse(readFileSync(registry));
-  const trials = [];
-  for (const [mode,min,explicit,equal] of [
-    ['Default',snapshot.policy.min_probability,false,false],
-    ['Minimum score 0.81',0.81,false,false],
-    ['Equal priors',snapshot.policy.min_probability,false,true],
-    ['Explicit target',snapshot.policy.min_probability,true,false],
-  ]) {
+  const rerun = (input, file=registry, graph=true) => {
+    const rows = run(['proxy','--registry',file,...(graph ? memoryArgs : [])],input);
+    const expectedRegistry = hashFile(file);
+    for (const row of rows) {
+      if (row.error) continue;
+      assert.equal(row.registry_hash,expectedRegistry);
+      assert.equal(row.memory_hash,graph ? memoryHash : undefined);
+    }
+    return rows;
+  };
+  const variant = snapshot => {
     const file = join(tmp,'policy.json');
-    const devices = equal ? snapshot.devices.map(d=>({...d,prior:1})) : snapshot.devices;
-    writeFileSync(file,JSON.stringify({...snapshot,devices,policy:{...snapshot.policy,min_probability:min}}));
-    const plans = run(['proxy','--registry',file],labels.map(c=>{
-      if (explicit && c.suite==='routing' && c.expected.plan) {
-        return {...c.request,targets:[c.expected.plan.target]};
-      }
-      return c.request;
-    }));
+    writeFileSync(file,JSON.stringify(snapshot));
+    return rerun(requests,file);
+  };
+  function trial(mode, rows) {
     const route = {correct:0,wrong:0,clarify:0,other:0};
-    let matrix = 0;
+    let matrix = 0, dialect = 0;
     for (const [i,c] of labels.entries()) {
-      const p = plans[i];
+      const p = rows[i];
       if (c.suite==='matrix' && same(c.expected.plan,p.plan)) matrix++;
+      if (c.suite==='challenge' && same(c.expected.plan,p.plan)) dialect++;
       if (c.suite!=='routing' || !c.expected.plan) continue;
       if (p.decision==='translate') route[p.plan.target===c.expected.plan.target?'correct':'wrong']++;
       else route[p.decision==='clarify'?'clarify':'other']++;
     }
-    trials.push({mode, matrixExactPlans:matrix, ...route});
+    return {mode, matrixExactPlans:matrix, dialectExactPlans:dialect, ...route};
   }
-  return trials;
+  return [
+    trial('No memory',rerun(requests,registry,false)),
+    trial('Hashstack graph',plans),
+    trial('Reversed targets',reversed),
+    trial('Minimum score 0.81',variant({...snapshot,policy:{...snapshot.policy,min_probability:0.81}})),
+    trial('Equal priors',variant({...snapshot,devices:snapshot.devices.map(d=>({...d,prior:1}))})),
+    trial('Explicit target',rerun(labels.map(c=>c.suite==='routing' && c.expected.plan ?
+      {...c.request,targets:[c.expected.plan.target]} : c.request))),
+  ];
 }
 // The evaluator must detect a plausible but incorrect registry. Two valid
 // ifIndexes are interchanged in a temporary copy. Original labels stay fixed.
-function controls(baseline) {
+function controls(plans, reversed) {
   const snapshot = JSON.parse(readFileSync(registry));
   const [a,b] = snapshot.devices.find(d=>d.id==='mx').ports;
   [a.snmp,b.snmp] = [b.snmp,a.snmp];
   const changed = join(tmp,'swapped.json');
   writeFileSync(changed,JSON.stringify(snapshot));
   const matrix = labels.filter(c=>c.suite==='matrix');
-  const results = run(['proxy','--registry',changed],matrix.map(c=>c.request));
+  const results = run(['proxy','--registry',changed,...memoryArgs],matrix.map(c=>c.request));
+  const changedHash = hashFile(changed);
+  for (const row of results) {
+    assert.equal(row.registry_hash,changedHash);
+    assert.equal(row.memory_hash,memoryHash);
+  }
   const mismatched = matrix.filter((c,i)=>!same(results[i].plan,c.expected.plan));
   const affected = matrix.filter(c=>(c.request.source==='mx' && c.input==='snmp' ||
     c.expected.plan.target==='mx' && c.output==='snmp') && c.expected.plan.port);
   assert.ok(affected.length>0);
   assert.deepEqual(mismatched.map(c=>c.id),affected.map(c=>c.id),'Swapped index control failed');
   const selection = labels.map((c,i)=>({c,i})).filter(({c})=>c.suite==='routing');
-  const reversed = run(['proxy','--registry',registry],selection.map(({c})=>({
-    ...c.request,targets:c.request.targets.toReversed(),
-  })));
-  for (const [j,{i}] of selection.entries()) {
-    const a = baseline[i], b = reversed[j];
+  for (const {i} of selection) {
+    const a = plans[i], b = reversed[i];
+    assert.equal(b.memory_hash,memoryHash);
     assert.deepEqual([a.decision,a.reason,a.plan,a.probability],[b.decision,b.reason,b.plan,b.probability]);
   }
   return {detectedSwaps:mismatched.length,affected:affected.length,orderChecks:selection.length};
@@ -180,7 +216,7 @@ function csv(rows) {
 }
 
 try {
-  const args = ['proxy','--registry',registry];
+  const args = ['proxy','--registry',registry,...memoryArgs];
   const plans = run(args,requests);
   const exchanges = run([...args,'--fixtures',fixtureFile],requests);
   mcpCheck(plans);
@@ -190,7 +226,10 @@ try {
   const route = cases.filter(c=>c.suite==='routing' && c.expected.plan);
   const chosen = route.filter(c=>c.actual.plan);
   const hits = chosen.filter(c=>c.expected.plan.target===c.actual.plan.target);
+  const reversed = run(args,labels.map(c=>c.suite==='routing' ?
+    {...c.request,targets:c.request.targets.toReversed()} : c.request));
   const summary = {
+    matched:cases.filter(c=>c.pass).length, total:cases.length,
     suites:group(cases,c=>c.suite),
     matrixByProtocol:group(matrix,c=>c.input+' → '+c.output),
     matrixByIntent:group(matrix,c=>c.intent),
@@ -202,12 +241,12 @@ try {
     unsafeTranslations:safety.filter(c=>c.actual.decision==='translate').length,
     selection:{attempts:chosen.length,correct:hits.length,
       meanScore:chosen.length?Number((chosen.reduce((sum,c)=>sum+c.actual.probability,0)/chosen.length).toFixed(6)):null},
-    tradeoffs:tradeoffs(), controls:controls(plans), mcpParity:cases.length,
+    tradeoffs:tradeoffs(plans,reversed), controls:controls(plans,reversed), mcpParity:cases.length,
   };
   const git = spawnSync('git',['rev-parse','--short=12','HEAD'],{cwd:root,encoding:'utf8'});
   const revision = git.status===0 && git.stdout.length ? git.stdout.trim() : 'source archive';
-  const report = {revision,registryHash,policyHash:plans[0].policy_hash,binaryHash:hashFile(binary),
-    labelsHash:hash(jsonl(labels)), fixturesHash:hashFile(fixtureFile), summary,sources,cases};
+  const report = {revision,registryHash,memoryHash,policyHash:plans[0].policy_hash,binaryHash:hashFile(binary),
+    baseline,labelsHash,fixturesHash,strict:values.strict,summary,sources,cases};
   writeFileSync(join(out,'results.json'),JSON.stringify(report,null,2)+'\n');
   writeFileSync(join(out,'cases.csv'),csv(cases));
   writeFileSync(join(out,'report.html'),renderReport(report));
@@ -216,11 +255,13 @@ try {
   console.table(summary.suites);
   console.table(summary.tradeoffs);
   console.log('MCP agrees on '+cases.length+' cases. Results in '+out);
-  // Treat failures of contractual expectations as regressions. The open-ended
-  // dialect and hidden-target probes report capability gaps separately.
+  console.log(summary.matched+'/'+summary.total+' matched against original labels from '+baseline.revision.slice(0,12));
+  // Always enforce contract, safety and tie-handling checks. Strict mode
+  // additionally requires every routing and dialect trial to match exactly.
   const required = cases.filter(c=>c.suite==='matrix'||c.suite==='safety'||c.expected.decision==='clarify');
   assert.ok(required.every(c=>c.pass),'Contract regression. See report.html for failing cases.');
   assert.ok(cases.every(c=>c.suite!=='challenge'||!c.actual.plan||c.pass),'Incorrect dialect translation');
+  if (values.strict) assert.equal(summary.matched,baseline.count,'Strict evaluation failed. See report.html for mismatches.');
 } finally {
   rmSync(tmp,{recursive:true,force:true});
 }

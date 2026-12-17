@@ -1,0 +1,8 @@
+{
+  "device": "cx",
+  "contract": "cx6200@10.13",
+  "dialect": "aoscx",
+  "domain": "",
+  "managed_ports": [],
+  "grants": []
+}

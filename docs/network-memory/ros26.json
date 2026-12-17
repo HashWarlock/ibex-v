@@ -1,0 +1,11 @@
+{
+  "device": "ros26",
+  "contract": "hap-ax2@7.26",
+  "dialect": "routeros",
+  "domain": "",
+  "managed_ports": [],
+  "grants": [
+    "system.name:snmp",
+    "system.name:api"
+  ]
+}

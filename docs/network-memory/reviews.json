@@ -1,0 +1,44 @@
+{
+  "reviews": [
+    {
+      "id": "sha256:59125a062cdae351351eaf01a83a67cfd0e421696c9a48ca2ab50c45d6fd39b2",
+      "origin": "verified",
+      "reviewer": "lab-replay-5822db6",
+      "source_contract": "c9300@17.12.1",
+      "target_contract": "mx480@24.4R1.9",
+      "protocol": "cli",
+      "intent": "interface.status",
+      "correct": true
+    },
+    {
+      "id": "sha256:783cc3cf5ecce8805ce974fd473900dcc0013da8746aeee95598fe7430303cc7",
+      "origin": "verified",
+      "reviewer": "lab-replay-5822db6",
+      "source_contract": "c9300@17.12.1",
+      "target_contract": "mx480@24.4R1.9",
+      "protocol": "cli",
+      "intent": "interface.status",
+      "correct": true
+    },
+    {
+      "id": "sha256:176fde2bdaa4aabb600da427a807d9ab630ae5911e43e5f4f58fbd5db6c56c0d",
+      "origin": "verified",
+      "reviewer": "lab-replay-5822db6",
+      "source_contract": "c9300@17.12.1",
+      "target_contract": "mx480@24.4R1.9",
+      "protocol": "cli",
+      "intent": "interface.status",
+      "correct": true
+    },
+    {
+      "id": "sha256:c00221317cafb00020b18608d26b46d275524498031f3543387d45b409ceae9a",
+      "origin": "verified",
+      "reviewer": "lab-replay-5822db6",
+      "source_contract": "c9300@17.12.1",
+      "target_contract": "mx480@24.4R1.9",
+      "protocol": "cli",
+      "intent": "interface.status",
+      "correct": true
+    }
+  ]
+}

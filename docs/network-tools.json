@@ -2,7 +2,7 @@
   "tools": [
     {
       "name": "network_catalog",
-      "description": "Read registered devices, versions and permitted translation capabilities from the local registry.",
+      "description": "Read registered devices, firmware contracts, routes and policy hashes. Includes the Hashstack memory digest when enabled.",
       "inputSchema": {
         "type": "object",
         "properties": {},
@@ -16,7 +16,7 @@
     },
     {
       "name": "network_translate",
-      "description": "Translate a registered device's CLI, SNMP GET or API GET into a proposed read on an expected target. Returns a policy decision with candidate probabilities. No traffic is sent.",
+      "description": "Translate one CLI, SNMP GET or API GET read. A loaded Hashstack snapshot supplies vendor dialects, port ownership and reviewed feedback. Inspect the decision and candidate scores. If the agent asks for clarification, specify one target or use a more precise command. No traffic is sent.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -28,7 +28,7 @@
           },
           "targets": {
             "type": "array",
-            "description": "Expected registered target device IDs.",
+            "description": "Alternative registered device IDs. Use one explicit target when known. At most one is selected.",
             "minItems": 1,
             "maxItems": 16,
             "uniqueItems": true,
@@ -36,7 +36,7 @@
           },
           "to": {
             "type": "string",
-            "description": "Preferred outbound protocol. Auto uses the target's configured order.",
+            "description": "Required outbound protocol. Auto uses the target's configured order.",
             "enum": ["auto", "api", "cli", "snmp"],
             "default": "auto"
           },
@@ -49,7 +49,7 @@
                   "protocol": { "const": "cli" },
                   "command": {
                     "type": "string",
-                    "description": "One show, display or get command without shell operators.",
+                    "description": "One authorized show, display or get command. Graph profiles can add IOS XE and Junos aliases or RouterOS /system/identity/print. Shell operators are forbidden.",
                     "minLength": 1,
                     "maxLength": 512
                   }
@@ -79,7 +79,7 @@
                   "method": { "const": "GET" },
                   "path": {
                     "type": "string",
-                    "description": "Absolute API path without host, query, fragment or credentials.",
+                    "description": "Absolute path without host, fragment or credentials. Graph profiles can add IOS XE RESTCONF keys, AOS-CX interface keys and attributes, or RouterOS .proplist for interface state.",
                     "minLength": 1,
                     "maxLength": 512
                   }
@@ -91,6 +91,75 @@
           }
         },
         "required": ["source", "targets", "request"],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "network_plan_change",
+      "description": "Preview one change for an explicit device, exact firmware and known current value. Requires Hashstack memory. Returns a plan and digest for operator review. This tool cannot approve a change or contact a device.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": "string",
+            "description": "A single registered device ID.",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "contract": {
+            "type": "string",
+            "description": "The exact registered model@version.",
+            "minLength": 3,
+            "maxLength": 129
+          },
+          "intent": { "enum": ["system.name", "interface.description"] },
+          "protocol": { "enum": ["snmp", "cli", "api"] },
+          "port": {
+            "type": "string",
+            "description": "Managed logical port, required only for an interface description.",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "expected": {
+            "type": "string",
+            "description": "Current device name or interface description required for this change.",
+            "maxLength": 64
+          },
+          "value": {
+            "type": "string",
+            "description": "A different hostname or interface description. The device contract and graph grants constrain allowed values.",
+            "maxLength": 64
+          },
+          "change_id": {
+            "type": "string",
+            "description": "Unique operator change reference.",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        },
+        "required": ["target", "contract", "intent", "protocol", "expected", "value", "change_id"],
+        "oneOf": [
+          {
+            "properties": {
+              "intent": { "const": "system.name" },
+              "expected": { "minLength": 1, "maxLength": 63, "pattern": "^[a-zA-Z](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?$" },
+              "value": { "minLength": 1, "maxLength": 63, "pattern": "^[a-zA-Z](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?$" }
+            },
+            "not": { "required": ["port"] }
+          },
+          {
+            "properties": {
+              "intent": { "const": "interface.description" },
+              "protocol": { "const": "snmp" }
+            },
+            "required": ["port"]
+          }
+        ],
         "additionalProperties": false
       },
       "annotations": {

@@ -87,3 +87,10 @@ run = "bin/ibex-net proxy --registry examples/network/registry.json --fixtures e
 [tasks.net-eval]
 depends = ["net-build"]
 run = "node tools/network-eval.mjs"
+
+[tasks.net-memory]
+run = "node tools/network-memory.mjs"
+
+[tasks.net-verify]
+depends = ["net-build"]
+run = "node tools/network-eval.mjs --strict && node tools/network-control-test.mjs"

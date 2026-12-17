@@ -6,6 +6,8 @@ interface Evidence {
   prior: number;
   blocked: string;
   choices: string[];
+  accepted: number;
+  reviews: number;
 }
 
 interface Policy {
@@ -54,9 +56,21 @@ function decide(rows: Evidence[], policy: Policy, requested: string, ambiguous: 
   for (let i = 0; i < scores.length; i++) {
     scores[i].probability = scores[i].probability / total;
   }
-  const probability = best / total;
+  // Smooth the confidence of one viable interpretation against independently
+  // reviewed outcomes. A four-observation prior is centered on the base score.
+  // Feedback may withhold a read. It cannot resolve ambiguity or enable a gate.
+  const raw = best / total;
+  let probability = raw;
+  let residual = unknown / total;
+  if (winner >= 0 && second === 0 && !ambiguous && rows[winner].reviews > 0) {
+    const row = rows[winner];
+    probability = (4 * raw + row.accepted) / (4 + row.reviews);
+    scores[winner].probability = probability;
+    residual = 1 - probability;
+  }
   const runnerUp = second > unknown ? second : unknown;
-  const margin = best > runnerUp ? (best - runnerUp) / total : 0;
+  const lead = second === 0 ? probability - residual : (best - runnerUp) / total;
+  const margin = lead > 0 ? lead : 0;
   let decision = "clarify";
   let reason = "low_probability";
   if (winner < 0) {
@@ -64,10 +78,10 @@ function decide(rows: Evidence[], policy: Policy, requested: string, ambiguous: 
     reason = rejection;
   } else if (ambiguous) {
     reason = "ambiguous_command";
-  } else if (best === second) {
+  } else if (second > 0) {
     reason = "ambiguous_target";
-  } else if (probability >= policy.minProbability) {
-    if (margin >= policy.minMargin) {
+  } else if (raw >= policy.minProbability && probability >= policy.minProbability) {
+    if (margin >= policy.minMargin && (best - runnerUp) / total >= policy.minMargin) {
       decision = "translate";
       reason = "accepted";
     } else {
@@ -75,5 +89,5 @@ function decide(rows: Evidence[], policy: Policy, requested: string, ambiguous: 
     }
   }
   return { decision: decision, reason: reason, index: winner, probability: probability,
-           margin: margin, unknown_probability: unknown / total, rows: scores };
+           margin: margin, raw_probability: raw, unknown_probability: residual, rows: scores };
 }

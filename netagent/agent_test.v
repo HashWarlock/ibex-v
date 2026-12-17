@@ -28,8 +28,8 @@ fn test_decision_distribution_and_protocol_preference() ! {
 	assert math.abs(partial.probability - 0.9 / 1.05) < 1e-10
 	for targets in [['branch', 'edge-new'], ['edge-new', 'branch']] {
 		winner := a.translate(read_cli('show interface eth1 status', targets))!
-		assert winner.decision == 'translate'
-		assert winner.plan?.target == 'edge-new'
+		assert winner.decision == 'clarify' && winner.reason == 'ambiguous_target'
+		assert winner.plan == none
 		assert math.abs(winner.probability - 0.8) < 1e-10
 		assert math.abs(winner.margin - 0.64) < 1e-10
 		assert math.abs(winner.unknown_probability - 0.04) < 1e-10
@@ -60,21 +60,21 @@ fn test_decisions_have_no_cross_request_state_or_unapproved_plan() ! {
 	mut a := new_agent(demo_registry())!
 	text := $embed_file('@VMODROOT/examples/network/requests.jsonl').to_string()
 	requests := text.trim_space().split_into_lines()
-	reasons := ['accepted', 'accepted', 'accepted', 'accepted', 'ambiguous_target', 'ambiguous_command',
-		'route_intent_denied', 'intent_denied']
+	reasons := ['accepted', 'ambiguous_target', 'accepted', 'accepted', 'ambiguous_target',
+		'ambiguous_command', 'route_intent_denied', 'intent_denied']
 	first := a.handle(requests[0])!
 	for _ in 0 .. 10 {
 		for i, req in requests {
 			d := a.translate(parse_request(req)!)!
 			assert d.reason == reasons[i]
-			assert d.decision == if i < 4 {
+			assert d.decision == if i < 4 && i != 1 {
 				'translate'
 			} else if i < 6 {
 				'clarify'
 			} else {
 				'deny'
 			}
-			if i >= 4 {
+			if i == 1 || i >= 4 {
 				assert d.plan == none
 				assert !json2.encode(d).contains('"outbound"')
 			}

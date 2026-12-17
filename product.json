@@ -2,13 +2,13 @@
   "meta": {
     "id": "ibex-v",
     "status": "draft",
-    "lastGenerated": "2026-12-17T07:34:33.703Z",
+    "lastGenerated": "2026-12-17T08:51:17.644Z",
     "sources": [
       "https://github.com/expo/ibex",
       "https://github.com/expo/ibex/blob/main/llp/0000-ibex3.explainer.md",
       "https://github.com/expo/ibex/tree/d6968a41acdacf3c0c6f3066ce72da7a62c7573b"
     ],
-    "digest": "sha256:5888f27e5d125031f00b472e51ad5d7b364243d21488434b8bd1ee583395eeae"
+    "digest": "sha256:2d75d7ab58265f76b58f61c4f3b40d29561ddc95c147598da7ab6abb04ea7e35"
   },
   "identity": {
     "name": "Ibex V",
@@ -167,7 +167,16 @@
       "docs/bytecode-cache.md",
       "docs/benchmarks.md",
       "docs/network-agent.md",
-      "docs/network-evaluation.md"
+      "docs/network-evaluation.md",
+      "docs/network-memory/inventory.json",
+      "docs/network-memory/cat9.json",
+      "docs/network-memory/cat12.json",
+      "docs/network-memory/mx.json",
+      "docs/network-memory/cx.json",
+      "docs/network-memory/ros25.json",
+      "docs/network-memory/ros26.json",
+      "docs/network-memory/reviews.json",
+      "docs/network-control.md"
     ]
   },
   "apis": {
@@ -201,6 +210,12 @@
         "protocol": "stdio",
         "contract": "docs/network-agent.md",
         "description": "Translate registered SNMP, CLI and API reads and convert authorized replies."
+      },
+      {
+        "name": "Network control",
+        "protocol": "stdio",
+        "contract": "docs/network-control.md",
+        "description": "Plan or explicitly approve a typed lab change with expected state and readback."
       }
     ],
     "consumes": [
@@ -215,6 +230,12 @@
         "protocol": "Unix socket",
         "contract": "docs/network-agent.md",
         "description": "Optional local adapter for reads pinned to one registered device and contract."
+      },
+      {
+        "name": "Change connector",
+        "protocol": "Unix socket",
+        "contract": "docs/network-control.md",
+        "description": "Dedicated compare-and-set command with exact contract, grants and receipt verification."
       }
     ]
   },
@@ -230,7 +251,7 @@
         "name": "Ibex Network",
         "protocol": "stdio",
         "contract": "docs/network-tools.json",
-        "description": "List device contracts and rank proposed translations without dispatch."
+        "description": "Inspect the memory-backed registry, resolve read intents and preview typed changes without dispatch."
       }
     ],
     "consumes": []
@@ -247,7 +268,7 @@
   ],
   "decisions": {
     "location": "docs/decisions",
-    "count": 6,
+    "count": 7,
     "examples": [
       "docs/decisions/ADR-0001-private-bytecode.md",
       "docs/decisions/ADR-0003-expo-compatibility.md",
@@ -282,13 +303,13 @@
       "name": "vlang",
       "version": "0.5.3",
       "pinFile": "mise.toml",
-      "pinHash": "sha256:b5a4800b2ce15991a74f23a25324f683203378ec27abf3b23a59e0d68993e1dd"
+      "pinHash": "sha256:e19dce7b7b7737e113d2afb5f14b7aff58cac8e46632f7afb2d443c69f4cf98d"
     },
     {
       "name": "Node.js",
       "version": "24.22.3",
       "pinFile": "mise.toml",
-      "pinHash": "sha256:b5a4800b2ce15991a74f23a25324f683203378ec27abf3b23a59e0d68993e1dd"
+      "pinHash": "sha256:e19dce7b7b7737e113d2afb5f14b7aff58cac8e46632f7afb2d443c69f4cf98d"
     }
   ],
   "hosting": {
@@ -337,6 +358,12 @@
       "description": "Eligible targets, normalized scores, exclusions, hashes and an optional translation.",
       "classification": "Private operational data",
       "retention": "Returned to the caller. The agent writes no request log."
+    },
+    {
+      "name": "Network change",
+      "description": "A proposed typed update pinned to one registered device and a verified snapshot, approval and observed values.",
+      "classification": "Private operational data",
+      "retention": "The local state adapter retains applied change IDs with current values. The operator connector owns its audit policy."
     }
   ],
   "quality": {

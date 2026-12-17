@@ -39,3 +39,10 @@ flowchart LR
     Agent <-->|Evidence and decision| VM
     Agent <-->|Optional local simulation| Fixture[Fixture replies]
     Agent <-->|Authorized reads over Unix socket| Adapter[Operator device connector]
+    Graph[Hashstack memory] -->|Reviewed snapshot| Agent
+    Operator[Local operator] <-->|Plan and explicit approval| Control[Typed change gate]
+    Graph -->|Ownership and grants| Control
+    Registry --> Control
+    Agent -->|Preview only| Control
+    Control <-->|Local simulation| StateFile[Atomic state and journal]
+    Control <-->|Dedicated Unix socket| WriteAdapter[Trusted change connector]

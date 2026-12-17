@@ -1,0 +1,10 @@
+{
+  "target": "cat12",
+  "contract": "c9300@17.12.1",
+  "intent": "interface.description",
+  "protocol": "snmp",
+  "port": "uplink",
+  "expected": "old uplink",
+  "value": "Campus uplink",
+  "change_id": "LAB-001"
+}

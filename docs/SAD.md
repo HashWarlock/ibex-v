@@ -27,3 +27,7 @@ Keep the original source as the portable artifact. A VIB version mismatch requir
 ## Device translation
 
 The [[component:Network agent]] uses this VM to resolve a read from one firmware dialect into an authorized read on a registered target. The [[api:exposes:Network proxy]] accepts JSON lines. [[mcp:exposes:Ibex Network]] offers planning and catalog inspection. Both entry points use a single snapshot and the same embedded policy. Only the proxy with an explicit adapter can request a reply. See [[adr:0006-translate-registered-device-reads-through-ibex-v]].
+
+## Operator control
+
+[Hashstack inventory and control](network-control.md) supplies topology, vendor parsers and review history to the network agent. The local operator can preview and apply a typed [[data:Network change]] with an explicit approval and a separate connector. MCP can preview when memory is present. See [[adr:0007-separate-device-inference-from-approved-writes]].

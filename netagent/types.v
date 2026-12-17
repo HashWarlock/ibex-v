@@ -128,4 +128,8 @@ pub:
 	plan                ?Plan
 	registry_hash       string
 	policy_hash         string
+	memory_hash         string @[omitempty]
+	resolution          string @[omitempty]
+	raw_probability     f64
+	review_count        int
 }

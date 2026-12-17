@@ -1,0 +1,8 @@
+{
+  "device": "mx",
+  "contract": "mx480@24.4R1.9",
+  "dialect": "junos",
+  "domain": "",
+  "managed_ports": [],
+  "grants": []
+}

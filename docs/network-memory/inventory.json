@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "component": "[[component:Network agent]]",
+  "profiles": [
+    "[[document:docs/network-memory/cat9.json]]",
+    "[[document:docs/network-memory/cat12.json]]",
+    "[[document:docs/network-memory/mx.json]]",
+    "[[document:docs/network-memory/cx.json]]",
+    "[[document:docs/network-memory/ros25.json]]",
+    "[[document:docs/network-memory/ros26.json]]"
+  ],
+  "feedback": "[[document:docs/network-memory/reviews.json]]"
+}

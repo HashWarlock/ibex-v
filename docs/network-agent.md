@@ -2,6 +2,8 @@
 
 `ibex-net` translates one structured management **read** into a proposed read for one registered target. It can also forward the read through a local connector and convert the returned scalar into the source device's representation. The sample devices and firmware names are fictional. No credentials or network services are needed for the demo.
 
+For graph-backed reads, operator feedback and controlled writes, see [Hashstack inventory and approved writes](network-control.md). The read commands described here cannot mutate device state.
+
 ## Try it
 
 From the repository root, use `mise run net-build`. The Linux archive already includes `bin/ibex-net`. From the extracted directory or repository, run these commands.
@@ -44,7 +46,7 @@ The agent resolves `atlas@1.0` interface index `1` to logical port `uplink` and 
 | Example line | Result | Why |
 | --- | --- | --- |
 | 1 | Translate to API | Exact SNMP read and one compatible target |
-| 2 | Translate to `edge-new` | Its prior is 1 and the other target's is 0.2 |
+| 2 | Clarify | Unequal priors alone cannot establish port ownership |
 | 3 | Translate to SNMP | Explicit reverse route to the old firmware |
 | 4 | Translate to CLI | Uptime maps to `display uptime` |
 | 5 | Clarify | Equal evidence for `edge-new` and `edge-peer`. Choose one target |
@@ -63,24 +65,24 @@ The agent resolves `atlas@1.0` interface index `1` to logical port `uplink` and 
 
 | Protocol | Example request | Recognition |
 | --- | --- | --- |
-| CLI | `{"protocol":"cli","command":"show interface eth1 status"}` | One show, display or get command. Exact keywords take priority. Prefixes of at least two letters can abbreviate subsequent keywords. Port names are exact |
+| CLI | `{"protocol":"cli","command":"show interface eth1 status"}` | One show, display or get command. Exact keywords take priority. Prefixes of at least two letters can abbreviate subsequent keywords. Port names are exact in the base grammar |
 | SNMP | `{"protocol":"snmp","operation":"GET","oid":"1.3.6.1.2.1.2.2.1.8.1"}` | Numeric OID, optional leading dot, one object |
-| API | `{"protocol":"api","method":"GET","path":"/v1/ports/1/state"}` | Exact absolute path segments. Hosts, queries, traversal, fragments and escapes are rejected |
+| API | `{"protocol":"api","method":"GET","path":"/v1/ports/1/state"}` | Exact absolute path segments. The base grammar rejects hosts, queries, traversal, fragments and escapes. The optional graph enables specific reviewed forms |
 
-A decision includes `decision`, `reason`, the top `probability`, `margin`, `unknown_probability`, candidate evidence and two SHA-256 digests. Each candidate names the device, version, intent, port, selected protocol, prior, recognition quality, probability and any exclusion. `registry_hash` covers the exact registry bytes. `policy_hash` covers the embedded [policy](../netagent/policy.ts), a newline and the serialized policy parameters. The digests support comparison across runs. Use a trusted source for both the registry and binary.
+A decision includes `decision`, `reason`, the top `probability`, `margin`, `unknown_probability`, candidate evidence and SHA-256 digests. The optional `memory_hash` identifies the exact graph export. `resolution` shows how a device was chosen. Each candidate names the device, version, intent, port, selected protocol, prior, recognition quality, probability and any exclusion. `registry_hash` covers the exact registry bytes. `policy_hash` covers the embedded [policy](../netagent/policy.ts), a newline and the serialized policy parameters. The digests support comparison across runs. Use a trusted source for both the registry and binary.
 
 Only `translate` decisions carry `plan`. A plan records the source and target contracts, the selected read and both codecs. For `clarify`, use a more precise command or a smaller target set. For `deny`, review the registry and reason. Neither outcome calls a connector. Invalid input gives a nonzero exit from `translate` or an `error` object for that line from `proxy`. With `--fixtures` or `--socket`, a successful proxy response wraps the decision and optional reply. Connector failures produce an error and never trigger a retry against another device.
 
 ## Decision model
 
-1. V recognizes the source protocol using only bindings for the registered version. It resolves device-local identifiers through logical ports. A full command has quality `q = 1`. Each abbreviated keyword multiplies quality by `0.9`.
-2. For each recognized intent and expected target, check both devices are enabled, the source protocol, both intent allowlists, the directed contract route, the logical port and the target's supported bindings. A request is limited to 128 candidate pairs.
+1. V recognizes the source protocol using only bindings for the registered version. It resolves device-local identifiers through logical ports. A full command has quality `q = 1`. The base matcher multiplies quality by `0.9` per abbreviation. Explicit, unambiguous vendor aliases normalize to an exact binding first.
+2. For each recognized intent and expected target, check both devices are enabled, the source protocol, both intent allowlists, the directed contract route, the logical port and the target's supported bindings. A request is limited to 128 candidate pairs. A unique graph owner can disambiguate alternatives in one domain.
 3. A checkpointed native Ibex session runs the embedded TypeScript policy with this evidence. The policy applies the global deny list and selects a compatible outbound protocol. Excluded candidates receive weight zero. The VM has no connector, console or host callbacks.
 4. V checks the winning decision against the thresholds and allowed bindings. It renders the registered template and parses it back against the target contract. A different or ambiguous result blocks dispatch. Input text never becomes executable source or a shell invocation.
 
-For eligible pair `i`, `wᵢ = priorᵢ × qᵢ`. Let `u = unknown_weight + (1 − max eligible q)` and `Z = u + Σwᵢ`. The reported probabilities are `wᵢ / Z` and `u / Z`. The margin is the lead over the stronger of the runner-up and unknown, floored at zero. Probabilities are **normalized model scores**. The example priors and thresholds have no measured calibration against live traffic.
+For eligible pair `i`, `wᵢ = priorᵢ × qᵢ`. Let `u = unknown_weight + (1 − max eligible q)` and `Z = u + Σwᵢ`. Before review-based adjustment the probabilities are `wᵢ / Z` and `u / Z`. The margin is the lead over the stronger of the runner-up and unknown, floored at zero. Probabilities are **normalized model scores**. The example priors and thresholds have no measured calibration against live traffic.
 
-The demo requires probability ≥ 0.78 and margin ≥ 0.25, with unknown weight 0.05. For two exact matches with priors 1 and 0.2, the probabilities are 0.80, 0.16 and 0.04 unknown. The lead is 0.64. Two equal priors of 1 give roughly 0.488 each and the agent asks for clarification. If there are no eligible candidates the agent denies the request. Multiple source interpretations always require clarification when any candidate remains eligible, even if exclusions leave one possible target.
+The demo requires probability ≥ 0.78 and margin ≥ 0.25, with unknown weight 0.05. For two exact matches with priors 1 and 0.2, the probabilities are 0.80, 0.16 and 0.04 unknown. The lead is 0.64. Without a unique owner the agent still asks for clarification, just as it would for equal priors. If there are no eligible candidates the agent denies the request. Multiple source interpretations always require clarification when any candidate remains eligible, even if exclusions leave one possible target.
 
 ## Register a device or firmware version
 
@@ -109,7 +111,7 @@ For a firmware change, add a new exact contract and only the routes you have ver
 
 ## Local connector and response codecs
 
-Only `proxy --socket` can use an external adapter. It requires an explicit registry and an absolute Unix socket path in a private directory. Test with the optional Python 3 fixture connector. In the first terminal, start it and copy the printed path. Stop it with Ctrl+C.
+Use `proxy --socket` for an external read adapter. It requires an explicit registry and an absolute Unix socket path in a private directory. Test with the optional Python 3 fixture connector. In the first terminal, start it and copy the printed path. Stop it with Ctrl+C.
 
 ```sh
 dir=$(mktemp -d)
@@ -160,11 +162,11 @@ Use absolute paths for the executable and registry. This standalone stdio server
 }
 ```
 
-Call `network_catalog` with `{}` for the loaded registry and hashes. Call `network_translate` with the request object above as the tool arguments. Results include structured content and a text representation. Both tools are read-only. MCP has no forwarding or registration tool. See [the tool schemas](network-tools.json) and [the implementation decision](decisions/ADR-0006-translate-registered-device-reads-through-ibex-v.md).
+Call `network_catalog` with `{}` for the loaded registry and hashes. Call `network_translate` with the request object above as the tool arguments. Results include structured content and a text representation. Both tools are read-only. Add `--memory` and an absolute snapshot path to the arguments to enable the extra `network_plan_change` preview. MCP cannot dispatch or apply changes. See [the tool schemas](network-tools.json) and [the implementation decision](decisions/ADR-0006-translate-registered-device-reads-through-ibex-v.md).
 
 ## Evaluate vendor profiles
 
-The [vendor evaluation](network-evaluation.md) exercises six documentation-derived profiles across Cisco, Juniper, Aruba and MikroTik. Run `mise run net-eval` to generate a searchable local accuracy report. The lab registry is separate from the demo. Its port assignments and policy weights are synthetic. Provide one explicit target when forwarding reads until device ownership can be resolved from trusted inventory.
+The [vendor evaluation](network-evaluation.md) exercises six documentation-derived profiles across Cisco, Juniper, Aruba and MikroTik. Run `mise run net-eval` to generate a searchable local accuracy report. The lab registry is separate from the demo. Its port assignments and policy weights are synthetic. Use one explicit target unless the graph records verified ownership.
 
 ## Verify from source
 

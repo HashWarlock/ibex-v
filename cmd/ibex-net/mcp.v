@@ -22,16 +22,26 @@ fn read_frame(input os.File, mut buf []u8) !int {
 }
 
 struct NetworkMcp {
-	tools json2.Any
+	tools      json2.Any
+	read_tools json2.Any
 mut:
 	initialized bool
 }
 
 fn new_network_mcp() !NetworkMcp {
+	tools := json2.decode[json2.Any]($embed_file('@VMODROOT/docs/network-tools.json').to_string(),
+		strict: true
+	)!
+	mut reads := []json2.Any{}
+	for tool in tools.as_map()['tools']!.as_array() {
+		name := tool.as_map()['name']!.str()
+		if name in ['network_catalog', 'network_translate'] { reads << tool }
+	}
 	return NetworkMcp{
-		tools: json2.decode[json2.Any]($embed_file('@VMODROOT/docs/network-tools.json').to_string(),
-			strict: true
-		)!
+		tools:      tools
+		read_tools: json2.Any({
+			'tools': json2.Any(reads)
+		})
 	}
 }
 
@@ -83,6 +93,15 @@ fn mcp_call(mut agent netagent.Agent, id json2.Any, params map[string]json2.Any)
 				return mcp_error(id, -32603, 'Policy evaluation failed')
 			}
 			json2.encode(decision)
+		}
+		'network_plan_change' {
+			if agent.memory_hash == '' { return mcp_error(id, -32602, 'Unknown tool') }
+			// MCP has no control adapter and cannot approve a change. The digest
+			// identifies the reviewed plan for a separate operator invocation.
+			plan := agent.plan_change(json2.encode(args)) or {
+				return mcp_error(id, -32602, 'Invalid or unauthorized change request')
+			}
+			json2.encode(plan)
 		}
 		else { return mcp_error(id, -32602, 'Unknown tool') }
 	}
@@ -158,7 +177,9 @@ fn (mut session NetworkMcp) respond(mut agent netagent.Agent, line string) ?stri
 	}
 	if !session.initialized { return mcp_error(id, -32002, 'Initialize the server first') }
 	return match method {
-		'tools/list' { mcp_result(id, session.tools) }
+		'tools/list' {
+			mcp_result(id, if agent.memory_hash == '' { session.read_tools } else { session.tools })
+		}
 		'tools/call' { mcp_call(mut agent, id, params) }
 		else { mcp_error(id, -32601, 'Method not found') }
 	}

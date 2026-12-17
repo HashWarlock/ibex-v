@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "inventory": {
+    "id": "document:docs/network-memory/inventory.json",
+    "kind": "document",
+    "title": "docs/network-memory/inventory.json",
+    "hash": "sha256:9b437ee343d1c8662ca74c4fabfdeebb7bc448319e71ca643b5249221c5600a2",
+    "source": "docs/network-memory/inventory.json",
+    "data": {
+      "content": "{\n  \"schema\": 1,\n  \"component\": \"[[component:Network agent]]\",\n  \"profiles\": [\n    \"[[document:docs/network-memory/cat9.json]]\",\n    \"[[document:docs/network-memory/cat12.json]]\",\n    \"[[document:docs/network-memory/mx.json]]\",\n    \"[[document:docs/network-memory/cx.json]]\",\n    \"[[document:docs/network-memory/ros25.json]]\",\n    \"[[document:docs/network-memory/ros26.json]]\"\n  ],\n  \"feedback\": \"[[document:docs/network-memory/reviews.json]]\"\n}\n"
+    }
+  },
+  "nodes": [
+    {
+      "id": "document:docs/network-memory/cat12.json",
+      "kind": "document",
+      "title": "docs/network-memory/cat12.json",
+      "hash": "sha256:407321ce58c392ea2f658f1008d3f98b3acd23f6288a88acba3cfdc037358481",
+      "source": "docs/network-memory/cat12.json",
+      "data": {
+        "content": "{\n  \"device\": \"cat12\",\n  \"contract\": \"c9300@17.12.1\",\n  \"dialect\": \"iosxe\",\n  \"domain\": \"campus\",\n  \"managed_ports\": [\n    \"uplink\"\n  ],\n  \"grants\": [\n    \"system.name:snmp\",\n    \"system.name:cli\",\n    \"interface.description:snmp\"\n  ]\n}\n"
+      }
+    },
+    {
+      "id": "document:docs/network-memory/cat9.json",
+      "kind": "document",
+      "title": "docs/network-memory/cat9.json",
+      "hash": "sha256:78dfac5049ea9fec78c79f2fcc42314266a5f224c02974e1202efe5f8f549f61",
+      "source": "docs/network-memory/cat9.json",
+      "data": {
+        "content": "{\n  \"device\": \"cat9\",\n  \"contract\": \"c9300@17.9.1\",\n  \"dialect\": \"iosxe\",\n  \"domain\": \"campus\",\n  \"managed_ports\": [\n    \"access\"\n  ],\n  \"grants\": []\n}\n"
+      }
+    },
+    {
+      "id": "document:docs/network-memory/cx.json",
+      "kind": "document",
+      "title": "docs/network-memory/cx.json",
+      "hash": "sha256:d1c1829a55a535f901b88ef71f2253a07f238fa7632890d12a9a886566d9be83",
+      "source": "docs/network-memory/cx.json",
+      "data": {
+        "content": "{\n  \"device\": \"cx\",\n  \"contract\": \"cx6200@10.13\",\n  \"dialect\": \"aoscx\",\n  \"domain\": \"\",\n  \"managed_ports\": [],\n  \"grants\": []\n}\n"
+      }
+    },
+    {
+      "id": "document:docs/network-memory/mx.json",
+      "kind": "document",
+      "title": "docs/network-memory/mx.json",
+      "hash": "sha256:da3aed1962c6ecc7efaed5b31b0e70faf503a9306ed03ea421d752969a103521",
+      "source": "docs/network-memory/mx.json",
+      "data": {
+        "content": "{\n  \"device\": \"mx\",\n  \"contract\": \"mx480@24.4R1.9\",\n  \"dialect\": \"junos\",\n  \"domain\": \"\",\n  \"managed_ports\": [],\n  \"grants\": []\n}\n"
+      }
+    },
+    {
+      "id": "document:docs/network-memory/reviews.json",
+      "kind": "document",
+      "title": "docs/network-memory/reviews.json",
+      "hash": "sha256:6cf1e4b3a85ee1478e98f8d12a8f4d151f1b727f58a8575f9dbe6980143c8103",
+      "source": "docs/network-memory/reviews.json",
+      "data": {
+        "content": "{\n  \"reviews\": [\n    {\n      \"id\": \"sha256:59125a062cdae351351eaf01a83a67cfd0e421696c9a48ca2ab50c45d6fd39b2\",\n      \"origin\": \"verified\",\n      \"reviewer\": \"lab-replay-5822db6\",\n      \"source_contract\": \"c9300@17.12.1\",\n      \"target_contract\": \"mx480@24.4R1.9\",\n      \"protocol\": \"cli\",\n      \"intent\": \"interface.status\",\n      \"correct\": true\n    },\n    {\n      \"id\": \"sha256:783cc3cf5ecce8805ce974fd473900dcc0013da8746aeee95598fe7430303cc7\",\n      \"origin\": \"verified\",\n      \"reviewer\": \"lab-replay-5822db6\",\n      \"source_contract\": \"c9300@17.12.1\",\n      \"target_contract\": \"mx480@24.4R1.9\",\n      \"protocol\": \"cli\",\n      \"intent\": \"interface.status\",\n      \"correct\": true\n    },\n    {\n      \"id\": \"sha256:176fde2bdaa4aabb600da427a807d9ab630ae5911e43e5f4f58fbd5db6c56c0d\",\n      \"origin\": \"verified\",\n      \"reviewer\": \"lab-replay-5822db6\",\n      \"source_contract\": \"c9300@17.12.1\",\n      \"target_contract\": \"mx480@24.4R1.9\",\n      \"protocol\": \"cli\",\n      \"intent\": \"interface.status\",\n      \"correct\": true\n    },\n    {\n      \"id\": \"sha256:c00221317cafb00020b18608d26b46d275524498031f3543387d45b409ceae9a\",\n      \"origin\": \"verified\",\n      \"reviewer\": \"lab-replay-5822db6\",\n      \"source_contract\": \"c9300@17.12.1\",\n      \"target_contract\": \"mx480@24.4R1.9\",\n      \"protocol\": \"cli\",\n      \"intent\": \"interface.status\",\n      \"correct\": true\n    }\n  ]\n}\n"
+      }
+    },
+    {
+      "id": "document:docs/network-memory/ros25.json",
+      "kind": "document",
+      "title": "docs/network-memory/ros25.json",
+      "hash": "sha256:5b0936e4e63fc4d27c6d77dca452e47e0b570294eabde722f6300605cee6ecaf",
+      "source": "docs/network-memory/ros25.json",
+      "data": {
+        "content": "{\n  \"device\": \"ros25\",\n  \"contract\": \"hap-ax2@7.25\",\n  \"dialect\": \"routeros\",\n  \"domain\": \"\",\n  \"managed_ports\": [],\n  \"grants\": []\n}\n"
+      }
+    },
+    {
+      "id": "document:docs/network-memory/ros26.json",
+      "kind": "document",
+      "title": "docs/network-memory/ros26.json",
+      "hash": "sha256:656709967aa09a95e07955f6f442de6c44fddf1ab9ee2c31190d22f38f56fc06",
+      "source": "docs/network-memory/ros26.json",
+      "data": {
+        "content": "{\n  \"device\": \"ros26\",\n  \"contract\": \"hap-ax2@7.26\",\n  \"dialect\": \"routeros\",\n  \"domain\": \"\",\n  \"managed_ports\": [],\n  \"grants\": [\n    \"system.name:snmp\",\n    \"system.name:api\"\n  ]\n}\n"
+      }
+    }
+  ]
+}

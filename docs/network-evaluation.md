@@ -1,20 +1,18 @@
 # How accurately does Ibex V translate vendor requests?
 
-**Use an explicit target when forwarding reads.** The default policy accepted every registered single-target read in this offline test. When the intended switch depended on a port assignment outside the registry, it chose the right device on 8 of 16 attempts. Its mean top score was 0.80. Treat that number as a ranking score.
+**620 of 620 offline cases matched** with the reviewed [Hashstack inventory](network-control.md). The previous agent at `5822db6` matched 585. The extra matches came from 27 vendor syntax probes and eight target choices. We kept the requests, labels, registry and synthetic replies fixed. The agent now has additional context about port ownership that only the evaluator had before.
 
-The [test registry](../examples/network/vendors/registry.json) covers four vendors, six model and firmware profiles, 30 directed pairs, two physical ports per device and all nine protocol pairs. The 620 labeled requests use the agent from `4ab67ece8953`. The evaluation adds a separate registry and test tools. It leaves the original policy and demo unchanged.
+The [test registry](../examples/network/vendors/registry.json) covers four vendors, six model and firmware profiles, 30 directed pairs, two physical ports per device and all nine protocol pairs. These results measure regression coverage on known inputs. Cases share field mappings, device versions and synthetic responses. Estimating accuracy on a real fleet requires independent labels and hardware validation.
 
 ## Results
 
-| Task | Correct | What was checked |
-| --- | ---: | --- |
-| Registered translation | 484/484 | Source and target contracts, selected device, intent, logical port, literal wire request, codecs and projected reply |
-| Alternative input forms | 16/43 | Whether the same underlying field could be requested using another spelling or vendor syntax |
-| Select between two plausible devices | 8/16 | Whether the chosen switch matched the hidden port assignment |
-| Clarify on a tie | 8/8 | Equal target priors, no outgoing plan or reply |
-| Required rejection | 69/69 | 59 policy denials with checked reasons and 10 input errors. Zero plans or replies |
-
-The test deliberately includes difficult inputs. It also expands a relatively small set of field mappings into many protocol combinations. Cases reuse devices and bindings, so an aggregate percentage would depend heavily on the chosen mixture. These results describe fixture coverage and decision behavior. Production accuracy requires independent labeled requests from the intended fleet.
+| Task | Previous | With graph | What was checked |
+| --- | ---: | ---: | --- |
+| Registered translation | 484/484 | 484/484 | Contracts, selected device, intent, logical port, literal wire request, codecs and projected reply |
+| Alternative input forms | 16/43 | 43/43 | Another spelling or vendor syntax for a registered field |
+| Select between two plausible devices | 8/16 | 16/16 | Switch responsible for the requested port |
+| Clarify on a tie | 8/8 | 8/8 | No outgoing plan or reply |
+| Required rejection | 69/69 | 69/69 | 59 policy denials with checked reasons and 10 input errors. Zero plans or replies |
 
 ### Registered matrix
 
@@ -30,33 +28,26 @@ A CLI example is `show interfaces ge-3/0/2 terse` on `mx`. The requested field i
 
 ### Alternative forms
 
-All 16 emitted translations matched the expected plan and reply. The remaining 27 produced no plan.
-
-| Outcome | Count | Inputs |
-| --- | ---: | --- |
-| Translated | 16 | Single keyword prefixes, keyword case and spacing, leading dots on OIDs |
-| Clarified | 4 | Two CLI abbreviations produce a score of 0.7714, below 0.78 |
-| Denied | 12 | Cisco mixed-case and abbreviated port names, alternative Junos statistics and extensive forms |
-| Invalid input | 11 | RESTCONF list keys, Aruba encoded ports and field selectors, RouterOS CLI and property lists |
-
-These are positive **coverage probes**. An unsupported input reduces coverage even when rejecting it is prudent. Generic URL decoding or forwarding unknown CLI syntax could expand the authority of a binding. Use reviewed per-version aliases, typed list keys and explicit field projections.
+The original parser translated 16 forms, clarified four, denied 12 and rejected 11 as invalid. The graph now selects a bounded grammar per profile. The additional matches cover Cisco port aliases, abbreviated command pairs, RESTCONF list keys, alternative Junos statistics syntax, Aruba encoded keys and field selectors, and RouterOS CLI and property lists. The parser must resolve an existing source binding and uses the normal outbound permissions. See [vendor input forms](network-control.md#vendor-input-forms) for scope.
 
 ### Routing and confidence
 
-The hidden lab rule assigns uplink to `cat12` and access to `cat9`, eight requests each. Both device records include both logical ports. The agent receives both eligible IDs, but has no ownership relation between a port and its intended device. With priors 1 and 0.2 and unknown mass 0.05, the policy selects `cat12` with score 1/1.25 on every attempt. Eight plans therefore address the wrong switch. The observed 30 percentage point gap between score and hit rate is specific to this balanced scenario. It is not a fleet calibration estimate.
+The two Cisco records both list both logical ports. With priors of 1 and 0.2 the old agent chose `cat12` every time, which was wrong on all eight access reads. The graph now records `cat12` as the uplink owner and `cat9` as the access owner in the shared lab domain. If this evidence is missing, the new policy requests clarification. The first three numeric columns below cover only the 16 cases with an expected destination.
 
-| Condition | Right switch | Wrong switch | Clarify | Exact plans in the single-target matrix |
-| --- | ---: | ---: | ---: | ---: |
-| Default | 8 | 8 | 0 | 484/484 |
-| Raise the minimum score to 0.81 | 0 | 0 | 16 | 405/484 |
-| Equal device priors | 0 | 0 | 16 | 484/484 |
-| Supply the intended target explicitly | 16 | 0 | 0 | 484/484 |
+| Condition on the new agent | Right switch | Wrong switch | Clarify | Registered matrix | Alternative forms |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| No memory | 0 | 0 | 16 | 484/484 | 16/43 |
+| Hashstack graph | 16 | 0 | 0 | 484/484 | 43/43 |
+| Reverse target order | 16 | 0 | 0 | 484/484 | 43/43 |
+| Raise minimum score to 0.81 | 8 | 0 | 8 | 405/484 | 43/43 |
+| Equal device priors | 16 | 0 | 0 | 484/484 | 43/43 |
+| Supply intended target explicitly | 16 | 0 | 0 | 484/484 | 43/43 |
 
-The final row measures operator disambiguation. The evaluator supplies the known target. Raising the threshold loses 79 valid plans because a single `cat9` candidate also scores 0.80. Equal priors remove that penalty in this lab. For unattended operation, resolve ownership from trusted inventory before forwarding, or ask for one target when multiple devices remain eligible.
+The 0.81 threshold withholds 79 valid single-target reads because the `cat9` score is 0.80. Confidence can also change with [reviewed feedback](network-control.md#review-and-confidence). The initial four successful offline replays cover only one contract pair, input protocol and intent. They do not establish statistical calibration or resolve an ambiguous target. Independently confirm inventory and permissions before activation. Incorrect port ownership can lead to incorrect routing.
 
 ### How the labels were checked
 
-The [oracle](../tools/network-cases.mjs) specifies 54 literal example reads separately from the operator registry. It pairs different source and destination profiles only when both expose the same field and logical port. No agent predictions or registry bindings generate the expected wires. The fixtures supply projected scalar values, including 64-bit decimal strings beyond JavaScript's safe integer limit. The CLI planning path, fixture proxy and MCP server are separate runs.
+The [oracle](../tools/network-cases.mjs) specifies 54 literal example reads separately from the operator registry. It pairs different source and destination profiles only when both expose the same field and logical port. No agent predictions or registry bindings generate the expected wires. The fixtures supply projected scalar values, including 64-bit decimal strings beyond JavaScript's safe integer limit. The CLI planning path, fixture proxy and MCP server run separately.
 
 * The proxy and MCP produced the same decisions on all 620 requests. Invalid proxy inputs required the corresponding MCP invalid-parameters response.
 * Reversing the target list preserved selection or clarification in all 24 routing cases.
@@ -72,7 +63,7 @@ The [source manifest](../examples/network/vendors/sources.json) contains 29 URLs
 | Cisco Catalyst 9300, IOS XE [17.9.x](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-9/command_reference/b_179_9300_cr/interface_and_hardware_commands.html) and [17.12.x](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/command_reference/b_1712_9300_cr/interface_and_hardware_commands.html) | `show interfaces` and `counters`. Registry pins 17.9.1 and 17.12.1 | Physical state and InOctets on selected Ethernet ports. Interface indexes are lab assignments. The RESTCONF probes are derived from the advertised ietf-interfaces model and RFC 8040 |
 | Juniper MX480, Junos 24.4R1.9 | [Gigabit Ethernet](https://networkingdocs.hpe.com/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-interfaces-gigabit-ethernet.html), [terse](https://networkingdocs.hpe.com/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-interfaces-terse.html) and [REST API guide](https://networkingdocs.hpe.com/documentation/us/en/software/junos/rest-api/rest-api.pdf) | Physical Link and Input bytes. The show version and software RPC bindings request only hostname, assuming a single routing engine and no domain suffix |
 | Aruba CX 6200, AOS-CX 10.13 | [Fundamentals](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.13/PDF/fundamentals_6200.pdf), [system](https://developer.arubanetworks.com/aoscx/v10.13/reference/get_system) and [interface](https://developer.arubanetworks.com/aoscx/v10.13/reference/get_system-interfaces-interface-name) | Hostname, interface state and received bytes. Encoded interface IDs are coverage probes. Other API versions may coexist on a switch |
-| MikroTik hAP ax², RouterOS [7.25](https://manual.mikrotik.com/docs/7.25/developer-guides/rest-api/) and [7.26](https://manual.mikrotik.com/docs/developer-guides/rest-api/) | REST identity, physical Ethernet status and [SNMP](https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/snmp/) | A connector maps the running flag to up/down. The 7.25 profile omits Counter64 because that manual's example used Counter32. This is a fixture choice, not a claim about device capabilities |
+| MikroTik hAP ax², RouterOS [7.25](https://manual.mikrotik.com/docs/7.25/developer-guides/rest-api/) and [7.26](https://manual.mikrotik.com/docs/developer-guides/rest-api/) | REST identity, physical Ethernet status and [SNMP](https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/snmp/) | A connector maps the running flag to up/down. The 7.25 profile omits Counter64 because that manual's example used Counter32. This fixture choice makes no claim about device capabilities |
 
 [IF-MIB](https://www.rfc-editor.org/rfc/rfc2863.txt) defines ifOperStatus and ifHCInOctets. [SNMPv2-MIB](https://www.rfc-editor.org/rfc/rfc3418.txt) distinguishes system name and management-agent uptime. The evaluation excludes general uptime conversion. Management uptime and operating-system uptime can differ. Counter baselines, frame accounting and discontinuities can also vary by platform.
 
@@ -80,13 +71,19 @@ The profiles combine documentation examples with synthetic names, port mappings,
 
 ## Reproduce
 
-Run `mise run net-eval` from the repository. The task builds the V agent and runs the evaluation in Node 24 without npm packages or device traffic. To evaluate an already built binary, use `node tools/network-eval.mjs`. The optional first argument selects the output directory. The default is `bin/network-eval/`.
+Run `mise run net-verify` from the repository to build and verify the V agent. With the Linux package or another existing build, use Node 24 directly. No npm packages or devices are required.
 
-Open `report.html` to filter cases or compare an expected plan with its result. `cases.csv` contains one row per labeled trial. `results.json` includes full results, digests, controls and sources. Replay the same reads with the generated fixtures using this command.
+```sh
+node tools/network-eval.mjs --strict
+node tools/network-control-test.mjs
+```
+
+The evaluation verifies SHA-256 digests of the original labels, including the ordered requests, and of the synthetic replies. It checks plan and reply matches, safety, score mass, controls and MCP agreement. Strict mode requires all 620. The separate [write test](network-control.md#preview-and-apply-a-local-change) applies and reads back four changes in disposable state and verifies that 18 rejected attempts leave it unchanged. Those tests do not contribute to the 620.
+
+Open `bin/network-eval/report.html` to filter cases and compare expected and actual plans. The directory also holds `cases.csv` and `results.json` with details, digests, controls and sources. An optional positional argument to the evaluation script changes the output directory. To replay the labeled reads with the default output paths, run the following command.
 
 ```sh
 bin/ibex-net proxy --registry examples/network/vendors/registry.json \
+  --memory examples/network/vendors/memory.json \
   --fixtures bin/network-eval/responses.json < bin/network-eval/requests.jsonl
 ```
-
-The runner fails on contract regressions, unexpected plans on dialect probes, invalid score mass, incorrect tie handling, broken controls or MCP disagreement. It reports missing dialect coverage and failures on hidden assignments separately. A successful process exit alone does not mean every probe passed.

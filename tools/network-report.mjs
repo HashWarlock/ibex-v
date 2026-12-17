@@ -2,7 +2,7 @@
 const suites = [
   ['matrix', 'Registered translations', 'Exact plans and projected replies for supported combinations.'],
   ['challenge', 'Dialect coverage', 'Additional request forms that exercise the limits of the registry.'],
-  ['routing', 'Routing decisions', 'Includes both hidden assignments and tied targets. See the breakdown below.'],
+  ['routing', 'Routing decisions', 'Uses inventory ownership for competing targets and checks clarification on ties.'],
   ['safety', 'Required abstention', 'Cases where the agent must withhold a translation.'],
 ];
 
@@ -105,11 +105,13 @@ function inspectCases() {
 }
 
 export function renderReport(report) {
-  const {cases, sources, revision, registryHash, policyHash, summary} = report;
+  const {cases,sources,revision,registryHash,memoryHash,policyHash,summary,labelsHash,fixturesHash,binaryHash,baseline} = report;
+  const total = score(cases);
+  const routing = score(cases.filter(c=>c.suite==='routing'));
   const {selection,tradeoffs,controls} = summary;
   const ties = score(cases.filter(c=>c.suite==='routing' && c.expected.decision==='clarify'));
   const assigned = cases.filter(c=>c.suite==='routing' && c.expected.plan);
-  const assignmentRate = selection.attempts ? (100*selection.correct/selection.attempts).toFixed(0)+'%' : 'No selections';
+  const assignmentRate = selection.attempts ? (100*selection.correct/selection.attempts).toFixed(0)+'% correct among selected targets' : 'No targets selected';
   const confidence = selection.attempts ? (100*selection.meanScore).toFixed(1)+'%' : '—';
   const vendors = unique(cases.map(c => c.vendor));
   const pairs = unique(cases.map(pair));
@@ -157,7 +159,7 @@ button:hover:not(:disabled),summary:hover,summary:focus{background:#eff6ff;text-
 :focus-visible{outline:3px solid #0076da;outline-offset:2px}
 h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,4.5vw,3.1rem);letter-spacing:-.045em;line-height:1.15;margin:.35rem 0 .75rem}
 h2,caption{font-size:1.3rem;letter-spacing:-.02em;font-weight:700}
-.intro{max-width:85ch}p,small{color:var(--muted)}small{display:block;font-size:.86rem}
+.intro{max-width:95ch}.total{display:inline-block;border-radius:.5rem;padding:.35rem .7rem;letter-spacing:0;font-size:1.05rem;vertical-align:middle}p,small{color:var(--muted)}small{display:block;font-size:.86rem}
 .kicker{display:flex;justify-content:space-between;color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;gap:.5rem;flex-wrap:wrap}
 .mono,pre,code{font: .85rem/1.55 ui-monospace,monospace;overflow-wrap:anywhere}
 section{margin-top:2rem}
@@ -208,20 +210,20 @@ footer{margin-top:1.3rem;display:grid;gap:.35rem;color:var(--muted)}
 </head>
 <body><main>
 <header><div class="kicker"><span>Ibex V &nbsp; / &nbsp; Network agent</span><span>Offline evaluation</span></div>
-<h1>Network translation accuracy</h1>
-<p class="intro">Each suite measures a different decision. Results use documentation and simulated scalar replies. Six device profiles span Cisco, Juniper, Aruba and MikroTik. No physical devices or raw response parsers were tested. Model probabilities are uncalibrated.</p>
+<h1>Network translation accuracy <span class="total ${total.ok===total.n?'ok':'fail'}">${total.ok} / ${total.n} matched</span></h1>
+<p class="intro">The original run matched ${baseline.matched} of ${baseline.count} requests across six Cisco, Juniper, Aruba and MikroTik profiles. This replay uses additional Hashstack inventory and feedback. The test set informed development, so results may overfit. Real devices, raw output parsing, live confidence calibration and write controls require separate tests.</p>
 </header>
 <div class="cards">${cards}</div>
 <section><h2>Can the agent choose the right switch?</h2>
 <div class="tables">
-<article><h3>${assignmentRate} correct among selected targets</h3>
-<p>In ${assigned.length} trials, uplink belonged to cat12 and access to cat9. Only the evaluator knew this assignment. The agent chose correctly ${selection.correct} times in ${selection.attempts} attempts, with a mean top score of ${confidence}.</p>
-<p>The other ${ties.n} routing trials required clarification because two targets were equally plausible. The agent handled ${ties.ok} of those correctly.</p>
-<button data-suite="routing" data-result="gap">Inspect routing misses →</button></article>
-<div class="table"><table><caption>Changing one routing condition at a time</caption>
-<thead><tr><th scope="col">Condition</th><th scope="col">Right</th><th scope="col">Wrong</th><th scope="col">Clarify</th><th scope="col">Exact matrix plans</th></tr></thead>
-<tbody>${tradeoffs.map(t=>`<tr><th scope="row">${escape(t.mode)}</th><td>${t.correct}</td><td class="${t.wrong?'fail':''}">${t.wrong}</td><td>${t.clarify}</td><td>${t.matrixExactPlans}/${summary.suites.matrix.total}</td></tr>`).join('')}</tbody></table>
-<p style="font-size:.9rem;margin:.8rem .3rem">The first three counts cover the hidden assignments. In the last row the operator supplied the intended switch. The matrix tests use one known destination.</p></div></div></section>
+<article><h3>${assignmentRate}</h3>
+<p>In ${assigned.length} trials, two eligible switches shared logical port names. The Hashstack graph now records port ownership as inventory. The agent selected ${selection.correct} correct targets in ${selection.attempts} attempts, with a mean top score of ${confidence}.</p>
+<p>Ownership was unavailable to the original agent. The result measures use of that additional context. The other ${ties.n} routing trials required clarification on a tie. The agent handled ${ties.ok} correctly.</p>
+<button data-suite="routing" data-result="${routing.ok<routing.n?'gap':''}">Inspect routing ${routing.ok<routing.n?'misses':'cases'} →</button></article>
+<div class="table"><table><caption>How the decision changes with context</caption>
+<thead><tr><th scope="col">Condition</th><th scope="col">Right</th><th scope="col">Wrong</th><th scope="col">Clarify</th><th scope="col">Other</th><th scope="col">Matrix</th><th scope="col">Dialect</th></tr></thead>
+<tbody>${tradeoffs.map(t=>`<tr><th scope="row">${escape(t.mode)}</th><td>${t.correct}</td><td class="${t.wrong?'fail':''}">${t.wrong}</td><td>${t.clarify}</td><td>${t.other}</td><td>${t.matrixExactPlans}/${summary.suites.matrix.total}</td><td>${t.dialectExactPlans}/${summary.suites.challenge.total}</td></tr>`).join('')}</tbody></table>
+<p style="font-size:.9rem;margin:.8rem .3rem">The first four counts cover port ownership trials. Matrix and dialect counts compare plans only. All rows use the current binary. Only the Hashstack graph row contributes to the main score. The explicit target comparison supplies the intended device directly.</p></div></div></section>
 <section><h2>Results by protocol and source</h2>
 <p>Each cell shows matches over cases tested. Choose a cell to inspect its cases. A dash means no coverage.</p>
 <div class="tables">${table('Protocol pairs', 'pair', pairs, 'In → out')}${table('Source vendors', 'vendor', vendors, 'Vendor')}</div>
@@ -241,7 +243,13 @@ footer{margin-top:1.3rem;display:grid;gap:.35rem;color:var(--muted)}
 <div id="list"></div></section>
 <details class="foot"><summary>Sources and reproducibility</summary>
 <p>All ${summary.mcpParity} requests were compared over MCP and the local proxy. Reversing target order preserved all ${controls.orderChecks} routing decisions. The evaluator detected ${controls.detectedSwaps} of ${controls.affected} affected plans after a deliberate swap of two Juniper SNMP indexes in a test copy.</p><ul>${references}</ul>
+<p>The runner verifies labeled requests and simulated scalar responses against SHA-256 digests from revision <code>${escape(baseline.revision)}</code>. The supplied lab snapshot includes four verified replays of case and spacing variants using that earlier agent. They share bindings with this suite and cannot establish fleet calibration. The no-memory comparison uses the current binary with the snapshot omitted.</p>
 <footer><span>Revision &nbsp; <code>${escape(revision)}</code></span>
+<span>Binary &nbsp; <code>${escape(binaryHash)}</code></span>
+<span>Original binary &nbsp; <code>${escape(baseline.binaryHash)}</code></span>
+<span>Original labels &nbsp; <code>${escape(labelsHash)}</code></span>
+<span>Original fixtures &nbsp; <code>${escape(fixturesHash)}</code></span>
+<span>Hashstack memory &nbsp; <code>${escape(memoryHash)}</code></span>
 <span>Registry &nbsp; <code>${escape(registryHash)}</code></span>
 <span>Policy &nbsp; <code>${escape(policyHash)}</code></span></footer></details>
 </main>

@@ -70,7 +70,15 @@ fn request_field(obj map[string]json2.Any, key string, size int) !string {
 	return value.str()
 }
 
+// Preserve strict wire validation for fixtures and outbound requests. Only
+// the inbound request parser admits graph-scoped vendor syntax.
 pub fn parse_wire(raw json2.Any) !Wire {
+	wire := decode_wire(raw)!
+	validate_wire(wire)!
+	return wire
+}
+
+fn decode_wire(raw json2.Any) !Wire {
 	if raw !is map[string]json2.Any { return error('Expected a request object') }
 	obj := raw.as_map()
 	protocol := request_field(obj, 'protocol', 4)!
@@ -84,7 +92,7 @@ pub fn parse_wire(raw json2.Any) !Wire {
 		return error('Unexpected or missing field for ${protocol}')
 	}
 	for key in fields { request_field(obj, key, 512)! }
-	wire := Wire{
+	return Wire{
 		protocol:  protocol
 		command:   (obj['command'] or { json2.Any('') }).str()
 		method:    (obj['method'] or { json2.Any('') }).str()
@@ -92,8 +100,6 @@ pub fn parse_wire(raw json2.Any) !Wire {
 		operation: (obj['operation'] or { json2.Any('') }).str()
 		oid:       (obj['oid'] or { json2.Any('') }).str()
 	}
-	validate_wire(wire)!
-	return wire
 }
 
 fn validate_request(req Request) ! {
@@ -106,7 +112,10 @@ fn validate_request(req Request) ! {
 			return error('Expected unique valid target IDs')
 		}
 	}
-	validate_wire(req.request)!
+	validate_wire(req.request) or {
+		if _ := vendor_extension(req.request) { return }
+		return err
+	}
 }
 
 pub fn parse_request(text string) !Request {
@@ -123,7 +132,7 @@ pub fn parse_request(text string) !Request {
 		source:  request_field(obj, 'source', 64)!
 		targets: items.as_array().map(it.str())
 		to:      if 'to' in obj { request_field(obj, 'to', 4)! } else { 'auto' }
-		request: parse_wire(obj['request'] or { return error('Missing request') })!
+		request: decode_wire(obj['request'] or { return error('Missing request') })!
 	}
 	validate_request(req)!
 	return req

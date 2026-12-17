@@ -2,19 +2,18 @@
 
 Run JavaScript and TypeScript with a V interpreter, embed a VM or connect a local MCP client. **Native V passed 185/185 pinned [Expo Ibex](https://github.com/expo/ibex/tree/d6968a41acdacf3c0c6f3066ce72da7a62c7573b) CLI cases.** The V compiler and VM work independently of the upstream runtime. [Results and limits](docs/compatibility.md) · [Speed and memory](docs/benchmarks.md)
 
-## Translate network requests with Ibex V
+## Network agent with Hashstack memory
 
-The [network agent](docs/network-agent.md) maps read-only SNMP, CLI and API requests across registered firmware versions. Try a fixture round trip, then inspect the registry or connect the two local MCP tools.
+The [network agent](docs/network-agent.md) translates SNMP, CLI and API reads. A reviewed graph links firmware-specific input grammars, logical port ownership, feedback and write grants. The [control guide](docs/network-control.md) covers preview, approval, local sandbox and dedicated Unix write connector.
 
 ```sh
-mise run net-demo
-bin/ibex-net catalog
-bin/ibex-net mcp --registry examples/network/registry.json
+mise run net-verify
+lab=examples/network/vendors
+bin/ibex-net plan --registry "$lab/registry.json" --memory "$lab/memory.json" < "$lab/change.json"
+bin/ibex-net mcp --registry "$lab/registry.json" --memory "$lab/memory.json"
 ```
 
-The first example maps an SNMP interface index to a new API path and returns the original status code. The last four examples show how the policy handles tied targets, ambiguous commands, a missing permission and a denied intent.
-
-Run `mise run net-eval` for [620 offline vendor cases](docs/network-evaluation.md). Open `bin/network-eval/report.html` to inspect decisions and compare target-selection policies. Use one explicit target for forwarding. The port-specific routing test exposed wrong-device choices when the intended switch had a lower prior.
+The [offline evaluation](docs/network-evaluation.md) matches all 620 original cases with added inventory. Open `bin/network-eval/report.html` after verification. The separate control test applies four changes to disposable state. MCP offers previews and cannot apply them. The original runtime archive below predates this feature.
 
 ## Start with the Linux x64 ZIP
 

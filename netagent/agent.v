@@ -10,8 +10,10 @@ pub struct Agent {
 	contracts  map[string]Contract
 	routes     map[string]Route
 	checkpoint ibex.Checkpoint
+	memory     Memory
 pub:
 	registry_hash string
+	memory_hash   string @[omitempty]
 	policy_hash   string
 	registry      Registry
 mut:
@@ -19,13 +21,24 @@ mut:
 }
 
 struct Catalog {
+	profiles      map[string]DeviceProfile @[omitempty]
 	registry      Registry
 	registry_hash string
+	memory_hash   string @[omitempty]
 	policy_hash   string
 }
 
 pub fn new_agent(text string) !Agent {
+	return make_agent(text, parse_registry(text)!, Memory{}, '')!
+}
+
+pub fn new_agent_with_memory(text string, snapshot string) !Agent {
 	registry := parse_registry(text)!
+	memory := read_memory(snapshot, registry)!
+	return make_agent(text, registry, memory, 'sha256:' + sha256.hexhash(snapshot))!
+}
+
+fn make_agent(text string, registry Registry, memory Memory, memory_hash string) !Agent {
 	source := $embed_file('@VMODROOT/netagent/policy.ts').to_string()
 	program := ibex.compile(source, 'netagent/policy.ts')!
 	session := ibex.open_session(program, ibex.Config{
@@ -42,6 +55,8 @@ pub fn new_agent(text string) !Agent {
 	for c in registry.contracts { contracts[c.id] = c }
 	for r in registry.routes { routes[r.from + '>' + r.to] = r }
 	return Agent{
+		memory:        memory
+		memory_hash:   memory_hash
 		registry_hash: 'sha256:' + sha256.hexhash(text)
 		policy_hash:   'sha256:' + sha256.hexhash(source + '\n' + json2.encode(registry.policy))
 		registry:      registry
@@ -54,7 +69,7 @@ pub fn new_agent(text string) !Agent {
 }
 
 pub fn (a &Agent) catalog() string {
-	return json2.encode(Catalog{ registry: a.registry, registry_hash: a.registry_hash, policy_hash: a.policy_hash })
+	return json2.encode(Catalog{ profiles: a.memory.profiles, registry: a.registry, memory_hash: a.memory_hash, registry_hash: a.registry_hash, policy_hash: a.policy_hash })
 }
 
 pub fn (mut a Agent) handle(text string) !string {
@@ -66,6 +81,7 @@ fn (a &Agent) reject(reason string) Decision {
 		decision:            'deny'
 		reason:              reason
 		unknown_probability: 1
+		memory_hash:         a.memory_hash
 		registry_hash:       a.registry_hash
 		policy_hash:         a.policy_hash
 	}
@@ -77,6 +93,7 @@ struct Evidence {
 	port    Port
 	choices []Binding
 	blocked string
+	history History
 }
 
 fn (a &Agent) eligibility(source Device, target Device, intent string) string {
@@ -119,11 +136,13 @@ fn (a &Agent) evidence(source Device, target Device, m Match) Evidence {
 
 fn (row Evidence) as_value() ibex.Value {
 	return ibex.object({
-		'intent':  ibex.text(row.matched.binding.intent)
-		'quality': ibex.num(row.matched.quality)
-		'prior':   ibex.num(row.target.prior)
-		'blocked': ibex.text(row.blocked)
-		'choices': ibex.array_value(row.choices.map(ibex.text(it.protocol)))
+		'intent':   ibex.text(row.matched.binding.intent)
+		'quality':  ibex.num(row.matched.quality)
+		'prior':    ibex.num(row.target.prior)
+		'blocked':  ibex.text(row.blocked)
+		'accepted': ibex.num(row.history.accepted)
+		'reviews':  ibex.num(row.history.total)
+		'choices':  ibex.array_value(row.choices.map(ibex.text(it.protocol)))
 	})
 }
 
@@ -145,17 +164,34 @@ pub fn (mut a Agent) translate(req Request) !Decision {
 	validate_request(req)!
 	source := a.devices[req.source] or { return a.reject('unknown_source') }
 	if !source.enabled { return a.reject('source_disabled') }
-	if req.request.protocol !in source.protocols { return a.reject('source_protocol_denied') }
+	profile := a.profile(source.id) or { DeviceProfile{} }
+	normalized := normalize_read(req, source, a.contracts[source.contract], profile.dialect) or {
+		return a.reject('unrecognized_request')
+	}
+	if normalized.request.protocol !in source.protocols {
+		return a.reject('source_protocol_denied')
+	}
 	for id in req.targets {
 		if id !in a.devices { return a.reject('unknown_target') }
 	}
-	matches := recognize(req.request, source, a.contracts[source.contract])!
+	matches := recognize(normalized.request, source, a.contracts[source.contract])!
 	if matches.len == 0 { return a.reject('unrecognized_request') }
 	if matches.len * req.targets.len > 128 { return a.reject('too_many_candidates') }
 	mut rows := []Evidence{}
+	owner := if matches.len == 1 { a.owner(req.targets, matches[0].port) } else { '' }
 	for m in matches {
 		for id in req.targets {
-			rows << a.evidence(source, a.devices[id], m)
+			row := a.evidence(source, a.devices[id], m)
+			key := review_key(source.contract, row.target.contract, req.request.protocol, m.binding.intent)
+			rows << Evidence{
+				...row
+				blocked: if owner != '' && id != owner && row.blocked == '' {
+					'not_port_owner'
+				} else {
+					row.blocked
+				}
+				history: a.memory.history[key]
+			}
 		}
 	}
 	// Restoring also resets the cumulative allocation budget between requests.
@@ -163,13 +199,14 @@ pub fn (mut a Agent) translate(req Request) !Decision {
 	out := a.session.call('decide', [ibex.array_value(rows.map(it.as_value())),
 		a.registry.policy.as_value(), ibex.text(req.to), ibex.boolean(matches.len > 1)])
 	if !out.report.ok { return error('Ibex policy failed: ' + out.report.error) }
-	return a.resolve(out.value, rows, source, req.to, matches.len > 1)!
+	return a.resolve(out.value, rows, source, req.to, matches.len > 1, owner)!
 }
 
-fn (a &Agent) resolve(result ibex.Value, rows []Evidence, source Device, requested string, ambiguous bool) !Decision {
+fn (a &Agent) resolve(result ibex.Value, rows []Evidence, source Device, requested string, ambiguous bool, owner string) !Decision {
 	verdict := result.field('decision').s
 	reason := result.field('reason').s
 	probability := unit_score(result.field('probability'))!
+	raw_probability := unit_score(result.field('raw_probability'))!
 	margin := unit_score(result.field('margin'))!
 	unknown := unit_score(result.field('unknown_probability'))!
 	scores := result.field('rows')
@@ -197,26 +234,42 @@ fn (a &Agent) resolve(result ibex.Value, rows []Evidence, source Device, request
 	if mass < 0.99999999 || mass > 1.00000001 || scores.at(rows.len).kind != .undefined {
 		return error('Invalid candidate distribution')
 	}
+	index := result.field('index')
+	winner := int(index.n)
+	reviews := if !ambiguous && candidates.filter(it.reason == '').len == 1 && winner >= 0 && winner < rows.len {
+		rows[winner].history.total
+	} else {
+		0
+	}
 	decision := Decision{
+		resolution:          if owner != '' {
+			'port_owner'
+		} else if rows.len == 1 {
+			'explicit'
+		} else {
+			'candidates'
+		}
+		raw_probability:     raw_probability
+		review_count:        reviews
 		decision:            verdict
 		reason:              reason
 		probability:         probability
 		margin:              margin
 		unknown_probability: unknown
 		candidates:          candidates
+		memory_hash:         a.memory_hash
 		registry_hash:       a.registry_hash
 		policy_hash:         a.policy_hash
 	}
 	if verdict != 'translate' { return decision }
-	index := result.field('index')
 	p := a.registry.policy
-	if ambiguous || index.kind != .number || !(index.n >= 0 && index.n < rows.len)
+	if ambiguous || candidates.filter(it.reason == '').len != 1 || raw_probability < p.min_probability || index.kind != .number || !(index.n >= 0 && index.n < rows.len)
 		|| index.n != int(index.n) || probability < p.min_probability || margin < p.min_margin {
 		return error('Policy did not select an admissible candidate')
 	}
 	row := rows[int(index.n)]
 	chosen := candidates[int(index.n)]
-	if row.blocked != '' || chosen.reason != '' || chosen.intent in p.denied
+	if (owner != '' && chosen.target != owner) || row.blocked != '' || chosen.reason != '' || chosen.intent in p.denied
 		|| probability != chosen.probability || (requested != 'auto' && chosen.protocol != requested) {
 		return error('Policy exceeded the permitted request scope')
 	}

@@ -1,0 +1,9 @@
+{
+  "schema": "ibex-net-state/v1",
+  "values": [
+    { "target": "cat12", "contract": "c9300@17.12.1", "intent": "system.name", "port": "", "value": "dublin-lab" },
+    { "target": "cat12", "contract": "c9300@17.12.1", "intent": "interface.description", "port": "uplink", "value": "old uplink" },
+    { "target": "ros26", "contract": "hap-ax2@7.26", "intent": "system.name", "port": "", "value": "Riga-Office-GW" }
+  ],
+  "used": []
+}

@@ -47,3 +47,5 @@ Use the same program, arguments, seed, fixed time, initial host state and determ
 ## Network decisions
 
 The [[component:Network agent]] validates a [[data:Device registry]] before serving requests. It matches the inbound grammar, resolves logical ports, and checks directed routes and device grants. The VM receives bounded evidence rows and a scoring policy. Each call starts from the same checkpoint. V verifies the selected template and the resulting intent before the [[api:consumes:Device connector]] can receive a read. The contract for [[data:Network decision]] and the scalar response codecs is in [the network agent guide](network-agent.md).
+
+The agent consumes a closed export of [[document:docs/network-memory/inventory.json]] and its referenced profiles and reviews. The policy requires clarification for unresolved alternatives. The [[api:exposes:Network control]] path gates typed changes on exact target and firmware, grants, an expected value, an approved digest and verified readback. The [[api:consumes:Change connector]] has a dedicated compare-and-set protocol. No write adapter is exposed to the guest VM.

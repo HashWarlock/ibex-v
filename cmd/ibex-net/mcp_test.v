@@ -90,6 +90,41 @@ fn test_mcp_errors_do_not_reflect_arguments() ! {
 	}
 }
 
+fn test_mcp_exposes_preview_only_with_memory_and_never_offers_apply() ! {
+	mut session := new_network_mcp()!
+	session.initialized = true
+	mut plain := mcp_test_agent()!
+	change := '{"target":"cat12","contract":"c9300@17.12.1","intent":"system.name","protocol":"snmp","change_id":"CHG-007","expected":"dublin-lab","value":"campus-a"}'
+	call := '{"jsonrpc":"2.0","id":7,"method":"tools/call","params":{"name":"network_plan_change","arguments":${change}}}'
+	assert session.respond(mut plain, call)?.contains('"code":-32602')
+	mut agent := netagent.new_agent_with_memory($embed_file('@VMODROOT/examples/network/vendors/registry.json').to_string(),
+		$embed_file('@VMODROOT/examples/network/vendors/memory.json').to_string())!
+	list := '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+	listed := netagent.parse_object(session.respond(mut agent, list)?)!
+	tools := listed['result']!.as_map()['tools']!.as_array()
+	assert tools.len == 3
+	preview := tools[2].as_map()
+	assert preview['name']!.str() == 'network_plan_change'
+	assert preview['annotations']!.as_map()['readOnlyHint']!.bool()
+	assert !preview['inputSchema']!.as_map()['additionalProperties']!.bool()
+	response := netagent.parse_object(session.respond(mut agent, call)?)!
+	plan := response['result']!.as_map()['structuredContent']!.as_map()
+	assert plan['approval']!.str() == agent.plan_change(change)!.approval
+	assert plan['memory_hash']!.str() == agent.memory_hash
+	assert plan['outbound']!.as_map()['operation']!.str() == 'SET'
+	for bad in [
+		call.replace('network_plan_change', 'network_apply_change'),
+		call.replace('"expected":', '"approve":"secret","expected":'),
+		call.replace('"arguments":', '"state":"secret","arguments":'),
+		call.replace('"arguments":', '"write_socket":"secret","arguments":'),
+		call.replace('"cat12"', '"secret"'),
+	] {
+		reply := session.respond(mut agent, bad)?
+		assert reply.contains('"code":-32602')
+		assert !reply.contains('secret')
+	}
+}
+
 fn test_read_frame_drains_oversize_and_preserves_next_line() ! {
 	path := os.join_path(os.temp_dir(), 'ibex-net-${rand.uuid_v4()}')
 	limit := 'x'.repeat(max_frame_bytes - 1)

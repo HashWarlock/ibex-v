@@ -1,0 +1,14 @@
+{
+  "device": "cat12",
+  "contract": "c9300@17.12.1",
+  "dialect": "iosxe",
+  "domain": "campus",
+  "managed_ports": [
+    "uplink"
+  ],
+  "grants": [
+    "system.name:snmp",
+    "system.name:cli",
+    "interface.description:snmp"
+  ]
+}

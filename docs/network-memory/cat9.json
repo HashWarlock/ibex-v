@@ -1,0 +1,10 @@
+{
+  "device": "cat9",
+  "contract": "c9300@17.9.1",
+  "dialect": "iosxe",
+  "domain": "campus",
+  "managed_ports": [
+    "access"
+  ],
+  "grants": []
+}

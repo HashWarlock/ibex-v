@@ -1,0 +1,8 @@
+{
+  "device": "ros25",
+  "contract": "hap-ax2@7.25",
+  "dialect": "routeros",
+  "domain": "",
+  "managed_ports": [],
+  "grants": []
+}
