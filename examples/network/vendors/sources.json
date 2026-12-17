@@ -1,0 +1,176 @@
+[
+  {
+    "vendor": "Cisco",
+    "title": "Catalyst 9300 IOS XE 17.9.x • show interfaces and counters",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-9/command_reference/b_179_9300_cr/interface_and_hardware_commands.html#wp2242656663",
+    "sha256": "ee880ace9f03d747dc5b163fd67a6b9ad894ea844d3be322fb35b5f6dcf6b124"
+  },
+  {
+    "vendor": "Cisco",
+    "title": "Catalyst 9300 IOS XE 17.12.x • show interfaces and counters",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/command_reference/b_1712_9300_cr/interface_and_hardware_commands.html#wp2242656663",
+    "sha256": "842173982d6ff4157157b65a38e24c030f4df4f0739edc12a522fa656035e454"
+  },
+  {
+    "vendor": "Cisco",
+    "title": "Catalyst 9300 • IF-MIB and SNMPv2-MIB support list",
+    "url": "https://raw.githubusercontent.com/cisco/cisco-mibs/main/supportlists/cat9300/CAT9300.html",
+    "sha256": "559a79c9b945aa055ccddf10fe5c02289c99344c93d5cc0a3144c45015d0f3cb"
+  },
+  {
+    "vendor": "Cisco",
+    "title": "IOS XE 17.12.x • ifIndex persistence",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/configuration_guide/nmgmt/b_1712_nmgmt_9300_cg/configuring_simple_network_management_protocol.html#concept_939252D0FD3040A48661D4CDE00B1440",
+    "sha256": "6a6d3f86c74568b2a97ec0d28e50e776a810cb16ce300613217c96ae2092fe7e"
+  },
+  {
+    "vendor": "Cisco",
+    "title": "RESTCONF list and path syntax",
+    "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/prog/configuration/1712/b_1712_programmability_cg/m_1712_prog_restconf.html",
+    "sha256": "5859b6e2447ab4e962c71e5bfb71a23ab50e7f1860b05a69bc301855879caa18"
+  },
+  {
+    "vendor": "Cisco",
+    "title": "Catalyst 9300 • XE 17.9.1 YANG capabilities",
+    "url": "https://raw.githubusercontent.com/YangModels/yang/main/vendor/cisco/xe/1791/capability-cat9300.xml",
+    "sha256": "47779c2025995f60866a85fafce9a0b954bf13af7e9e4fa2fb169fbdf73790b4"
+  },
+  {
+    "vendor": "Cisco",
+    "title": "Catalyst 9300 • XE 17.12.1 YANG capabilities",
+    "url": "https://raw.githubusercontent.com/YangModels/yang/main/vendor/cisco/xe/17121/capability-cat9300.xml",
+    "sha256": "4720b8fe93a855be6d8545cefc9f6a40ae441a610b8025b649a8b0b367a9cda5"
+  },
+  {
+    "vendor": "Cisco",
+    "title": "YANG model • ietf-interfaces 2014-05-08",
+    "url": "https://raw.githubusercontent.com/YangModels/yang/main/vendor/cisco/xe/17121/ietf-interfaces.yang",
+    "sha256": "9a7aee5b007de501cbdbc6fc0139dd04b795695208f9d8c6e0fc0ffbad5184db"
+  },
+  {
+    "vendor": "Juniper",
+    "title": "MX480 hostname and 24.4R1.9",
+    "url": "https://networkingdocs.hpe.com/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-version.html",
+    "sha256": "c991fcbb3f51c69fb887ad350ae2fed9c1f980e4d698f2daa0019b173e4471ef"
+  },
+  {
+    "vendor": "Juniper",
+    "title": "Gigabit Ethernet • physical interface and counters",
+    "url": "https://networkingdocs.hpe.com/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-interfaces-gigabit-ethernet.html",
+    "sha256": "8e6332c661da21f293131bbfd793524396e640c1f89bbb9c0d5cc2fb90c4c155"
+  },
+  {
+    "vendor": "Juniper",
+    "title": "Terse • Admin and Link columns",
+    "url": "https://networkingdocs.hpe.com/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-interfaces-terse.html",
+    "sha256": "484143d6a84c9d48a6476e8bc30c48ff81c5f03f9468d6b0512b5c94bcdabdc9"
+  },
+  {
+    "vendor": "Juniper",
+    "title": "Statistics and interface argument order",
+    "url": "https://networkingdocs.hpe.com/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-interfaces-statistics.html",
+    "sha256": "1d4ba0de0491284e7001bc8cdfddd0a242ac295dbdcb50a905a68bc883a107d1"
+  },
+  {
+    "vendor": "Juniper",
+    "title": "SNMP • domain-qualified names",
+    "url": "https://networkingdocs.hpe.com/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-snmp-mib.html",
+    "sha256": "8c91284ea528b7b52bc9de1fd7213247fb34c9eff6b2114f41d9d31a2dd4f3db"
+  },
+  {
+    "vendor": "Juniper",
+    "title": "Junos REST API Guide, pp. 16, 30–31 • software RPC and host-name",
+    "url": "https://networkingdocs.hpe.com/documentation/us/en/software/junos/rest-api/rest-api.pdf",
+    "sha256": "8a409be3e8a595cb6a196865a5e48d0c965036013e9e05051d55b8da09ca1cd6"
+  },
+  {
+    "vendor": "Juniper",
+    "title": "Network Management and Monitoring Guide, pp. 656–657 • counters",
+    "url": "https://networkingdocs.hpe.com/documentation/us/en/software/junos/network-mgmt/network-mgmt.pdf",
+    "sha256": "e82631fbf59465b982df4b012c00fb58774bf7f5602aeb06cf18fcf218505f4c"
+  },
+  {
+    "vendor": "Aruba",
+    "title": "6200 CLI • fundamentals_6200.pdf",
+    "url": "https://arubanetworking.hpe.com/techdocs/AOS-CX/10.13/PDF/fundamentals_6200.pdf",
+    "sha256": "1b972b95433949c7c0e2cd57e53ff89fab46b15acb3d7cf44978ea911bb4ce71"
+  },
+  {
+    "vendor": "Aruba",
+    "title": "p.16 link trap includes IF-MIB ifOperStatus, ifAdminStatus and sysUpTimeInstance • snmp_mib.pdf",
+    "url": "https://arubanetworking.hpe.com/techdocs/AOS-CX/10.13/PDF/snmp_mib.pdf",
+    "sha256": "8bbad3ed3ab123f398bf020e3a0369d92d113f1aaaf3674326bb5f218414f1fc"
+  },
+  {
+    "vendor": "Aruba",
+    "title": "GET /rest/v10.13/system exposes hostname • get_system",
+    "url": "https://developer.arubanetworks.com/aoscx/v10.13/reference/get_system",
+    "sha256": "713eada1d1a84403346f1fccf18391b7ee7013c6896577c238239baeb10cdc13"
+  },
+  {
+    "vendor": "Aruba",
+    "title": "GET /rest/v10.13/system/interfaces/{Interface.name} exposes link_state, admin_state, ifindex and statistics.rx_bytes • get_system-interfaces-interface-name",
+    "url": "https://developer.arubanetworks.com/aoscx/v10.13/reference/get_system-interfaces-interface-name",
+    "sha256": "aa639b3d5664fc1dafc4ec884240552f788d55af1248110e34910e601341f36d"
+  },
+  {
+    "vendor": "Aruba",
+    "title": "AOS-CX NAE Guide, pp. 106, 109 • encoded interface keys",
+    "url": "https://arubanetworking.hpe.com/techdocs/AOS-CX/10.13/PDF/nae.pdf",
+    "sha256": "23ed58eefa2cc63a5067958b759fab43e0472f6957c511d5119f65cf754d75a8"
+  },
+  {
+    "vendor": "MikroTik",
+    "title": "RouterOS 7.25 • REST identity, interface and property list",
+    "url": "https://manual.mikrotik.com/docs/7.25/developer-guides/rest-api/",
+    "sha256": "8610ab92331076099fe82048b1a7c6666dbc5af5473920d8ddbde689b3128360"
+  },
+  {
+    "vendor": "MikroTik",
+    "title": "RouterOS 7.25 • SNMP interface indexes and counters",
+    "url": "https://manual.mikrotik.com/docs/7.25/diagnostics-monitoring-and-troubleshooting/snmp/",
+    "sha256": "a98fac5588182228d793f41ddd31f6ffa2730d37ebf8c6aaf185e7bdd9a6c273"
+  },
+  {
+    "vendor": "MikroTik",
+    "title": "RouterOS 7.25 • Identity CLI and sysName",
+    "url": "https://manual.mikrotik.com/docs/7.25/system-information-and-utilities/identity/",
+    "sha256": "fa18e1208e49df179457fb5fc47e1b5b07e5c91175b0fed9728a387d0d4758a3"
+  },
+  {
+    "vendor": "MikroTik",
+    "title": "RouterOS 7.26 • REST identity, interface and property list",
+    "url": "https://manual.mikrotik.com/docs/developer-guides/rest-api/",
+    "sha256": "6bb6aba664f08687233942828c7236e0e076f93cf18de0f5ead68961f4655705"
+  },
+  {
+    "vendor": "MikroTik",
+    "title": "RouterOS 7.26 • SNMP interface indexes and counters",
+    "url": "https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/snmp/",
+    "sha256": "4892dd773d91742059f9034b4562bb83889d4680bfe528e5a849907eb9af7e27"
+  },
+  {
+    "vendor": "MikroTik",
+    "title": "RouterOS 7.26 • Identity CLI and sysName",
+    "url": "https://manual.mikrotik.com/docs/system-information-and-utilities/identity/",
+    "sha256": "b476f952f22695aa65b92d1c69d3965488636f105e24343bcf088de669ec0695"
+  },
+  {
+    "vendor": "IETF",
+    "title": "RFC 2863 • IF-MIB state enumeration and high-capacity counters",
+    "url": "https://www.rfc-editor.org/rfc/rfc2863.txt",
+    "sha256": "3611f3f0accb11f7aacadc37576cce280bfaf0f4d32df38d4efe86a63bac7d64"
+  },
+  {
+    "vendor": "IETF",
+    "title": "RFC 3418 • SNMPv2-MIB system objects",
+    "url": "https://www.rfc-editor.org/rfc/rfc3418.txt",
+    "sha256": "7f3313e0581b841e25ed6785f97d392e2718c51a137018e9e8c8773df20895bf"
+  },
+  {
+    "vendor": "IETF",
+    "title": "RFC 8040 • RESTCONF list keys, section 3.5.3",
+    "url": "https://www.rfc-editor.org/rfc/rfc8040.txt",
+    "sha256": "ab4b8cf15065cf34a6dd982dbaaf8db794fca90cdba795de452d8384a4b7e15c"
+  }
+]

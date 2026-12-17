@@ -162,6 +162,10 @@ Use absolute paths for the executable and registry. This standalone stdio server
 
 Call `network_catalog` with `{}` for the loaded registry and hashes. Call `network_translate` with the request object above as the tool arguments. Results include structured content and a text representation. Both tools are read-only. MCP has no forwarding or registration tool. See [the tool schemas](network-tools.json) and [the implementation decision](decisions/ADR-0006-translate-registered-device-reads-through-ibex-v.md).
 
+## Evaluate vendor profiles
+
+The [vendor evaluation](network-evaluation.md) exercises six documentation-derived profiles across Cisco, Juniper, Aruba and MikroTik. Run `mise run net-eval` to generate a searchable local accuracy report. The lab registry is separate from the demo. Its port assignments and policy weights are synthetic. Provide one explicit target when forwarding reads until device ownership can be resolved from trusted inventory.
+
 ## Verify from source
 
 `mise run net-test` exercises registry checks, protocol matching, version routes, the scoring policy, response conversion, proxy adapters and MCP. The protocol matrix covers four intents in both directions between two versions for every protocol pair. Unix tests use temporary local sockets. `mise run net-demo` runs all eight sample requests. `mise run net-release` builds the optimized binary with GCC.

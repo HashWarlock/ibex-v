@@ -2,13 +2,13 @@
   "meta": {
     "id": "ibex-v",
     "status": "draft",
-    "lastGenerated": "2026-12-17T07:17:05.775Z",
+    "lastGenerated": "2026-12-17T07:34:33.703Z",
     "sources": [
       "https://github.com/expo/ibex",
       "https://github.com/expo/ibex/blob/main/llp/0000-ibex3.explainer.md",
       "https://github.com/expo/ibex/tree/d6968a41acdacf3c0c6f3066ce72da7a62c7573b"
     ],
-    "digest": "sha256:e484c319d42f02986bb7aa42e7b9d8677021773f14590cfb218c2fba3b58464d"
+    "digest": "sha256:5888f27e5d125031f00b472e51ad5d7b364243d21488434b8bd1ee583395eeae"
   },
   "identity": {
     "name": "Ibex V",
@@ -166,7 +166,8 @@
       "docs/build-expo.md",
       "docs/bytecode-cache.md",
       "docs/benchmarks.md",
-      "docs/network-agent.md"
+      "docs/network-agent.md",
+      "docs/network-evaluation.md"
     ]
   },
   "apis": {
@@ -281,13 +282,13 @@
       "name": "vlang",
       "version": "0.5.3",
       "pinFile": "mise.toml",
-      "pinHash": "sha256:1b6f2e35351441ee837c59d19c6a2b98f052f717e63583ef9c96c1e075f51751"
+      "pinHash": "sha256:b5a4800b2ce15991a74f23a25324f683203378ec27abf3b23a59e0d68993e1dd"
     },
     {
       "name": "Node.js",
       "version": "24.22.3",
       "pinFile": "mise.toml",
-      "pinHash": "sha256:1b6f2e35351441ee837c59d19c6a2b98f052f717e63583ef9c96c1e075f51751"
+      "pinHash": "sha256:b5a4800b2ce15991a74f23a25324f683203378ec27abf3b23a59e0d68993e1dd"
     }
   ],
   "hosting": {

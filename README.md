@@ -14,6 +14,8 @@ bin/ibex-net mcp --registry examples/network/registry.json
 
 The first example maps an SNMP interface index to a new API path and returns the original status code. The last four examples show how the policy handles tied targets, ambiguous commands, a missing permission and a denied intent.
 
+Run `mise run net-eval` for [620 offline vendor cases](docs/network-evaluation.md). Open `bin/network-eval/report.html` to inspect decisions and compare target-selection policies. Use one explicit target for forwarding. The port-specific routing test exposed wrong-device choices when the intended switch had a lower prior.
+
 ## Start with the Linux x64 ZIP
 
 Extract the whole archive. Open a shell in `ibex-v/`. The supplied binaries require glibc 2.39 or later. The CLI runs directly. MCP uses Node 24 with zero npm dependencies.

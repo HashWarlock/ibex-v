@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "policy": {
+    "min_probability": 0.78,
+    "min_margin": 0.25,
+    "unknown_weight": 0.05,
+    "denied": ["system.contact"]
+  },
+  "intents": [
+    { "id": "system.name", "kind": "text", "port": false },
+    { "id": "interface.status", "kind": "oper", "port": true },
+    { "id": "interface.in_octets", "kind": "uint", "port": true },
+    { "id": "system.contact", "kind": "text", "port": false }
+  ],
+  "contracts": [
+    {
+      "id": "c9300@17.9.1",
+      "bindings": [
+        { "intent": "system.name", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.5.0", "codec": "text" },
+        { "intent": "interface.status", "protocol": "cli", "pattern": "show interfaces {port}", "codec": "oper_lower" },
+        { "intent": "interface.status", "protocol": "snmp", "pattern": "1.3.6.1.2.1.2.2.1.8.{port}", "codec": "oper_code" },
+        { "intent": "interface.in_octets", "protocol": "cli", "pattern": "show interfaces {port} counters", "codec": "uint" },
+        { "intent": "interface.in_octets", "protocol": "snmp", "pattern": "1.3.6.1.2.1.31.1.1.1.6.{port}", "codec": "uint" },
+        { "intent": "system.contact", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.4.0", "codec": "text" }
+      ]
+    },
+    {
+      "id": "c9300@17.12.1",
+      "bindings": [
+        { "intent": "system.name", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.5.0", "codec": "text" },
+        { "intent": "interface.status", "protocol": "cli", "pattern": "show interfaces {port}", "codec": "oper_lower" },
+        { "intent": "interface.status", "protocol": "snmp", "pattern": "1.3.6.1.2.1.2.2.1.8.{port}", "codec": "oper_code" },
+        { "intent": "interface.in_octets", "protocol": "cli", "pattern": "show interfaces {port} counters", "codec": "uint" },
+        { "intent": "interface.in_octets", "protocol": "snmp", "pattern": "1.3.6.1.2.1.31.1.1.1.6.{port}", "codec": "uint" },
+        { "intent": "system.contact", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.4.0", "codec": "text" }
+      ]
+    },
+    {
+      "id": "mx480@24.4R1.9",
+      "bindings": [
+        { "intent": "system.name", "protocol": "api", "pattern": "/rpc/get-software-information", "codec": "text" },
+        { "intent": "system.name", "protocol": "cli", "pattern": "show version", "codec": "text" },
+        { "intent": "system.name", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.5.0", "codec": "text" },
+        { "intent": "interface.status", "protocol": "cli", "pattern": "show interfaces {port} terse", "codec": "oper_lower" },
+        { "intent": "interface.status", "protocol": "snmp", "pattern": "1.3.6.1.2.1.2.2.1.8.{port}", "codec": "oper_code" },
+        { "intent": "interface.in_octets", "protocol": "cli", "pattern": "show interfaces {port} detail", "codec": "uint" },
+        { "intent": "interface.in_octets", "protocol": "snmp", "pattern": "1.3.6.1.2.1.31.1.1.1.6.{port}", "codec": "uint" },
+        { "intent": "system.contact", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.4.0", "codec": "text" }
+      ]
+    },
+    {
+      "id": "cx6200@10.13",
+      "bindings": [
+        { "intent": "system.name", "protocol": "api", "pattern": "/rest/v10.13/system", "codec": "text" },
+        { "intent": "system.name", "protocol": "cli", "pattern": "show hostname", "codec": "text" },
+        { "intent": "system.name", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.5.0", "codec": "text" },
+        { "intent": "interface.status", "protocol": "cli", "pattern": "show interface {port}", "codec": "oper_lower" },
+        { "intent": "interface.status", "protocol": "snmp", "pattern": "1.3.6.1.2.1.2.2.1.8.{port}", "codec": "oper_code" },
+        { "intent": "interface.in_octets", "protocol": "cli", "pattern": "show interface {port} statistics", "codec": "uint" },
+        { "intent": "interface.in_octets", "protocol": "snmp", "pattern": "1.3.6.1.2.1.31.1.1.1.6.{port}", "codec": "uint" },
+        { "intent": "system.contact", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.4.0", "codec": "text" }
+      ]
+    },
+    {
+      "id": "hap-ax2@7.25",
+      "bindings": [
+        { "intent": "system.name", "protocol": "api", "pattern": "/rest/system/identity", "codec": "text" },
+        { "intent": "system.name", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.5.0", "codec": "text" },
+        { "intent": "interface.status", "protocol": "api", "pattern": "/rest/interface/{port}", "codec": "oper_lower" },
+        { "intent": "interface.status", "protocol": "snmp", "pattern": "1.3.6.1.2.1.2.2.1.8.{port}", "codec": "oper_code" },
+        { "intent": "system.contact", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.4.0", "codec": "text" }
+      ]
+    },
+    {
+      "id": "hap-ax2@7.26",
+      "bindings": [
+        { "intent": "system.name", "protocol": "api", "pattern": "/rest/system/identity", "codec": "text" },
+        { "intent": "system.name", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.5.0", "codec": "text" },
+        { "intent": "interface.status", "protocol": "api", "pattern": "/rest/interface/{port}", "codec": "oper_lower" },
+        { "intent": "interface.status", "protocol": "snmp", "pattern": "1.3.6.1.2.1.2.2.1.8.{port}", "codec": "oper_code" },
+        { "intent": "interface.in_octets", "protocol": "snmp", "pattern": "1.3.6.1.2.1.31.1.1.1.6.{port}", "codec": "uint" },
+        { "intent": "system.contact", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.4.0", "codec": "text" }
+      ]
+    }
+  ],
+  "routes": [
+    { "from": "c9300@17.9.1", "to": "c9300@17.12.1", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "c9300@17.9.1", "to": "mx480@24.4R1.9", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "c9300@17.9.1", "to": "cx6200@10.13", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "c9300@17.9.1", "to": "hap-ax2@7.25", "allow": ["system.name", "interface.status"] },
+    { "from": "c9300@17.9.1", "to": "hap-ax2@7.26", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "c9300@17.12.1", "to": "c9300@17.9.1", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "c9300@17.12.1", "to": "mx480@24.4R1.9", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "c9300@17.12.1", "to": "cx6200@10.13", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "c9300@17.12.1", "to": "hap-ax2@7.25", "allow": ["system.name", "interface.status"] },
+    { "from": "c9300@17.12.1", "to": "hap-ax2@7.26", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "mx480@24.4R1.9", "to": "c9300@17.9.1", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "mx480@24.4R1.9", "to": "c9300@17.12.1", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "mx480@24.4R1.9", "to": "cx6200@10.13", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "mx480@24.4R1.9", "to": "hap-ax2@7.25", "allow": ["system.name", "interface.status"] },
+    { "from": "mx480@24.4R1.9", "to": "hap-ax2@7.26", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "cx6200@10.13", "to": "c9300@17.9.1", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "cx6200@10.13", "to": "c9300@17.12.1", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "cx6200@10.13", "to": "mx480@24.4R1.9", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "cx6200@10.13", "to": "hap-ax2@7.25", "allow": ["system.name", "interface.status"] },
+    { "from": "cx6200@10.13", "to": "hap-ax2@7.26", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "hap-ax2@7.25", "to": "c9300@17.9.1", "allow": ["system.name", "interface.status"] },
+    { "from": "hap-ax2@7.25", "to": "c9300@17.12.1", "allow": ["system.name", "interface.status"] },
+    { "from": "hap-ax2@7.25", "to": "mx480@24.4R1.9", "allow": ["system.name", "interface.status"] },
+    { "from": "hap-ax2@7.25", "to": "cx6200@10.13", "allow": ["system.name", "interface.status"] },
+    { "from": "hap-ax2@7.25", "to": "hap-ax2@7.26", "allow": ["system.name", "interface.status"] },
+    { "from": "hap-ax2@7.26", "to": "c9300@17.9.1", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "hap-ax2@7.26", "to": "c9300@17.12.1", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "hap-ax2@7.26", "to": "mx480@24.4R1.9", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "hap-ax2@7.26", "to": "cx6200@10.13", "allow": ["system.name", "interface.status", "interface.in_octets"] },
+    { "from": "hap-ax2@7.26", "to": "hap-ax2@7.25", "allow": ["system.name", "interface.status"] }
+  ],
+  "devices": [
+    {
+      "id": "cat9",
+      "contract": "c9300@17.9.1",
+      "enabled": true,
+      "prior": 0.2,
+      "protocols": ["cli", "snmp"],
+      "allow": ["system.name", "interface.status", "interface.in_octets", "system.contact"],
+      "ports": [
+        { "logical": "uplink", "cli": "gigabitethernet1/0/1", "api": "Gi1", "snmp": "101" },
+        { "logical": "access", "cli": "gigabitethernet1/0/2", "api": "Gi2", "snmp": "102" }
+      ]
+    },
+    {
+      "id": "cat12",
+      "contract": "c9300@17.12.1",
+      "enabled": true,
+      "prior": 1,
+      "protocols": ["cli", "snmp"],
+      "allow": ["system.name", "interface.status", "interface.in_octets", "system.contact"],
+      "ports": [
+        { "logical": "uplink", "cli": "gigabitethernet3/0/2", "api": "Gi32", "snmp": "302" },
+        { "logical": "access", "cli": "gigabitethernet1/0/3", "api": "Gi13", "snmp": "103" }
+      ]
+    },
+    {
+      "id": "mx",
+      "contract": "mx480@24.4R1.9",
+      "enabled": true,
+      "prior": 1,
+      "protocols": ["api", "cli", "snmp"],
+      "allow": ["system.name", "interface.status", "interface.in_octets", "system.contact"],
+      "ports": [
+        { "logical": "uplink", "cli": "ge-3/0/2", "api": "ge302", "snmp": "35" },
+        { "logical": "access", "cli": "ge-0/0/0", "api": "ge000", "snmp": "47" }
+      ]
+    },
+    {
+      "id": "cx",
+      "contract": "cx6200@10.13",
+      "enabled": true,
+      "prior": 1,
+      "protocols": ["api", "cli", "snmp"],
+      "allow": ["system.name", "interface.status", "interface.in_octets", "system.contact"],
+      "ports": [
+        { "logical": "uplink", "cli": "1/1/1", "api": "1", "snmp": "11" },
+        { "logical": "access", "cli": "1/1/2", "api": "2", "snmp": "12" }
+      ]
+    },
+    {
+      "id": "ros25",
+      "contract": "hap-ax2@7.25",
+      "enabled": true,
+      "prior": 1,
+      "protocols": ["api", "snmp"],
+      "allow": ["system.name", "interface.status", "system.contact"],
+      "ports": [
+        { "logical": "uplink", "cli": "ether1", "api": "ether1", "snmp": "1" },
+        { "logical": "access", "cli": "ether2", "api": "ether2", "snmp": "2" }
+      ]
+    },
+    {
+      "id": "ros26",
+      "contract": "hap-ax2@7.26",
+      "enabled": true,
+      "prior": 1,
+      "protocols": ["api", "snmp"],
+      "allow": ["system.name", "interface.status", "interface.in_octets", "system.contact"],
+      "ports": [
+        { "logical": "uplink", "cli": "ether1", "api": "ether1", "snmp": "4" },
+        { "logical": "access", "cli": "ether2", "api": "ether2", "snmp": "5" }
+      ]
+    }
+  ]
+}
