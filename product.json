@@ -2,13 +2,13 @@
   "meta": {
     "id": "ibex-v",
     "status": "draft",
-    "lastGenerated": "2026-12-14T04:20:38.353Z",
+    "lastGenerated": "2026-12-17T07:17:05.775Z",
     "sources": [
       "https://github.com/expo/ibex",
       "https://github.com/expo/ibex/blob/main/llp/0000-ibex3.explainer.md",
       "https://github.com/expo/ibex/tree/d6968a41acdacf3c0c6f3066ce72da7a62c7573b"
     ],
-    "digest": "sha256:e9794c61f44ac9045f2a1299d6a6957dfda2c1ce840ebd3cd7b8ac1e745806ca"
+    "digest": "sha256:e484c319d42f02986bb7aa42e7b9d8677021773f14590cfb218c2fba3b58464d"
   },
   "identity": {
     "name": "Ibex V",
@@ -143,6 +143,17 @@
       "lastPush": null,
       "archived": false,
       "matchedBy": "Local source in linked/"
+    },
+    {
+      "name": "Network agent",
+      "kind": "module",
+      "repoUrl": "https://github.com/HashWarlock/ibex-v",
+      "description": "Resolve versioned device reads with an embedded Ibex decision policy and optional local connector.",
+      "language": "V",
+      "visibility": "private",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "Local sources in netagent/ and cmd/ibex-net/"
     }
   ],
   "documents": {
@@ -154,7 +165,8 @@
       "docs/compatibility.md",
       "docs/build-expo.md",
       "docs/bytecode-cache.md",
-      "docs/benchmarks.md"
+      "docs/benchmarks.md",
+      "docs/network-agent.md"
     ]
   },
   "apis": {
@@ -182,6 +194,12 @@
         "protocol": "V",
         "contract": "docs/linked-embedding.md",
         "description": "Initialize a local IBC session and call its functions in process."
+      },
+      {
+        "name": "Network proxy",
+        "protocol": "stdio",
+        "contract": "docs/network-agent.md",
+        "description": "Translate registered SNMP, CLI and API reads and convert authorized replies."
       }
     ],
     "consumes": [
@@ -190,6 +208,12 @@
         "protocol": "stdio",
         "contract": "docs/build-expo.md",
         "description": "Pinned Rust compiler and runtime for Expo IBC v2 compatibility."
+      },
+      {
+        "name": "Device connector",
+        "protocol": "Unix socket",
+        "contract": "docs/network-agent.md",
+        "description": "Optional local adapter for reads pinned to one registered device and contract."
       }
     ]
   },
@@ -200,6 +224,12 @@
         "protocol": "stdio",
         "contract": "docs/mcp.md",
         "description": "Inspect, check, run, compare, compile, replay, manage V and linked sessions and clear the bytecode cache."
+      },
+      {
+        "name": "Ibex Network",
+        "protocol": "stdio",
+        "contract": "docs/network-tools.json",
+        "description": "List device contracts and rank proposed translations without dispatch."
       }
     ],
     "consumes": []
@@ -216,7 +246,7 @@
   ],
   "decisions": {
     "location": "docs/decisions",
-    "count": 5,
+    "count": 6,
     "examples": [
       "docs/decisions/ADR-0001-private-bytecode.md",
       "docs/decisions/ADR-0003-expo-compatibility.md",
@@ -251,13 +281,13 @@
       "name": "vlang",
       "version": "0.5.3",
       "pinFile": "mise.toml",
-      "pinHash": "sha256:d6dba8f9a971627975552db7a8fbf545bfb2fb36c478e213f0e3c4767e2d90cf"
+      "pinHash": "sha256:1b6f2e35351441ee837c59d19c6a2b98f052f717e63583ef9c96c1e075f51751"
     },
     {
       "name": "Node.js",
       "version": "24.22.3",
       "pinFile": "mise.toml",
-      "pinHash": "sha256:d6dba8f9a971627975552db7a8fbf545bfb2fb36c478e213f0e3c4767e2d90cf"
+      "pinHash": "sha256:1b6f2e35351441ee837c59d19c6a2b98f052f717e63583ef9c96c1e075f51751"
     }
   ],
   "hosting": {
@@ -294,6 +324,18 @@
       "description": "Live native V state, including globals and the cumulative allocation budget.",
       "classification": "Local developer input",
       "retention": "In memory until reset or release. MCP also expires idle sessions after five minutes."
+    },
+    {
+      "name": "Device registry",
+      "description": "Operator-defined model versions, bindings, routes, policy thresholds and logical ports.",
+      "classification": "Private inventory",
+      "retention": "One file managed by the operator and an in-memory snapshot until restart."
+    },
+    {
+      "name": "Network decision",
+      "description": "Eligible targets, normalized scores, exclusions, hashes and an optional translation.",
+      "classification": "Private operational data",
+      "retention": "Returned to the caller. The agent writes no request log."
     }
   ],
   "quality": {

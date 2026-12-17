@@ -2,6 +2,18 @@
 
 Run JavaScript and TypeScript with a V interpreter, embed a VM or connect a local MCP client. **Native V passed 185/185 pinned [Expo Ibex](https://github.com/expo/ibex/tree/d6968a41acdacf3c0c6f3066ce72da7a62c7573b) CLI cases.** The V compiler and VM work independently of the upstream runtime. [Results and limits](docs/compatibility.md) · [Speed and memory](docs/benchmarks.md)
 
+## Translate network requests with Ibex V
+
+The [network agent](docs/network-agent.md) maps read-only SNMP, CLI and API requests across registered firmware versions. Try a fixture round trip, then inspect the registry or connect the two local MCP tools.
+
+```sh
+mise run net-demo
+bin/ibex-net catalog
+bin/ibex-net mcp --registry examples/network/registry.json
+```
+
+The first example maps an SNMP interface index to a new API path and returns the original status code. The last four examples show how the policy handles tied targets, ambiguous commands, a missing permission and a denied intent.
+
 ## Start with the Linux x64 ZIP
 
 Extract the whole archive. Open a shell in `ibex-v/`. The supplied binaries require glibc 2.39 or later. The CLI runs directly. MCP uses Node 24 with zero npm dependencies.

@@ -33,3 +33,9 @@ flowchart LR
     IBC --> Linked[Linked Expo VM]
     Linked --> Logs
     Worker --> Linked
+    Client <-->|Read-only tools| Agent[ibex-net]
+    Reads[JSON lines] <--> Agent
+    Registry[Versioned device registry] --> Agent
+    Agent <-->|Evidence and decision| VM
+    Agent <-->|Optional local simulation| Fixture[Fixture replies]
+    Agent <-->|Authorized reads over Unix socket| Adapter[Operator device connector]

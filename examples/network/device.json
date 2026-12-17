@@ -1,0 +1,11 @@
+{
+  "id": "edge-lab",
+  "contract": "atlas@2.0",
+  "enabled": true,
+  "prior": 1,
+  "protocols": ["api", "cli"],
+  "allow": ["interface.status", "system.name"],
+  "ports": [
+    { "logical": "uplink", "cli": "xe3/1", "api": "xe17", "snmp": "317" }
+  ]
+}

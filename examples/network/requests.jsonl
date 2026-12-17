@@ -1,0 +1,8 @@
+{"source":"edge-old","targets":["edge-new"],"to":"api","request":{"protocol":"snmp","operation":"GET","oid":"1.3.6.1.2.1.2.2.1.8.1"}}
+{"source":"edge-old","targets":["edge-new","branch"],"to":"auto","request":{"protocol":"cli","command":"show interface eth1 status"}}
+{"source":"edge-new","targets":["edge-old"],"to":"snmp","request":{"protocol":"api","method":"GET","path":"/v2/interfaces/xe1/oper-state"}}
+{"source":"edge-old","targets":["edge-new"],"to":"cli","request":{"protocol":"api","method":"GET","path":"/v1/system/uptime"}}
+{"source":"edge-old","targets":["edge-new","edge-peer"],"to":"auto","request":{"protocol":"cli","command":"show interface eth1 status"}}
+{"source":"edge-old","targets":["edge-new"],"to":"api","request":{"protocol":"cli","command":"show interface eth1 st"}}
+{"source":"edge-old","targets":["branch"],"to":"api","request":{"protocol":"cli","command":"show system uptime"}}
+{"source":"edge-old","targets":["edge-new"],"to":"snmp","request":{"protocol":"cli","command":"show system contact"}}

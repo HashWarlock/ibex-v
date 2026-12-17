@@ -70,3 +70,16 @@ sh tools/conformance.sh v real-libs
 
 [tasks.release-optimized]
 run = "sh tools/optimized-release.sh"
+
+[tasks.net-build]
+run = "mkdir -p bin && v -o bin/ibex-net cmd/ibex-net"
+
+[tasks.net-release]
+run = "mkdir -p bin && v -cc gcc -prod -o bin/ibex-net cmd/ibex-net"
+
+[tasks.net-test]
+run = "v test netagent cmd/ibex-net"
+
+[tasks.net-demo]
+depends = ["net-build"]
+run = "bin/ibex-net proxy --registry examples/network/registry.json --fixtures examples/network/responses.json < examples/network/requests.jsonl"

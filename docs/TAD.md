@@ -43,3 +43,7 @@ A persistent MCP [[data:Session]] owns one V or linked worker process and a priv
 Use the same program, arguments, seed, fixed time, initial host state and deterministic callbacks for reproducible runs. The wall-clock timeout is optional and can change outcomes. A checkpoint traverses bindings and reachable cells by identity. Restoring the existing cells preserves host aliases and cycles. See [[ddr:0002-shared-state]].
 
 `mise run test` runs native unit and integration tests. `mise run demo` exercises a typed route selection. `mise run embed` executes a host callback and a rollback. `node tools/compare.mjs` after building compares primitive and object coercion with Node. A difference requires reviewing the specific expression. This finite comparison does not establish ECMAScript conformance.
+
+## Network decisions
+
+The [[component:Network agent]] validates a [[data:Device registry]] before serving requests. It matches the inbound grammar, resolves logical ports, and checks directed routes and device grants. The VM receives bounded evidence rows and a scoring policy. Each call starts from the same checkpoint. V verifies the selected template and the resulting intent before the [[api:consumes:Device connector]] can receive a read. The contract for [[data:Network decision]] and the scalar response codecs is in [the network agent guide](network-agent.md).

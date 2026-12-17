@@ -1,0 +1,103 @@
+{
+  "tools": [
+    {
+      "name": "network_catalog",
+      "description": "Read registered devices, versions and permitted translation capabilities from the local registry.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "network_translate",
+      "description": "Translate a registered device's CLI, SNMP GET or API GET into a proposed read on an expected target. Returns a policy decision with candidate probabilities. No traffic is sent.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Registered device ID whose contract defines the incoming request.",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "targets": {
+            "type": "array",
+            "description": "Expected registered target device IDs.",
+            "minItems": 1,
+            "maxItems": 16,
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1, "maxLength": 64 }
+          },
+          "to": {
+            "type": "string",
+            "description": "Preferred outbound protocol. Auto uses the target's configured order.",
+            "enum": ["auto", "api", "cli", "snmp"],
+            "default": "auto"
+          },
+          "request": {
+            "type": "object",
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "protocol": { "const": "cli" },
+                  "command": {
+                    "type": "string",
+                    "description": "One show, display or get command without shell operators.",
+                    "minLength": 1,
+                    "maxLength": 512
+                  }
+                },
+                "required": ["protocol", "command"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "protocol": { "const": "snmp" },
+                  "operation": { "const": "GET" },
+                  "oid": {
+                    "type": "string",
+                    "description": "Numeric object identifier with optional leading dot.",
+                    "minLength": 1,
+                    "maxLength": 512
+                  }
+                },
+                "required": ["protocol", "operation", "oid"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "protocol": { "const": "api" },
+                  "method": { "const": "GET" },
+                  "path": {
+                    "type": "string",
+                    "description": "Absolute API path without host, query, fragment or credentials.",
+                    "minLength": 1,
+                    "maxLength": 512
+                  }
+                },
+                "required": ["protocol", "method", "path"],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "required": ["source", "targets", "request"],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    }
+  ]
+}

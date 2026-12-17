@@ -23,3 +23,7 @@ One native V [[data:Session]] holds a program and mutable state across calls. Us
 Run trusted scripts in-process. For untrusted input, use an isolated worker with OS-level CPU, memory and I/O restrictions. A V callback executes with the host's privileges. A callback may block or perform irreversible work. The VM's accounting and capability restrictions cover only part of this boundary.
 
 Keep the original source as the portable artifact. A VIB version mismatch requires recompilation. A caller can discard a session and recreate it from source or a verified program. Checkpoints belong to one live session. See [[adr:0001-private-bytecode]] and [[ddr:0002-shared-state]].
+
+## Device translation
+
+The [[component:Network agent]] uses this VM to resolve a read from one firmware dialect into an authorized read on a registered target. The [[api:exposes:Network proxy]] accepts JSON lines. [[mcp:exposes:Ibex Network]] offers planning and catalog inspection. Both entry points use a single snapshot and the same embedded policy. Only the proxy with an explicit adapter can request a reply. See [[adr:0006-translate-registered-device-reads-through-ibex-v]].

@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "policy": {
+    "min_probability": 0.78,
+    "min_margin": 0.25,
+    "unknown_weight": 0.05,
+    "denied": [
+      "system.contact"
+    ]
+  },
+  "intents": [
+    { "id": "system.name", "kind": "text", "port": false },
+    { "id": "system.uptime", "kind": "uptime", "port": false },
+    { "id": "interface.status", "kind": "oper", "port": true },
+    { "id": "interface.in_octets", "kind": "uint", "port": true },
+    { "id": "system.contact", "kind": "text", "port": false }
+  ],
+  "contracts": [
+    {
+      "id": "atlas@1.0",
+      "bindings": [
+        { "intent": "system.name", "protocol": "cli", "pattern": "show system name", "codec": "text" },
+        { "intent": "system.name", "protocol": "api", "pattern": "/v1/system/name", "codec": "text" },
+        { "intent": "system.name", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.5.0", "codec": "text" },
+        { "intent": "system.uptime", "protocol": "cli", "pattern": "show system uptime", "codec": "seconds" },
+        { "intent": "system.uptime", "protocol": "api", "pattern": "/v1/system/uptime", "codec": "seconds" },
+        { "intent": "system.uptime", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.3.0", "codec": "ticks" },
+        {
+          "intent": "interface.status",
+          "protocol": "cli",
+          "pattern": "show interface {port} status",
+          "codec": "oper_lower"
+        },
+        {
+          "intent": "interface.status",
+          "protocol": "api",
+          "pattern": "/v1/ports/{port}/state",
+          "codec": "oper_lower"
+        },
+        {
+          "intent": "interface.status",
+          "protocol": "snmp",
+          "pattern": "1.3.6.1.2.1.2.2.1.8.{port}",
+          "codec": "oper_code"
+        },
+        {
+          "intent": "interface.in_octets",
+          "protocol": "cli",
+          "pattern": "show interface {port} statistics",
+          "codec": "uint"
+        },
+        {
+          "intent": "interface.in_octets",
+          "protocol": "api",
+          "pattern": "/v1/ports/{port}/rx",
+          "codec": "uint"
+        },
+        {
+          "intent": "interface.in_octets",
+          "protocol": "snmp",
+          "pattern": "1.3.6.1.2.1.31.1.1.1.6.{port}",
+          "codec": "uint"
+        },
+        { "intent": "system.contact", "protocol": "cli", "pattern": "show system contact", "codec": "text" },
+        { "intent": "system.contact", "protocol": "api", "pattern": "/v1/system/contact", "codec": "text" },
+        { "intent": "system.contact", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.4.0", "codec": "text" }
+      ]
+    },
+    {
+      "id": "atlas@2.0",
+      "bindings": [
+        { "intent": "system.name", "protocol": "cli", "pattern": "display hostname", "codec": "text" },
+        { "intent": "system.name", "protocol": "api", "pattern": "/v2/chassis/hostname", "codec": "text" },
+        { "intent": "system.name", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.5.0", "codec": "text" },
+        { "intent": "system.uptime", "protocol": "cli", "pattern": "display uptime", "codec": "seconds" },
+        { "intent": "system.uptime", "protocol": "api", "pattern": "/v2/chassis/uptime", "codec": "seconds" },
+        { "intent": "system.uptime", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.3.0", "codec": "ticks" },
+        {
+          "intent": "interface.status",
+          "protocol": "cli",
+          "pattern": "display port {port} state",
+          "codec": "oper_lower"
+        },
+        {
+          "intent": "interface.status",
+          "protocol": "api",
+          "pattern": "/v2/interfaces/{port}/oper-state",
+          "codec": "oper_upper"
+        },
+        {
+          "intent": "interface.status",
+          "protocol": "snmp",
+          "pattern": "1.3.6.1.2.1.2.2.1.8.{port}",
+          "codec": "oper_code"
+        },
+        {
+          "intent": "interface.in_octets",
+          "protocol": "cli",
+          "pattern": "display port {port} rx-octets",
+          "codec": "uint"
+        },
+        {
+          "intent": "interface.in_octets",
+          "protocol": "api",
+          "pattern": "/v2/interfaces/{port}/in-octets",
+          "codec": "uint"
+        },
+        {
+          "intent": "interface.in_octets",
+          "protocol": "snmp",
+          "pattern": "1.3.6.1.2.1.31.1.1.1.6.{port}",
+          "codec": "uint"
+        },
+        { "intent": "system.contact", "protocol": "cli", "pattern": "display contact", "codec": "text" },
+        { "intent": "system.contact", "protocol": "api", "pattern": "/v2/chassis/contact", "codec": "text" },
+        { "intent": "system.contact", "protocol": "snmp", "pattern": "1.3.6.1.2.1.1.4.0", "codec": "text" }
+      ]
+    },
+    {
+      "id": "summit@3.1",
+      "bindings": [
+        { "intent": "system.name", "protocol": "cli", "pattern": "show hostname", "codec": "text" },
+        { "intent": "system.name", "protocol": "api", "pattern": "/api/name", "codec": "text" },
+        { "intent": "system.uptime", "protocol": "cli", "pattern": "show uptime", "codec": "seconds" },
+        { "intent": "system.uptime", "protocol": "api", "pattern": "/api/uptime", "codec": "seconds" },
+        {
+          "intent": "interface.status",
+          "protocol": "cli",
+          "pattern": "show port {port} link",
+          "codec": "oper_lower"
+        },
+        {
+          "intent": "interface.status",
+          "protocol": "api",
+          "pattern": "/api/ports/{port}/link",
+          "codec": "oper_lower"
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "from": "atlas@1.0",
+      "to": "atlas@2.0",
+      "allow": [
+        "system.name",
+        "system.uptime",
+        "interface.status",
+        "interface.in_octets",
+        "system.contact"
+      ]
+    },
+    {
+      "from": "atlas@2.0",
+      "to": "atlas@1.0",
+      "allow": [
+        "system.name",
+        "system.uptime",
+        "interface.status",
+        "interface.in_octets",
+        "system.contact"
+      ]
+    },
+    {
+      "from": "atlas@1.0",
+      "to": "atlas@1.0",
+      "allow": [
+        "system.name",
+        "system.uptime",
+        "interface.status",
+        "interface.in_octets",
+        "system.contact"
+      ]
+    },
+    {
+      "from": "atlas@2.0",
+      "to": "atlas@2.0",
+      "allow": [
+        "system.name",
+        "system.uptime",
+        "interface.status",
+        "interface.in_octets",
+        "system.contact"
+      ]
+    },
+    {
+      "from": "atlas@1.0",
+      "to": "summit@3.1",
+      "allow": [
+        "system.name",
+        "interface.status"
+      ]
+    },
+    {
+      "from": "atlas@2.0",
+      "to": "summit@3.1",
+      "allow": [
+        "system.name",
+        "interface.status"
+      ]
+    }
+  ],
+  "devices": [
+    {
+      "id": "edge-old",
+      "contract": "atlas@1.0",
+      "enabled": true,
+      "prior": 1,
+      "protocols": [
+        "snmp",
+        "cli",
+        "api"
+      ],
+      "allow": [
+        "system.name",
+        "system.uptime",
+        "interface.status",
+        "interface.in_octets",
+        "system.contact"
+      ],
+      "ports": [
+        { "logical": "uplink", "cli": "eth1", "api": "1", "snmp": "1" },
+        { "logical": "access", "cli": "eth2", "api": "2", "snmp": "2" }
+      ]
+    },
+    {
+      "id": "edge-new",
+      "contract": "atlas@2.0",
+      "enabled": true,
+      "prior": 1,
+      "protocols": [
+        "api",
+        "snmp",
+        "cli"
+      ],
+      "allow": [
+        "system.name",
+        "system.uptime",
+        "interface.status",
+        "interface.in_octets",
+        "system.contact"
+      ],
+      "ports": [
+        { "logical": "uplink", "cli": "xe1/1", "api": "xe1", "snmp": "101" },
+        { "logical": "access", "cli": "xe1/2", "api": "xe2", "snmp": "102" }
+      ]
+    },
+    {
+      "id": "edge-peer",
+      "contract": "atlas@2.0",
+      "enabled": true,
+      "prior": 1,
+      "protocols": [
+        "cli",
+        "api",
+        "snmp"
+      ],
+      "allow": [
+        "system.name",
+        "system.uptime",
+        "interface.status",
+        "interface.in_octets",
+        "system.contact"
+      ],
+      "ports": [
+        { "logical": "uplink", "cli": "xe2/1", "api": "xe9", "snmp": "201" }
+      ]
+    },
+    {
+      "id": "branch",
+      "contract": "summit@3.1",
+      "enabled": true,
+      "prior": 0.2,
+      "protocols": [
+        "cli",
+        "api"
+      ],
+      "allow": [
+        "system.name",
+        "system.uptime",
+        "interface.status"
+      ],
+      "ports": [
+        { "logical": "uplink", "cli": "ge0/4", "api": "4", "snmp": "4" }
+      ]
+    }
+  ]
+}
