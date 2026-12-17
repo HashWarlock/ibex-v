@@ -1,0 +1,1 @@
+Ibex V 0.6.0 skipped the empty collection and passed 2,000 stateful calls and a reset across 98 collections.

@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "id": "ibex-v",
+    "status": "draft",
+    "lastGenerated": "2026-12-14T04:20:38.353Z",
+    "sources": [
+      "https://github.com/expo/ibex",
+      "https://github.com/expo/ibex/blob/main/llp/0000-ibex3.explainer.md",
+      "https://github.com/expo/ibex/tree/d6968a41acdacf3c0c6f3066ce72da7a62c7573b"
+    ],
+    "digest": "sha256:e9794c61f44ac9045f2a1299d6a6957dfda2c1ce840ebd3cd7b8ac1e745806ca"
+  },
+  "identity": {
+    "name": "Ibex V",
+    "aliases": [
+      "ibex-v"
+    ],
+    "description": "Run JavaScript and TypeScript in V or with Expo Ibex. Reuse bytecode, keep V and linked VM sessions alive, and compare executions over local MCP.",
+    "source": "manual"
+  },
+  "classification": {
+    "portfolio": "Developer tools",
+    "productFamily": "Language runtimes",
+    "productTopic": "Embedded scripting",
+    "tier": "Experimental",
+    "lifecycle": "Prototype",
+    "sourcing": "In-house",
+    "vendor": ""
+  },
+  "people": {
+    "productOwner": {
+      "id": "",
+      "name": "",
+      "source": "GitHub"
+    },
+    "technicalOwner": {
+      "id": "",
+      "name": "",
+      "source": "GitHub"
+    },
+    "supportTeam": {
+      "id": "",
+      "name": "",
+      "source": "GitHub"
+    }
+  },
+  "components": [
+    {
+      "name": "Compiler",
+      "kind": "module",
+      "repoUrl": "",
+      "description": "Parse source and emit stack instructions.",
+      "language": "V",
+      "visibility": "",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "Local source in ibex/compiler.v"
+    },
+    {
+      "name": "Bytecode",
+      "kind": "module",
+      "repoUrl": "",
+      "description": "Encode, decode and verify VIB programs.",
+      "language": "V",
+      "visibility": "",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "Local source in ibex/codec.v"
+    },
+    {
+      "name": "Interpreter",
+      "kind": "module",
+      "repoUrl": "",
+      "description": "Run guest code without a JIT and account for execution limits.",
+      "language": "V",
+      "visibility": "",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "Local source in ibex/vm.v"
+    },
+    {
+      "name": "Builtins",
+      "kind": "module",
+      "repoUrl": "",
+      "description": "Expose deterministic primitives and host capabilities.",
+      "language": "V",
+      "visibility": "",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "Local source in ibex/builtins.v"
+    },
+    {
+      "name": "Embedding",
+      "kind": "library",
+      "repoUrl": "",
+      "description": "Share reference values with a V application and checkpoint state.",
+      "language": "V",
+      "visibility": "",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "Local source in ibex/session.v"
+    },
+    {
+      "name": "CLI",
+      "kind": "command",
+      "repoUrl": "",
+      "description": "Run source and bytecode, compile, disassemble and report diagnostics.",
+      "language": "V",
+      "visibility": "",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "Local source in cmd/ibex-v/main.v"
+    },
+    {
+      "name": "Expo",
+      "kind": "runtime",
+      "language": "Rust",
+      "repoUrl": "https://github.com/expo/ibex",
+      "description": "Pinned Expo Ibex compiler, runtimes, AOT library and agent worker.",
+      "visibility": "public",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "d6968a41acdacf3c0c6f3066ce72da7a62c7573b"
+    },
+    {
+      "name": "MCP",
+      "kind": "server",
+      "language": "JavaScript",
+      "repoUrl": "",
+      "description": "Expose 12 local tools for execution, inspection, bytecode caching, replay and persistent V and linked sessions.",
+      "visibility": "",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "mcp/server.mjs"
+    },
+    {
+      "name": "Linked VM",
+      "kind": "module",
+      "repoUrl": "",
+      "description": "Execute Expo IBC inside V through the pinned Rust library, loaded on demand or linked statically.",
+      "language": "V",
+      "visibility": "",
+      "lastPush": null,
+      "archived": false,
+      "matchedBy": "Local source in linked/"
+    }
+  ],
+  "documents": {
+    "sad": "docs/SAD.md",
+    "tad": "docs/TAD.md",
+    "networkDiagram": "docs/network.mmd",
+    "other": [
+      "docs/format.md",
+      "docs/compatibility.md",
+      "docs/build-expo.md",
+      "docs/bytecode-cache.md",
+      "docs/benchmarks.md"
+    ]
+  },
+  "apis": {
+    "exposes": [
+      {
+        "name": "CLI",
+        "protocol": "stdio",
+        "contract": "docs/cli.md",
+        "description": "Source, bytecode and machine-readable execution reports."
+      },
+      {
+        "name": "Embedding",
+        "protocol": "V",
+        "contract": "docs/embedding.md",
+        "description": "Embedded VM calls, shared host values and session checkpoints."
+      },
+      {
+        "name": "Expo client",
+        "protocol": "V",
+        "contract": "docs/expo-embedding.md",
+        "description": "Execute JS and TS or compiled IBC from a V host using a fresh Expo process."
+      },
+      {
+        "name": "Linked embedding",
+        "protocol": "V",
+        "contract": "docs/linked-embedding.md",
+        "description": "Initialize a local IBC session and call its functions in process."
+      }
+    ],
+    "consumes": [
+      {
+        "name": "Expo CLI",
+        "protocol": "stdio",
+        "contract": "docs/build-expo.md",
+        "description": "Pinned Rust compiler and runtime for Expo IBC v2 compatibility."
+      }
+    ]
+  },
+  "mcps": {
+    "exposes": [
+      {
+        "name": "Ibex",
+        "protocol": "stdio",
+        "contract": "docs/mcp.md",
+        "description": "Inspect, check, run, compare, compile, replay, manage V and linked sessions and clear the bytecode cache."
+      }
+    ],
+    "consumes": []
+  },
+  "integrations": [
+    {
+      "target": "Expo Ibex",
+      "targetId": "expo/ibex",
+      "via": "Expo CLI",
+      "direction": "outbound",
+      "purpose": "Compile source and run Expo IBC v2 locally.",
+      "source": "https://github.com/expo/ibex/tree/d6968a41acdacf3c0c6f3066ce72da7a62c7573b"
+    }
+  ],
+  "decisions": {
+    "location": "docs/decisions",
+    "count": 5,
+    "examples": [
+      "docs/decisions/ADR-0001-private-bytecode.md",
+      "docs/decisions/ADR-0003-expo-compatibility.md",
+      "docs/decisions/ADR-0005-native-optimization.md"
+    ]
+  },
+  "approver": {
+    "id": "",
+    "name": "",
+    "source": "GitHub"
+  },
+  "stack": "v-cli",
+  "traits": [
+    "api",
+    "runtime",
+    "mcp"
+  ],
+  "technology": [
+    {
+      "name": "Rust",
+      "version": "1.99.1",
+      "pinFile": "mise.expo.toml",
+      "pinHash": "sha256:521df9869f93b9dec95b16d780ca066208c1282e6ae2d0fb967b2303b37771a3"
+    },
+    {
+      "name": "Expo Ibex",
+      "version": "d6968a41acdacf3c0c6f3066ce72da7a62c7573b",
+      "pinFile": "tools/build-expo.sh",
+      "pinHash": "sha256:530886ded278debb46373ba7455757ff0113941b5b111130e07fd942f795b9d4"
+    },
+    {
+      "name": "vlang",
+      "version": "0.5.3",
+      "pinFile": "mise.toml",
+      "pinHash": "sha256:d6dba8f9a971627975552db7a8fbf545bfb2fb36c478e213f0e3c4767e2d90cf"
+    },
+    {
+      "name": "Node.js",
+      "version": "24.22.3",
+      "pinFile": "mise.toml",
+      "pinHash": "sha256:d6dba8f9a971627975552db7a8fbf545bfb2fb36c478e213f0e3c4767e2d90cf"
+    }
+  ],
+  "hosting": {
+    "type": "Embedded or local process",
+    "environments": [
+      "development"
+    ]
+  },
+  "dataObjects": [
+    {
+      "name": "Program",
+      "description": "Versioned instructions, functions and source locations for one script."
+    },
+    {
+      "name": "Value",
+      "description": "A runtime value shared with a V embedding host."
+    },
+    {
+      "name": "Report",
+      "description": "Captured logs, completion, failure and fuel consumption."
+    },
+    {
+      "name": "Checkpoint",
+      "description": "In-memory image of bindings, cells, random state and remaining allocation budget."
+    },
+    {
+      "name": "Artifact",
+      "description": "Compiled bytecode with an engine, source digest and SHA-256 address.",
+      "classification": "Local developer input",
+      "retention": "MCP retains eight entries until eviction, clear or disconnect. Optional CLI cache retains 64 slots across launches."
+    },
+    {
+      "name": "Session",
+      "description": "Live native V state, including globals and the cumulative allocation budget.",
+      "classification": "Local developer input",
+      "retention": "In memory until reset or release. MCP also expires idle sessions after five minutes."
+    }
+  ],
+  "quality": {
+    "missingMustFields": [
+      "people.productOwner.id",
+      "people.productOwner.name",
+      "people.technicalOwner.id",
+      "people.technicalOwner.name",
+      "people.supportTeam.id",
+      "people.supportTeam.name",
+      "approver.id",
+      "approver.name"
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,9 @@
+Direct Expo baseline with ibex3c and ibex3 defaults.
+Interpreter suite against v24.22.3 or each fixture's expected output.
+  PASS  zod-like-schema-validator
+  PASS  reactive-signals-proxy-store
+  PASS  async-effect-task-pipeline
+  PASS  recursive-descent-query-parser
+  PASS  multi-file-ts-module-graph
+
+Real-libs (interpreter): 5/5 passed, 0 failed.

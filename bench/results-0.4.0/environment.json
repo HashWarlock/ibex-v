@@ -1,0 +1,200 @@
+{
+  "utc": "2026-12-13T22:25:23.791090+00:00",
+  "quick": false,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cpu_max": "400000 100000",
+  "memory_max": "17179869184",
+  "python": "3.12.14",
+  "v": "V 0.5.3 c53fad0",
+  "cc": "cc (Debian 14.2.0-19) 14.2.0",
+  "seed": 8053,
+  "cli_flags": [
+    "--fuel",
+    "1000000",
+    "--seed",
+    "1",
+    "--now-ms",
+    "0",
+    "--max-heap-mb",
+    "32"
+  ],
+  "rounds": 40,
+  "warmups": 5,
+  "embedded_iterations": 1000,
+  "embedded_warmups": 10,
+  "versions": {
+    "previous": "0.3.0",
+    "current": "0.4.0",
+    "ibex3": "ibex3 0.1.0 (ibc v2)",
+    "ibex3c": "ibex3c 0.1.0 (ibc v2)",
+    "node": "v24.22.3"
+  },
+  "binaries": {
+    "previous": {
+      "bytes": 875832,
+      "sha256": "67020cd8fa3b51828b5cfb41026d0031e6d6cf42a646c7059bd889ef54b96a47"
+    },
+    "current": {
+      "bytes": 9238008,
+      "sha256": "3ae9d209e5a5a47c54b210190cf58c21df515f38bd95dd5e3425e022fdcfb235"
+    },
+    "ibex3": {
+      "bytes": 4100280,
+      "sha256": "a3ac099156474b2ac6d7c4099640c9fde682826e1ad0949a2010cbe03806e47f"
+    },
+    "ibex3c": {
+      "bytes": 13559456,
+      "sha256": "66dc980e52bf0df076499b0ecf28e1fcc5fcb5c5eeb554e62e3f042522ee3395"
+    },
+    "node": {
+      "bytes": 126891984,
+      "sha256": "a7ec1b37e6ff9d187e4198c5b6df9a4eb1c74dd31804fb3bac55cc4ceca1ac01"
+    },
+    "expo_host": {
+      "bytes": 3864944,
+      "sha256": "77cf1bb439ecf5f72f4c212c00f35470a0d1632ac370f3db7e5bd3adf0507bd7"
+    },
+    "embedded": {
+      "bytes": 1655096,
+      "sha256": "8e3b042c4bd313ba449a0f354f4df5ba7f6da0fcb7d68a82151df7e2362e1735"
+    },
+    "linked-host": {
+      "bytes": 7773888,
+      "sha256": "c1f15b49624de3f8ee0b107b0f799ec0cb084a55376168d81088c3b7c287457d"
+    },
+    "linked_archive": {
+      "bytes": 27367542,
+      "sha256": "cdf12d490e45cea1021b3ec627e77d8edf729429feee15f0631f185e2830f60b"
+    }
+  },
+  "fixtures": {
+    "quote": {
+      "expected": "5080",
+      "source": {
+        "bytes": 493,
+        "sha256": "2fc1bab717a50c657bf0126455643c5175c80938aab74d1a98693b5ccfd45b68"
+      },
+      "previous_vib": {
+        "bytes": 1542,
+        "sha256": "b20521aeda91a0a54b066622302b743f498b4d2311dc4f773fc28b0f66271764"
+      },
+      "vib": {
+        "bytes": 1538,
+        "sha256": "7e05f485a2f8dbe749ab37b5556a263e408e6d1e05ce932585080d28910a0332"
+      },
+      "ibc": {
+        "bytes": 460,
+        "sha256": "8dc87d9df40af4e5668cd9408169bf98999b760d5d0eacd0ec804608c123ff68"
+      }
+    },
+    "batch": {
+      "expected": "2540000",
+      "source": {
+        "bytes": 602,
+        "sha256": "8c33e73445689c605131608229c50dc38024d80b10cf3ba9feb97447e0cd3503"
+      },
+      "previous_vib": {
+        "bytes": 1986,
+        "sha256": "26e8652bece62538c050980c02c145e09692318d7eaba4acf76dab658efa82b6"
+      },
+      "vib": {
+        "bytes": 1978,
+        "sha256": "54e66225b599f8d3a16f95ea60238012352b72a1feb54afa5e447691b31da5d4"
+      },
+      "ibc": {
+        "bytes": 486,
+        "sha256": "21ce3e8fe3ba364756221a3a54c891a6dc4b20d6270deb7875458f3dc803e35b"
+      }
+    },
+    "arithmetic": {
+      "expected": "254854",
+      "source": {
+        "bytes": 109,
+        "sha256": "7de1e75c60d8d9d229adbf6957ee213b3d32191adb2850acdadc5c08ea3a9d61"
+      },
+      "previous_vib": {
+        "bytes": 705,
+        "sha256": "af9ad06e82b2004d709600acbd311c65169fbf3db1da472bfe4e593733313046"
+      },
+      "vib": {
+        "bytes": 701,
+        "sha256": "540ba4fe02b44bcc74eba025869ca4c423862673e347f272eeef78a397a7e639"
+      },
+      "ibc": {
+        "bytes": 245,
+        "sha256": "167d78742b851ba7116d66f73093b2dba88f4c23abc948554194fb4b099ba30b"
+      }
+    },
+    "json": {
+      "expected": "43000",
+      "source": {
+        "bytes": 388,
+        "sha256": "aa0e0c5c811c68173c1b57ab4611c3b2691fe53d7e7ef02f9d2cb30b731fd3bc"
+      },
+      "previous_vib": {
+        "bytes": 1533,
+        "sha256": "0147259019d6e01db2b373d4c30462970cc9e0e730c62cafafe87aaad3b23bb4"
+      },
+      "vib": {
+        "bytes": 1521,
+        "sha256": "e36c38efd129297c0b3a07b939440e303e344d5a1e07f258b61f25778a2b5de7"
+      },
+      "ibc": {
+        "bytes": 757,
+        "sha256": "7320ad0781c7350448678f8d6be5c919179213b19ef15924c1abd36acfff31df"
+      }
+    },
+    "batch5000": {
+      "expected": "25400000",
+      "source": {
+        "bytes": 603,
+        "sha256": "3a5b7d91c34c8f2956689acafa4689b8eecc7f3ab52dbea6d2379f945174e937"
+      },
+      "previous_vib": {
+        "bytes": 1991,
+        "sha256": "251ba32f79873b6dca1015805163da58187627a77119784b220ce834bc802a05"
+      },
+      "vib": {
+        "bytes": 1983,
+        "sha256": "ff03d35821beebfebf827e3700a07f37e5ed151ed587c856c962a703e30763df"
+      },
+      "ibc": {
+        "bytes": 494,
+        "sha256": "084cce0a4fcfdb6410b00fdffacbc0b711f590ecb9ed30e86f8caf05bb609302"
+      }
+    }
+  },
+  "embedded_build_flags": [
+    "-prod"
+  ],
+  "policy_sha256": "50d4cd9d2a2c2929f2dc3a36e3b6606e3ce634fb71e7834e24718aba591c5800",
+  "expected_quote": 5080,
+  "scripts": {
+    "bench/parity.py": "0bc507fea2c8ce502f3388c325e1391bdbe13f6cac1a8582078c4b703d9eadfd",
+    "bench/run.py": "d15246585a1d28378075be21f0a9270c25bb89221ca13417ba883f443c21f3d0",
+    "bench/observe.c": "6ff3f133fbf5fe30a8781506873fc8a5d97313fb28573aacf39a251dfb252dba",
+    "bench/embedded/main.v": "082d8087f5a71b2b6d629cbc61070e50a0d0b9c086eb8c7edea03f26e1cc9d60",
+    "bench/linked-host/main.v": "6ca3c293b1d19c78ccf1a7c552043a0cf65688590a3a8dce0abe7ba301389229",
+    "bench/embedded/node.mjs": "28fa5e55f947012a9875dcb7910a332bc937a96704426ddd089063d6200f308c"
+  },
+  "policy_ibc": {
+    "bytes": 425,
+    "sha256": "4cd5161fe64b27ac20d0fbbad5a7ab3bd50faaf96ab84cbcc7f2434e19a6cdd1"
+  },
+  "embedded_order": [
+    "v.no-memo",
+    "node",
+    "expo",
+    "v",
+    "linked"
+  ],
+  "end_utc": "2026-12-13T22:26:17.863441+00:00"
+}

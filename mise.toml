@@ -1,0 +1,72 @@
+[tools]
+vlang = "0.5.3"
+node = "24.22.3"
+
+[tasks.build]
+run = "mkdir -p bin && v -o bin/ibex-v cmd/ibex-v"
+
+[tasks.test]
+run = "v test ."
+
+[tasks.start]
+run = "v run cmd/ibex-v"
+
+[tasks.demo]
+depends = ["build"]
+run = "bin/ibex-v --json examples/routes.ts"
+
+[tasks.embed]
+run = "v run examples/embed"
+
+[tasks.release]
+run = "mkdir -p bin && v -prod -cflags -DGC_INITIAL_HEAP_SIZE=524288 -o bin/ibex-v cmd/ibex-v"
+
+[tasks.mcp]
+run = "node mcp/server.mjs"
+
+[tasks.mcp-test]
+run = "node mcp/test.mjs && node mcp/sessions-test.mjs"
+
+[tasks.mcp-config]
+run = "node mcp/config.mjs"
+
+[tasks.compat]
+run = "node tools/compatibility.mjs"
+
+[tasks.conformance]
+run = """
+sh tools/conformance.sh expo
+sh tools/conformance.sh expo test262-core
+sh tools/conformance.sh expo real-libs
+"""
+
+[tasks.expo]
+run = "sh tools/build-expo.sh"
+
+[tasks.expo-embed]
+run = "v run examples/compat"
+
+[tasks.mcp-conformance]
+run = "node tools/mcp-conformance.mjs"
+
+[tasks.release-linked]
+run = "mkdir -p bin && v -cc gcc -prod -cflags -DGC_INITIAL_HEAP_SIZE=524288 -d ibex_linked -d ibex_linked_shared -o bin/ibex-v cmd/ibex-v"
+
+[tasks.release-linked-static]
+run = "mkdir -p bin && v -cc gcc -prod -cflags -DGC_INITIAL_HEAP_SIZE=524288 -d ibex_linked -o bin/ibex-v cmd/ibex-v"
+
+[tasks.test-linked-shared]
+run = "sh linked/test-shared.sh"
+
+[tasks.test-linked]
+run = "v -cc gcc -d ibex_linked test cmd/ibex-v linked"
+
+[tasks.conformance-v]
+run = """
+sh tools/conformance.sh v
+sh tools/conformance.sh v test262-core
+sh tools/conformance.sh v real-libs
+"""
+
+[tasks.release-optimized]
+run = "sh tools/optimized-release.sh"

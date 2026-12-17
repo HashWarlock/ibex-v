@@ -1,0 +1,10 @@
+.hashstack/
+/bin/
+mise.local.toml
+node_modules/
+
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example

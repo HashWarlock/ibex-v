@@ -1,0 +1,111 @@
+{
+  "utc": "2026-12-13T20:37:41.538507+00:00",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cpu_max": "400000 100000",
+  "memory_max": "17179869184",
+  "python": "3.12.14",
+  "node": "v24.22.3",
+  "v": "V 0.5.3 c53fad0",
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "clang": "Debian clang version 19.1.7 (3+b1)",
+  "ibex_v": "0.3.0",
+  "ibex3": "ibex3 0.1.0 (ibc v2)",
+  "ibex3c": "ibex3c 0.1.0 (ibc v2)",
+  "binaries": {
+    "ibex-v": {
+      "sha256": "67020cd8fa3b51828b5cfb41026d0031e6d6cf42a646c7059bd889ef54b96a47",
+      "bytes": 875832
+    },
+    "ibex3": {
+      "sha256": "a3ac099156474b2ac6d7c4099640c9fde682826e1ad0949a2010cbe03806e47f",
+      "bytes": 4100280
+    },
+    "ibex3c": {
+      "sha256": "66dc980e52bf0df076499b0ecf28e1fcc5fcb5c5eeb554e62e3f042522ee3395",
+      "bytes": 13559456
+    },
+    "node": {
+      "sha256": "a7ec1b37e6ff9d187e4198c5b6df9a4eb1c74dd31804fb3bac55cc4ceca1ac01",
+      "bytes": 126891984
+    }
+  },
+  "seed": 8053,
+  "warmups": 5,
+  "rounds": 40,
+  "compile_rounds": 9,
+  "embedded_iterations": 1000,
+  "embedded_warmups": 10,
+  "fixtures": {
+    "minimal": {
+      "source_bytes": 17,
+      "source_sha256": "7df141f2f2a2a4700c0ecbb0e6ca3ddcfbc56ae7c8d4eabcce03fc47be491ab1",
+      "expected": "42",
+      "bytes": {
+        "v.vib": 189,
+        "expo.ibc": 198,
+        "expo.aot": 3826776
+      }
+    },
+    "quote": {
+      "source_bytes": 493,
+      "source_sha256": "2fc1bab717a50c657bf0126455643c5175c80938aab74d1a98693b5ccfd45b68",
+      "expected": "5080",
+      "bytes": {
+        "v.vib": 1545,
+        "expo.ibc": 460,
+        "expo.aot": 3855448
+      }
+    },
+    "batch": {
+      "source_bytes": 602,
+      "source_sha256": "8c33e73445689c605131608229c50dc38024d80b10cf3ba9feb97447e0cd3503",
+      "expected": "2540000",
+      "bytes": {
+        "v.vib": 1989,
+        "expo.ibc": 494,
+        "expo.aot": 3859544
+      }
+    },
+    "arithmetic": {
+      "source_bytes": 109,
+      "source_sha256": "7de1e75c60d8d9d229adbf6957ee213b3d32191adb2850acdadc5c08ea3a9d61",
+      "expected": "254854",
+      "bytes": {
+        "v.vib": 708,
+        "expo.ibc": 245,
+        "expo.aot": 3830872
+      }
+    },
+    "json": {
+      "source_bytes": 388,
+      "source_sha256": "aa0e0c5c811c68173c1b57ab4611c3b2691fe53d7e7ef02f9d2cb30b731fd3bc",
+      "expected": "43000",
+      "bytes": {
+        "v.vib": 1536,
+        "expo.ibc": 757,
+        "expo.aot": 3904600
+      }
+    },
+    "routes": {
+      "source_bytes": 667,
+      "source_sha256": "5114335bb8376dc4bbd07a57d35b8542cff9baa16930e86a16ce06f9ae50f691",
+      "expected": "Take Pines (15 min)",
+      "bytes": {
+        "v.vib": 1625,
+        "expo.ibc": 696,
+        "expo.aot": 3867736
+      }
+    }
+  },
+  "server_prlimit": true,
+  "quick": false,
+  "end_utc": "2026-12-13T20:38:21.168219+00:00"
+}

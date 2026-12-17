@@ -1,0 +1,3 @@
+# Optional source rebuild of the pinned upstream tools with mise -E expo.
+[tools]
+rust = "1.99.1"

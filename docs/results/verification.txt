@@ -1,0 +1,58 @@
+Ibex V 0.6.0 release verification, Linux x86-64
+d2534a860d34c0d15bc3f04548f1abaff8d524406552a79ef18da19f77d39efe  bin/ibex-v
+cdf12d490e45cea1021b3ec627e77d8edf729429feee15f0631f185e2830f60b  bin/libibex_linked.a
+dec2c956d9804287155232e3d9badb395acc047a5e4ae058e60abf330699b64e  bin/libibex_linked.so
+1f32ad93a729ff8c78e4b78827c5c032a883140a575473a5b11a4a9e4ea85a37  bin/ibex3
+481cd40af1771d6ea22db1ced24f160b9359dfd16a4b69ce0656bbe9c638f977  bin/ibex3c
+
+Pinned Expo checkout and unchanged upstream fixture files
+d6968a41acdacf3c0c6f3066ce72da7a62c7573b
+5997b3eaa9031fc3ea798776d3a8972317630e613f69cac33197cc71eb1c9c27  tools/upstream/tests/conformance.mjs
+4d141d4488f0e2a9088ed3d3f06f85ce6a67722a2de5eaf4ddb8f996cb92f005  tools/upstream/tests/test262-core.mjs
+05903b372f4e013a31ca7e7f0654f2de5ff3ff987c1c01dc72930433202bbf95  tools/upstream/tests/real-libs.mjs
+
+Standalone V without sibling runtimes or shared library
+Test262-core (interpreter): 107/107 active passed, 0 failed, 0 pending (total 107 cases).
+Conformance summary: 73/73 passed, 0 failed.
+Real-libs (interpreter): 5/5 passed, 0 failed.
+
+v
+Test262-core (interpreter): 107/107 active passed, 0 failed, 0 pending (total 107 cases).
+Conformance summary: 73/73 passed, 0 failed.
+Real-libs (interpreter): 5/5 passed, 0 failed.
+
+linked
+Test262-core (interpreter): 107/107 active passed, 0 failed, 0 pending (total 107 cases).
+Conformance summary: 73/73 passed, 0 failed.
+Real-libs (interpreter): 5/5 passed, 0 failed.
+
+expo
+Test262-core (interpreter): 107/107 active passed, 0 failed, 0 pending (total 107 cases).
+Conformance summary: 73/73 passed, 0 failed.
+Real-libs (interpreter): 5/5 passed, 0 failed.
+
+direct
+Test262-core (interpreter): 107/107 active passed, 0 failed, 0 pending (total 107 cases).
+Conformance summary: 73/73 passed, 0 failed.
+Real-libs (interpreter): 5/5 passed, 0 failed.
+
+mise run test
+Summary for all V _test.v files: 45 passed, 45 total. Elapsed time: 10724 ms, on 2 parallel jobs. Comptime: 18147 ms. Runtime: 2404 ms.
+
+mise run test-linked
+Summary for all V _test.v files: 8 passed, 8 total. Elapsed time: 12053 ms, on 2 parallel jobs. Comptime: 17812 ms. Runtime: 156 ms.
+
+mise run test-linked-shared
+Shared runtime, CLI, loader and ABI checks passed.
+
+python3 tools/compare-release.py --dispatch
+294 complete reports matched including fuel, error status and trace
+python3 tools/compare-release.py <0.5.0 CLI>
+294 complete reports matched including fuel, error status and trace
+
+v via MCP ibex_run: 184/184 single-source fixtures. Multi-file imports are CLI-only.
+linked via MCP ibex_run: 184/184 single-source fixtures. Multi-file imports are CLI-only.
+expo via MCP ibex_run: 184/184 single-source fixtures. Multi-file imports are CLI-only.
+Official SDK verified 12 listed tools, IBC replay, cache reuse and sessions for [ 'v', 'linked' ]
+9200 expressions compared with Node v24.22.3, 0 mismatches
+25/26 shared matches, 1 documented difference, 26/26 Expo wrapper passes, 0 unexpected failures

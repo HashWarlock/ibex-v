@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/../.." && pwd)
+[ "$#" -eq 1 ] || exit 2
+case "$1" in *.ibc) ;; *) exit 2 ;; esac
+case "$IBEX_V_TEST_ENGINE" in
+    v) input=${1%.ibc}.vib ;;
+    linked|expo) input=$1 ;;
+    *) exit 2 ;;
+esac
+exec "$root/bin/ibex-v" --engine "$IBEX_V_TEST_ENGINE" run \
+    --fuel 1000000 --max-heap-mb 32 --seed 1 --now-ms 0 "$input"

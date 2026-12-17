@@ -1,0 +1,1068 @@
+{
+  "versions": {
+    "ibex-v": "0.6.0",
+    "ibex3c": "ibex3c 0.1.0 (ibc v2)",
+    "ibex3": "ibex3 0.1.0 (ibc v2)"
+  },
+  "strict": false,
+  "summary": {
+    "matched": 25,
+    "shared": 26,
+    "expoPassed": 26,
+    "expoChecks": 26,
+    "knownDifferences": 1,
+    "failures": 0
+  },
+  "results": [
+    {
+      "group": "shared",
+      "file": "arithmetic.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "524",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "524",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "524",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "524",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "524",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "coercion.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "true/false/15/true",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "true/false/15/true",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "true/false/15/true",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "true/false/15/true",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "true/false/15/true",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "short-circuit.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "0",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "0",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "0",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "0",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "0",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "optional-chain.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "closure.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "9",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "9",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "9",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "9",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "9",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "loop-captures.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "3",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "3",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "3",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "3",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "3",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "loop-control.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "arrays.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "20",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "20",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "20",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "20",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "20",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "alias.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "4",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "json.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "{\"data\":[1,2,3]}",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "{\"data\":[1,2,3]}",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "{\"data\":[1,2,3]}",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "{\"data\":[1,2,3]}",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "{\"data\":[1,2,3]}",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "text.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "λ/OAK/AK",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "λ/OAK/AK",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "λ/OAK/AK",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "λ/OAK/AK",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "λ/OAK/AK",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "math.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "26",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "26",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "26",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "26",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "26",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "clock.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "1700000000000",
+        "logs": [
+          {
+            "level": "log",
+            "message": "now 1700000000000"
+          }
+        ],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "1700000000000",
+        "logs": [
+          {
+            "level": "log",
+            "message": "now 1700000000000"
+          }
+        ],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "1700000000000",
+        "logs": [
+          {
+            "level": "log",
+            "message": "now 1700000000000"
+          }
+        ],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "1700000000000",
+        "logs": [
+          {
+            "level": "log",
+            "message": "now 1700000000000"
+          }
+        ],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "1700000000000",
+        "logs": [
+          {
+            "level": "log",
+            "message": "now 1700000000000"
+          }
+        ],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "seed.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "4.1068970446644926e-10,0.4375271243370712,0.7552509159009609",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "4.1068970446644926e-10,0.4375271243370712,0.7552509159009609",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "4.1068970446644926e-10,0.4375271243370712,0.7552509159009609",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "4.1068970446644926e-10,0.4375271243370712,0.7552509159009609",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "4.1068970446644926e-10,0.4375271243370712,0.7552509159009609",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "console.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "true",
+        "logs": [
+          {
+            "level": "info",
+            "message": "a"
+          },
+          {
+            "level": "warn",
+            "message": "b"
+          },
+          {
+            "level": "error",
+            "message": "c"
+          }
+        ],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "true",
+        "logs": [
+          {
+            "level": "info",
+            "message": "a"
+          },
+          {
+            "level": "warn",
+            "message": "b"
+          },
+          {
+            "level": "error",
+            "message": "c"
+          }
+        ],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "true",
+        "logs": [
+          {
+            "level": "info",
+            "message": "a"
+          },
+          {
+            "level": "warn",
+            "message": "b"
+          },
+          {
+            "level": "error",
+            "message": "c"
+          }
+        ],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "true",
+        "logs": [
+          {
+            "level": "info",
+            "message": "a"
+          },
+          {
+            "level": "warn",
+            "message": "b"
+          },
+          {
+            "level": "error",
+            "message": "c"
+          }
+        ],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "true",
+        "logs": [
+          {
+            "level": "info",
+            "message": "a"
+          },
+          {
+            "level": "warn",
+            "message": "b"
+          },
+          {
+            "level": "error",
+            "message": "c"
+          }
+        ],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "routes.ts",
+      "expo": {
+        "exitCode": 0,
+        "result": "15",
+        "logs": [
+          {
+            "level": "log",
+            "message": "Take Pines (15 min)"
+          }
+        ],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "15",
+        "logs": [
+          {
+            "level": "log",
+            "message": "Take Pines (15 min)"
+          }
+        ],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "15",
+        "logs": [
+          {
+            "level": "log",
+            "message": "Take Pines (15 min)"
+          }
+        ],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "15",
+        "logs": [
+          {
+            "level": "log",
+            "message": "Take Pines (15 min)"
+          }
+        ],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "15",
+        "logs": [
+          {
+            "level": "log",
+            "message": "Take Pines (15 min)"
+          }
+        ],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "recursion.ts",
+      "expo": {
+        "exitCode": 0,
+        "result": "55",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "55",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "55",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "55",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "55",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "default-parameters.ts",
+      "expo": {
+        "exitCode": 0,
+        "result": "6",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "6",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "6",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "6",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "6",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "generic.ts",
+      "expo": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "thrown.js",
+      "expo": {
+        "exitCode": 1,
+        "result": null,
+        "logs": [
+          {
+            "level": "warn",
+            "message": "starting"
+          }
+        ],
+        "error": "thrown"
+      },
+      "viaSource": {
+        "exitCode": 1,
+        "result": null,
+        "logs": [
+          {
+            "level": "warn",
+            "message": "starting"
+          }
+        ],
+        "error": "thrown"
+      },
+      "viaIbc": {
+        "exitCode": 1,
+        "result": null,
+        "logs": [
+          {
+            "level": "warn",
+            "message": "starting"
+          }
+        ],
+        "error": "thrown"
+      },
+      "v": {
+        "exitCode": 1,
+        "result": null,
+        "logs": [
+          {
+            "level": "warn",
+            "message": "starting"
+          }
+        ],
+        "error": "thrown"
+      },
+      "vib": {
+        "exitCode": 1,
+        "result": null,
+        "logs": [
+          {
+            "level": "warn",
+            "message": "starting"
+          }
+        ],
+        "error": "thrown"
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "module-fuel.js",
+      "expo": {
+        "exitCode": 3,
+        "result": null,
+        "logs": [],
+        "error": "fuel"
+      },
+      "viaSource": {
+        "exitCode": 3,
+        "result": null,
+        "logs": [],
+        "error": "fuel"
+      },
+      "viaIbc": {
+        "exitCode": 3,
+        "result": null,
+        "logs": [],
+        "error": "fuel"
+      },
+      "v": {
+        "exitCode": 3,
+        "result": null,
+        "logs": [],
+        "error": "fuel"
+      },
+      "vib": {
+        "exitCode": 3,
+        "result": null,
+        "logs": [],
+        "error": "fuel"
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "classes.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "exceptions.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "caught",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "caught",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "caught",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "caught",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "caught",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "destructuring.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "1-2-3",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "1-2-3",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "1-2-3",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "1-2-3",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "1-2-3",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "shared",
+      "file": "typed-array.js",
+      "expo": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "viaSource": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "viaIbc": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "v": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "vib": {
+        "exitCode": 0,
+        "result": "42",
+        "logs": [],
+        "error": null
+      },
+      "status": "PASS"
+    },
+    {
+      "group": "difference",
+      "file": "call-fuel.js",
+      "expo": {
+        "exitCode": 1,
+        "result": null,
+        "logs": [],
+        "error": "thrown"
+      },
+      "viaSource": {
+        "exitCode": 1,
+        "result": null,
+        "logs": [],
+        "error": "thrown"
+      },
+      "viaIbc": {
+        "exitCode": 1,
+        "result": null,
+        "logs": [],
+        "error": "thrown"
+      },
+      "v": {
+        "exitCode": 3,
+        "result": null,
+        "logs": [],
+        "error": "fuel"
+      },
+      "vib": {
+        "exitCode": 3,
+        "result": null,
+        "logs": [],
+        "error": "fuel"
+      },
+      "status": "DIFF"
+    }
+  ]
+}

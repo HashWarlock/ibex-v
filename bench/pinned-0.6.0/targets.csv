@@ -1,0 +1,389 @@
+run,comparison,unit,primary,mode,workload,channel,metric,v,expo,met,delta_pct
+run-8053,Expo compiler + VM,ns,True,v.source,quote,wall,median,1240965.0,3093557.0,True,-59.88549750335941
+run-8053,Expo compiler + VM,ns,True,v.source,quote,wall,p95,1987048,5538237,True,-64.1212898617376
+run-8053,Expo compiler + VM,ns,False,v.source,quote,wall,min,1038946,2490161,True,-58.277958734395085
+run-8053,Expo compiler + VM,ns,False,v.source,quote,wall,max,3859696,6912711,True,-44.16523416066431
+run-8053,Expo compiler + VM,ns,False,v.source,quote,wall,mad,116602.0,254711.5,True,-54.22193344234556
+run-8053,Expo compiler + VM,us,True,v.source,quote,cpu,median,1162.5,2924.5,True,-60.24961531885793
+run-8053,Expo compiler + VM,KiB,True,v.source,quote,rss,median,2404.0,5252.0,True,-54.226961157654216
+run-8053,Expo compiler + VM,ns,True,v.source,batch,wall,median,1244345.0,3222684.5,True,-61.387936051450275
+run-8053,Expo compiler + VM,ns,True,v.source,batch,wall,p95,1872789,4621834,True,-59.47952695834597
+run-8053,Expo compiler + VM,ns,False,v.source,batch,wall,min,1057464,2596339,True,-59.27095806826459
+run-8053,Expo compiler + VM,ns,False,v.source,batch,wall,max,3731064,5961734,True,-37.416463062592186
+run-8053,Expo compiler + VM,ns,False,v.source,batch,wall,mad,111294.5,302862.5,True,-63.25246605307689
+run-8053,Expo compiler + VM,us,True,v.source,batch,cpu,median,1177.0,3068.0,True,-61.63624511082138
+run-8053,Expo compiler + VM,KiB,True,v.source,batch,rss,median,2528.0,5252.0,True,-51.86595582635187
+run-8053,Expo compiler + VM,ns,True,v.source,batch5000,wall,median,1304182.5,3708803.0,True,-64.83548735265798
+run-8053,Expo compiler + VM,ns,True,v.source,batch5000,wall,p95,2953587,4901277,True,-39.738419191569875
+run-8053,Expo compiler + VM,ns,False,v.source,batch5000,wall,min,1061478,3022937,True,-64.88587092618867
+run-8053,Expo compiler + VM,ns,False,v.source,batch5000,wall,max,4316032,20975637,True,-79.42359509749335
+run-8053,Expo compiler + VM,ns,False,v.source,batch5000,wall,mad,93533.5,305103.0,True,-69.34363149493777
+run-8053,Expo compiler + VM,us,True,v.source,batch5000,cpu,median,1221.5,3522.0,True,-65.31800113571833
+run-8053,Expo compiler + VM,KiB,True,v.source,batch5000,rss,median,2528.0,5268.0,True,-52.01214882308276
+run-8053,Expo compiler + VM,ns,True,v.source,arithmetic,wall,median,1379855.0,3559127.0,True,-61.23052085525467
+run-8053,Expo compiler + VM,ns,True,v.source,arithmetic,wall,p95,2384065,6651174,True,-64.15572649279662
+run-8053,Expo compiler + VM,ns,False,v.source,arithmetic,wall,min,1089810,2934047,True,-62.85642322703079
+run-8053,Expo compiler + VM,ns,False,v.source,arithmetic,wall,max,11652830,13762828,True,-15.331136885529627
+run-8053,Expo compiler + VM,ns,False,v.source,arithmetic,wall,mad,155255.0,326747.5,True,-52.48471679201829
+run-8053,Expo compiler + VM,us,True,v.source,arithmetic,cpu,median,1289.5,3391.5,True,-61.97847560076662
+run-8053,Expo compiler + VM,KiB,True,v.source,arithmetic,rss,median,2400.0,5138.0,True,-53.289217594394714
+run-8053,Expo compiler + VM,ns,True,v.source,json,wall,median,1308845.5,3365320.0,True,-61.10784412775011
+run-8053,Expo compiler + VM,ns,True,v.source,json,wall,p95,2097301,4913053,True,-57.311655298650344
+run-8053,Expo compiler + VM,ns,False,v.source,json,wall,min,1088599,2702486,True,-59.718607237928346
+run-8053,Expo compiler + VM,ns,False,v.source,json,wall,max,6632616,14450961,True,-54.10259566820505
+run-8053,Expo compiler + VM,ns,False,v.source,json,wall,mad,131069.5,267575.0,True,-51.01578996543026
+run-8053,Expo compiler + VM,us,True,v.source,json,cpu,median,1230.0,3186.0,True,-61.39359698681732
+run-8053,Expo compiler + VM,KiB,True,v.source,json,rss,median,2648.0,5312.0,True,-50.15060240963856
+run-8053,Expo VM,ns,True,v.vib,quote,wall,median,1190876.0,1465206.0,True,-18.722964552424713
+run-8053,Expo VM,ns,True,v.vib,quote,wall,p95,2160945,2703977,True,-20.082715200610068
+run-8053,Expo VM,ns,False,v.vib,quote,wall,min,941341,1192734,True,-21.077038132559313
+run-8053,Expo VM,ns,False,v.vib,quote,wall,max,23781851,3115235,False,663.4047190661379
+run-8053,Expo VM,ns,False,v.vib,quote,wall,mad,135830.5,160988.0,True,-15.626941138469952
+run-8053,Expo VM,us,True,v.vib,quote,cpu,median,1104.5,1383.0,True,-20.137382501807664
+run-8053,Expo VM,KiB,True,v.vib,quote,rss,median,2232.0,3772.0,True,-40.8271474019088
+run-8053,Expo VM,ns,True,v.vib,batch,wall,median,1197300.0,1537197.5,True,-22.111504865184862
+run-8053,Expo VM,ns,True,v.vib,batch,wall,p95,2110871,2268164,True,-6.934816000959366
+run-8053,Expo VM,ns,False,v.vib,batch,wall,min,961862,1248235,True,-22.942234435022247
+run-8053,Expo VM,ns,False,v.vib,batch,wall,max,18709302,7185243,False,160.38509762300316
+run-8053,Expo VM,ns,False,v.vib,batch,wall,mad,128305.0,158784.5,True,-19.195513415982035
+run-8053,Expo VM,us,True,v.vib,batch,cpu,median,1117.0,1452.0,True,-23.07162534435262
+run-8053,Expo VM,KiB,True,v.vib,batch,rss,median,2408.0,3776.0,True,-36.228813559322035
+run-8053,Expo VM,ns,True,v.vib,batch5000,wall,median,1242391.5,2125787.5,True,-41.55617624056968
+run-8053,Expo VM,ns,True,v.vib,batch5000,wall,p95,1697100,3638560,True,-53.357921815223605
+run-8053,Expo VM,ns,False,v.vib,batch5000,wall,min,1006738,1744529,True,-42.29170165700885
+run-8053,Expo VM,ns,False,v.vib,batch5000,wall,max,2681535,5852353,True,-54.18022460367651
+run-8053,Expo VM,ns,False,v.vib,batch5000,wall,mad,150978.0,204632.5,True,-26.219930851648687
+run-8053,Expo VM,us,True,v.vib,batch5000,cpu,median,1169.5,2037.0,True,-42.587137947962695
+run-8053,Expo VM,KiB,True,v.vib,batch5000,rss,median,2412.0,3776.0,True,-36.1228813559322
+run-8053,Expo VM,ns,True,v.vib,arithmetic,wall,median,1295616.0,2090495.5,True,-38.02349730004202
+run-8053,Expo VM,ns,True,v.vib,arithmetic,wall,p95,1789757,3048114,True,-41.28313442345004
+run-8053,Expo VM,ns,False,v.vib,arithmetic,wall,min,1078946,1788123,True,-39.660414859604174
+run-8053,Expo VM,ns,False,v.vib,arithmetic,wall,max,4537989,5268650,True,-13.868087650536665
+run-8053,Expo VM,ns,False,v.vib,arithmetic,wall,mad,128696.0,151904.5,True,-15.27834922599396
+run-8053,Expo VM,us,True,v.vib,arithmetic,cpu,median,1215.5,2013.0,True,-39.61748633879781
+run-8053,Expo VM,KiB,True,v.vib,arithmetic,rss,median,2160.0,3720.0,True,-41.93548387096774
+run-8053,Expo VM,ns,True,v.vib,json,wall,median,1294914.5,1737083.5,True,-25.45467733704223
+run-8053,Expo VM,ns,True,v.vib,json,wall,p95,3219980,3254122,True,-1.0491923781591472
+run-8053,Expo VM,ns,False,v.vib,json,wall,min,1010594,1438446,True,-29.744043224424132
+run-8053,Expo VM,ns,False,v.vib,json,wall,max,23679495,3788401,False,525.0524957627242
+run-8053,Expo VM,ns,False,v.vib,json,wall,mad,160687.5,185725.0,True,-13.480953021941044
+run-8053,Expo VM,us,True,v.vib,json,cpu,median,1201.0,1648.0,True,-27.123786407766993
+run-8053,Expo VM,KiB,True,v.vib,json,rss,median,2632.0,4052.0,True,-35.04442250740375
+run-8053,Expo Rust host,ns,True,embedded,v,wall,median,14.361,175.394,True,-91.81214864818637
+run-8053,Expo Rust host,ns,True,embedded,v,wall,p95,15.112,256.379,True,-94.10560147281953
+run-8053,Expo Rust host,ns,False,embedded,v,wall,min,14.301,173.096,True,-91.73811064380459
+run-8053,Expo Rust host,ns,False,embedded,v,wall,max,110.904,290.44,True,-61.815176972868755
+run-8053,Expo Rust host,ns,False,embedded,v,wall,mad,0.05000000000000071,1.5320000000000107,True,-96.73629242819841
+run-8053,Expo Rust host,ns,True,embedded,v.no-memo,wall,median,34.887,175.394,True,-80.10935379773538
+run-8053,Expo Rust host,ns,True,embedded,v.no-memo,wall,p95,48.872,256.379,True,-80.93759629298812
+run-8053,Expo Rust host,ns,False,embedded,v.no-memo,wall,min,34.281,173.096,True,-80.19538290890604
+run-8053,Expo Rust host,ns,False,embedded,v.no-memo,wall,max,119.727,290.44,True,-58.77737226277372
+run-8053,Expo Rust host,ns,False,embedded,v.no-memo,wall,mad,0.4454999999999991,1.5320000000000107,True,-70.9203655352483
+run-8053,Expo linked VM,ns,True,mcp,vMcp,wall,median,22454.0,49203.0,True,-54.36457126597971
+run-8053,Expo linked VM,ns,True,mcp,vMcp,wall,p95,61140,115471,True,-47.051640671683806
+run-8053,Expo via MCP,ns,True,mcp,vMiss,wall,median,3155980.5,5909446.5,True,-46.59431302068645
+run-8053,Expo via MCP,ns,True,mcp,vMiss,wall,p95,4208662,7422052,True,-43.29516958382938
+run-8053,Expo via MCP,ns,True,mcp,vHit,wall,median,227421.5,2946150.5,True,-92.28072360865475
+run-8053,Expo via MCP,ns,True,mcp,vHit,wall,p95,384699,3975718,True,-90.3237855401213
+run-8053,Expo via MCP,ns,True,mcp,vReplay,wall,median,190451.5,2855572.0,True,-93.33053062573804
+run-8053,Expo via MCP,ns,True,mcp,vReplay,wall,p95,679925,3966343,True,-82.85763485407087
+run-8053,Expo Rust host,ns,True,varying,first,wall,median,2384.0,3766.0,True,-36.69676048858205
+run-8053,Expo Rust host,ns,True,varying,first,wall,p95,3395.0,5889.0,True,-42.35014433689931
+run-8053,Expo Rust host,ns,False,varying,first,wall,mad,105.5,415.0,True,-74.57831325301206
+run-8053,Expo Rust host,ns,True,varying,cold,wall,median,35463.0,228262.0,True,-84.463905512087
+run-8053,Expo Rust host,ns,True,varying,cold,wall,p95,102952.0,357959.0,True,-71.23916426182888
+run-8053,Expo Rust host,ns,False,varying,cold,wall,mad,2029.0,20670.0,True,-90.1838413159168
+run-8053,Expo Rust host,ns,True,varying,hot,wall,median,110.458,246.825,True,-55.24845538336878
+run-8053,Expo Rust host,ns,True,varying,hot,wall,p95,250.47,361.895,True,-30.789317343428337
+run-8053,Expo Rust host,ns,False,varying,hot,wall,mad,1.796999999999997,6.659999999999997,True,-73.01801801801805
+run-8054,Expo compiler + VM,ns,True,v.source,quote,wall,median,1245997.5,2995589.0,True,-58.405592355960714
+run-8054,Expo compiler + VM,ns,True,v.source,quote,wall,p95,1688236,3893957,True,-56.64471898379977
+run-8054,Expo compiler + VM,ns,False,v.source,quote,wall,min,1030383,2480909,True,-58.46752138026827
+run-8054,Expo compiler + VM,ns,False,v.source,quote,wall,max,9802733,5372924,False,82.4468948378946
+run-8054,Expo compiler + VM,ns,False,v.source,quote,wall,mad,116152.5,237671.0,True,-51.128871423101685
+run-8054,Expo compiler + VM,us,True,v.source,quote,cpu,median,1156.0,2860.0,True,-59.58041958041957
+run-8054,Expo compiler + VM,KiB,True,v.source,quote,rss,median,2404.0,5262.0,True,-54.31394906879514
+run-8054,Expo compiler + VM,ns,True,v.source,batch,wall,median,1320698.5,3207732.5,True,-58.82766097235353
+run-8054,Expo compiler + VM,ns,True,v.source,batch,wall,p95,1830857,4585711,True,-60.07474086352149
+run-8054,Expo compiler + VM,ns,False,v.source,batch,wall,min,1056742,2549419,True,-58.54969308693472
+run-8054,Expo compiler + VM,ns,False,v.source,batch,wall,max,3108155,6709490,True,-53.67524208248318
+run-8054,Expo compiler + VM,ns,False,v.source,batch,wall,mad,125536.0,265142.0,True,-52.65329521539401
+run-8054,Expo compiler + VM,us,True,v.source,batch,cpu,median,1215.0,3047.5,True,-60.1312551271534
+run-8054,Expo compiler + VM,KiB,True,v.source,batch,rss,median,2528.0,5260.0,True,-51.939163498098864
+run-8054,Expo compiler + VM,ns,True,v.source,batch5000,wall,median,1311639.5,3671458.5,True,-64.2747017295715
+run-8054,Expo compiler + VM,ns,True,v.source,batch5000,wall,p95,1764539,6516025,True,-72.92000874766441
+run-8054,Expo compiler + VM,ns,False,v.source,batch5000,wall,min,1071314,3067044,True,-65.0701457168531
+run-8054,Expo compiler + VM,ns,False,v.source,batch5000,wall,max,7372901,8523692,True,-13.50108614905372
+run-8054,Expo compiler + VM,ns,False,v.source,batch5000,wall,mad,131825.0,402080.0,True,-67.2142359729407
+run-8054,Expo compiler + VM,us,True,v.source,batch5000,cpu,median,1241.0,3505.0,True,-64.59343794579173
+run-8054,Expo compiler + VM,KiB,True,v.source,batch5000,rss,median,2528.0,5252.0,True,-51.86595582635187
+run-8054,Expo compiler + VM,ns,True,v.source,arithmetic,wall,median,1312430.5,3520429.5,True,-62.71959145893988
+run-8054,Expo compiler + VM,ns,True,v.source,arithmetic,wall,p95,1899758,5187439,True,-63.37772839352907
+run-8054,Expo compiler + VM,ns,False,v.source,arithmetic,wall,min,1089521,2971283,True,-63.331631487138715
+run-8054,Expo compiler + VM,ns,False,v.source,arithmetic,wall,max,5511980,8238691,True,-33.09641058270058
+run-8054,Expo compiler + VM,ns,False,v.source,arithmetic,wall,mad,112782.0,300950.0,True,-62.52467187240405
+run-8054,Expo compiler + VM,us,True,v.source,arithmetic,cpu,median,1227.0,3317.0,True,-63.00874283991559
+run-8054,Expo compiler + VM,KiB,True,v.source,arithmetic,rss,median,2408.0,5136.0,True,-53.11526479750779
+run-8054,Expo compiler + VM,ns,True,v.source,json,wall,median,1289346.5,3281061.5,True,-60.70337297853149
+run-8054,Expo compiler + VM,ns,True,v.source,json,wall,p95,1726092,4806016,True,-64.08476376275068
+run-8054,Expo compiler + VM,ns,False,v.source,json,wall,min,1047459,2741534,True,-61.79295970795913
+run-8054,Expo compiler + VM,ns,False,v.source,json,wall,max,3707525,8470082,True,-56.22799165344562
+run-8054,Expo compiler + VM,ns,False,v.source,json,wall,mad,106803.0,275378.0,True,-61.215856023356984
+run-8054,Expo compiler + VM,us,True,v.source,json,cpu,median,1209.0,3145.0,True,-61.55802861685215
+run-8054,Expo compiler + VM,KiB,True,v.source,json,rss,median,2654.0,5320.0,True,-50.11278195488722
+run-8054,Expo VM,ns,True,v.vib,quote,wall,median,1210319.5,1435923.0,True,-15.711392602528129
+run-8054,Expo VM,ns,True,v.vib,quote,wall,p95,1770037,2064753,True,-14.273668569557717
+run-8054,Expo VM,ns,False,v.vib,quote,wall,min,970685,1190030,True,-18.43188827172424
+run-8054,Expo VM,ns,False,v.vib,quote,wall,max,7297039,2754182,False,164.94396521362785
+run-8054,Expo VM,ns,False,v.vib,quote,wall,mad,124078.5,137603.5,True,-9.828965106265464
+run-8054,Expo VM,us,True,v.vib,quote,cpu,median,1123.5,1345.0,True,-16.46840148698885
+run-8054,Expo VM,KiB,True,v.vib,quote,rss,median,2244.0,3784.0,True,-40.69767441860465
+run-8054,Expo VM,ns,True,v.vib,batch,wall,median,1190369.5,1505801.5,True,-20.947780965817874
+run-8054,Expo VM,ns,True,v.vib,batch,wall,p95,2398717,2191460,False,9.457484964361651
+run-8054,Expo VM,ns,False,v.vib,batch,wall,min,976865,1246443,True,-21.627784022213614
+run-8054,Expo VM,ns,False,v.vib,batch,wall,max,4681501,4496148,False,4.122484402203841
+run-8054,Expo VM,ns,False,v.vib,batch,wall,mad,135129.5,144724.0,True,-6.629515491556337
+run-8054,Expo VM,us,True,v.vib,batch,cpu,median,1105.0,1446.5,True,-23.608710680954026
+run-8054,Expo VM,KiB,True,v.vib,batch,rss,median,2416.0,3776.0,True,-36.016949152542374
+run-8054,Expo VM,ns,True,v.vib,batch5000,wall,median,1259307.0,2089204.0,True,-39.72311942730341
+run-8054,Expo VM,ns,True,v.vib,batch5000,wall,p95,1881202,3219110,True,-41.56142536291087
+run-8054,Expo VM,ns,False,v.vib,batch5000,wall,min,1012778,1745360,True,-41.97311729385341
+run-8054,Expo VM,ns,False,v.vib,batch5000,wall,max,4277064,5075234,True,-15.726762549273587
+run-8054,Expo VM,ns,False,v.vib,batch5000,wall,mad,136402.0,190457.0,True,-28.38173445974682
+run-8054,Expo VM,us,True,v.vib,batch5000,cpu,median,1172.5,2004.0,True,-41.49201596806387
+run-8054,Expo VM,KiB,True,v.vib,batch5000,rss,median,2414.0,3768.0,True,-35.93418259023354
+run-8054,Expo VM,ns,True,v.vib,arithmetic,wall,median,1253148.0,2091472.5,True,-40.08297981446086
+run-8054,Expo VM,ns,True,v.vib,arithmetic,wall,p95,1704090,3747551,True,-54.52790368963625
+run-8054,Expo VM,ns,False,v.vib,arithmetic,wall,min,1059096,1793782,True,-40.957373861483724
+run-8054,Expo VM,ns,False,v.vib,arithmetic,wall,max,2086766,5572840,True,-62.55471178070786
+run-8054,Expo VM,ns,False,v.vib,arithmetic,wall,mad,92197.0,172259.5,True,-46.47784302172013
+run-8054,Expo VM,us,True,v.vib,arithmetic,cpu,median,1175.0,1994.5,True,-41.08799197793933
+run-8054,Expo VM,KiB,True,v.vib,arithmetic,rss,median,2160.0,3720.0,True,-41.93548387096774
+run-8054,Expo VM,ns,True,v.vib,json,wall,median,1246468.0,1739337.0,True,-28.336601820118812
+run-8054,Expo VM,ns,True,v.vib,json,wall,p95,1536301,2342323,True,-34.4112233880639
+run-8054,Expo VM,ns,False,v.vib,json,wall,min,1039397,1444926,True,-28.06572793347203
+run-8054,Expo VM,ns,False,v.vib,json,wall,max,3332638,5206388,True,-35.989442200619706
+run-8054,Expo VM,ns,False,v.vib,json,wall,mad,111539.5,139301.0,True,-19.929146237284733
+run-8054,Expo VM,us,True,v.vib,json,cpu,median,1158.5,1658.0,True,-30.126658624849213
+run-8054,Expo VM,KiB,True,v.vib,json,rss,median,2634.0,4058.0,True,-35.09117792015771
+run-8054,Expo Rust host,ns,True,embedded,v,wall,median,14.551,177.0615,True,-91.78195146883992
+run-8054,Expo Rust host,ns,True,embedded,v,wall,p95,14.612,349.967,True,-95.82474919063797
+run-8054,Expo Rust host,ns,False,embedded,v,wall,min,14.421,174.187,True,-91.72096654744614
+run-8054,Expo Rust host,ns,False,embedded,v,wall,max,69.082,754.586,True,-90.84504615776068
+run-8054,Expo Rust host,ns,False,embedded,v,wall,mad,0.0600000000000005,1.6269999999999953,True,-96.31223110018435
+run-8054,Expo Rust host,ns,True,embedded,v.no-memo,wall,median,34.1205,177.0615,True,-80.7295770113774
+run-8054,Expo Rust host,ns,True,embedded,v.no-memo,wall,p95,47.119,349.967,True,-86.5361591235745
+run-8054,Expo Rust host,ns,False,embedded,v.no-memo,wall,min,33.65,174.187,True,-80.6816811817185
+run-8054,Expo Rust host,ns,False,embedded,v.no-memo,wall,max,147.218,754.586,True,-80.49022907925671
+run-8054,Expo Rust host,ns,False,embedded,v.no-memo,wall,mad,0.22050000000000125,1.6269999999999953,True,-86.44744929317751
+run-8054,Expo linked VM,ns,True,mcp,vMcp,wall,median,22778.5,49433.0,True,-53.92045799364797
+run-8054,Expo linked VM,ns,True,mcp,vMcp,wall,p95,76563,143092,True,-46.49386408744025
+run-8054,Expo via MCP,ns,True,mcp,vMiss,wall,median,3663746.5,6555712.5,True,-44.11367948182596
+run-8054,Expo via MCP,ns,True,mcp,vMiss,wall,p95,5211315,9488379,True,-45.07686718669227
+run-8054,Expo via MCP,ns,True,mcp,vHit,wall,median,248186.5,3398169.5,True,-92.6964649644463
+run-8054,Expo via MCP,ns,True,mcp,vHit,wall,p95,467812,4488402,True,-89.57731504441892
+run-8054,Expo via MCP,ns,True,mcp,vReplay,wall,median,210982.0,3331981.5,True,-93.66797204606327
+run-8054,Expo via MCP,ns,True,mcp,vReplay,wall,p95,792882,5039811,True,-84.26762432162634
+run-8054,Expo Rust host,ns,True,varying,first,wall,median,2374.0,3695.5,True,-35.75970775267216
+run-8054,Expo Rust host,ns,True,varying,first,wall,p95,3235.0,5218.0,True,-38.00306630893062
+run-8054,Expo Rust host,ns,False,varying,first,wall,mad,91.0,350.5,True,-74.03708987161198
+run-8054,Expo Rust host,ns,True,varying,cold,wall,median,35252.0,217832.0,True,-83.81688640787395
+run-8054,Expo Rust host,ns,True,varying,cold,wall,p95,97314.0,357198.0,True,-72.75628642937531
+run-8054,Expo Rust host,ns,False,varying,cold,wall,mad,2563.5,13560.0,True,-81.09513274336283
+run-8054,Expo Rust host,ns,True,varying,hot,wall,median,110.223,250.2595,True,-55.95651713521366
+run-8054,Expo Rust host,ns,True,varying,hot,wall,p95,149.391,357.459,True,-58.2075147079805
+run-8054,Expo Rust host,ns,False,varying,hot,wall,mad,1.953000000000003,3.674999999999997,True,-46.85714285714273
+run-8055,Expo compiler + VM,ns,True,v.source,quote,wall,median,1303076.5,3033105.0,True,-57.03820012825142
+run-8055,Expo compiler + VM,ns,True,v.source,quote,wall,p95,2515359,4644188,True,-45.83856209094033
+run-8055,Expo compiler + VM,ns,False,v.source,quote,wall,min,1016764,2573075,True,-60.484478687951196
+run-8055,Expo compiler + VM,ns,False,v.source,quote,wall,max,5699598,5286907,False,7.805906175387611
+run-8055,Expo compiler + VM,ns,False,v.source,quote,wall,mad,155885.5,296043.5,True,-47.34371806845954
+run-8055,Expo compiler + VM,us,True,v.source,quote,cpu,median,1177.0,2887.0,True,-59.23103567717354
+run-8055,Expo compiler + VM,KiB,True,v.source,quote,rss,median,2404.0,5264.0,True,-54.331306990881465
+run-8055,Expo compiler + VM,ns,True,v.source,batch,wall,median,1318549.5,3241718.5,True,-59.32560152894213
+run-8055,Expo compiler + VM,ns,True,v.source,batch,wall,p95,2139133,4613871,True,-53.636913559135046
+run-8055,Expo compiler + VM,ns,False,v.source,batch,wall,min,1077974,2626274,True,-58.954244682771105
+run-8055,Expo compiler + VM,ns,False,v.source,batch,wall,max,5729601,5702591,False,0.47364434868291116
+run-8055,Expo compiler + VM,ns,False,v.source,batch,wall,mad,146626.5,317274.0,True,-53.78552922710338
+run-8055,Expo compiler + VM,us,True,v.source,batch,cpu,median,1212.0,3044.5,True,-60.190507472491376
+run-8055,Expo compiler + VM,KiB,True,v.source,batch,rss,median,2528.0,5266.0,True,-51.993923281428025
+run-8055,Expo compiler + VM,ns,True,v.source,batch5000,wall,median,1345664.5,3686710.5,True,-63.49958858988249
+run-8055,Expo compiler + VM,ns,True,v.source,batch5000,wall,p95,1716728,5698835,True,-69.8758079502214
+run-8055,Expo compiler + VM,ns,False,v.source,batch5000,wall,min,1112976,3032753,True,-63.30146240066369
+run-8055,Expo compiler + VM,ns,False,v.source,batch5000,wall,max,4530820,12309721,True,-63.19315441836577
+run-8055,Expo compiler + VM,ns,False,v.source,batch5000,wall,mad,132585.5,265883.0,True,-50.13389347946278
+run-8055,Expo compiler + VM,us,True,v.source,batch5000,cpu,median,1241.5,3522.5,True,-64.75514549325763
+run-8055,Expo compiler + VM,KiB,True,v.source,batch5000,rss,median,2520.0,5252.0,True,-52.01827875095202
+run-8055,Expo compiler + VM,ns,True,v.source,arithmetic,wall,median,1358088.0,3586368.0,True,-62.131939611328235
+run-8055,Expo compiler + VM,ns,True,v.source,arithmetic,wall,p95,2119935,5201741,True,-59.2456640959248
+run-8055,Expo compiler + VM,ns,False,v.source,arithmetic,wall,min,1078074,3027527,True,-64.39093689337865
+run-8055,Expo compiler + VM,ns,False,v.source,arithmetic,wall,max,2934970,6984067,True,-57.97620498199688
+run-8055,Expo compiler + VM,ns,False,v.source,arithmetic,wall,mad,142811.0,254521.5,True,-43.890398257121696
+run-8055,Expo compiler + VM,us,True,v.source,arithmetic,cpu,median,1281.0,3442.5,True,-62.78867102396515
+run-8055,Expo compiler + VM,KiB,True,v.source,arithmetic,rss,median,2408.0,5136.0,True,-53.11526479750779
+run-8055,Expo compiler + VM,ns,True,v.source,json,wall,median,1338033.5,3334540.0,True,-59.873520785475655
+run-8055,Expo compiler + VM,ns,True,v.source,json,wall,p95,2345328,4482197,True,-47.67458904639845
+run-8055,Expo compiler + VM,ns,False,v.source,json,wall,min,1059497,2762075,True,-61.64126607713404
+run-8055,Expo compiler + VM,ns,False,v.source,json,wall,max,3285778,10055909,True,-67.32490319870635
+run-8055,Expo compiler + VM,ns,False,v.source,json,wall,mad,117428.5,251857.5,True,-53.37502357483894
+run-8055,Expo compiler + VM,us,True,v.source,json,cpu,median,1265.0,3209.0,True,-60.57961981925833
+run-8055,Expo compiler + VM,KiB,True,v.source,json,rss,median,2652.0,5320.0,True,-50.150375939849624
+run-8055,Expo VM,ns,True,v.vib,quote,wall,median,1181537.5,1443889.5,True,-18.16981147103016
+run-8055,Expo VM,ns,True,v.vib,quote,wall,p95,1516122,2747332,True,-44.81475118405784
+run-8055,Expo VM,ns,False,v.vib,quote,wall,min,976404,1192173,True,-18.098799419211808
+run-8055,Expo VM,ns,False,v.vib,quote,wall,max,3724327,4507604,True,-17.37679263750764
+run-8055,Expo VM,ns,False,v.vib,quote,wall,mad,117744.5,156691.5,True,-24.855847317818768
+run-8055,Expo VM,us,True,v.vib,quote,cpu,median,1100.0,1376.5,True,-20.087177624409737
+run-8055,Expo VM,KiB,True,v.vib,quote,rss,median,2220.0,3772.0,True,-41.14528101802757
+run-8055,Expo VM,ns,True,v.vib,batch,wall,median,1202088.0,1514679.5,True,-20.63746819046538
+run-8055,Expo VM,ns,True,v.vib,batch,wall,p95,1580266,2061488,True,-23.34342960036634
+run-8055,Expo VM,ns,False,v.vib,batch,wall,min,984025,1261125,True,-21.97244523738725
+run-8055,Expo VM,ns,False,v.vib,batch,wall,max,3102647,3225519,True,-3.8093714530901823
+run-8055,Expo VM,ns,False,v.vib,batch,wall,mad,97254.0,151999.5,True,-36.01689479241708
+run-8055,Expo VM,us,True,v.vib,batch,cpu,median,1113.0,1442.5,True,-22.842287694974004
+run-8055,Expo VM,KiB,True,v.vib,batch,rss,median,2416.0,3776.0,True,-36.016949152542374
+run-8055,Expo VM,ns,True,v.vib,batch5000,wall,median,1233483.5,2027733.0,True,-39.169333437883594
+run-8055,Expo VM,ns,True,v.vib,batch5000,wall,p95,2434079,3037000,True,-19.852518933157725
+run-8055,Expo VM,ns,False,v.vib,batch5000,wall,min,1013028,1735106,True,-41.615786009615555
+run-8055,Expo VM,ns,False,v.vib,batch5000,wall,max,5772435,7054571,True,-18.174542434968753
+run-8055,Expo VM,ns,False,v.vib,batch5000,wall,mad,135355.0,142831.0,True,-5.234157850886712
+run-8055,Expo VM,us,True,v.vib,batch5000,cpu,median,1154.5,1931.5,True,-40.22780222624903
+run-8055,Expo VM,KiB,True,v.vib,batch5000,rss,median,2412.0,3776.0,True,-36.1228813559322
+run-8055,Expo VM,ns,True,v.vib,arithmetic,wall,median,1277819.0,2184800.5,True,-41.5132411403238
+run-8055,Expo VM,ns,True,v.vib,arithmetic,wall,p95,1802785,3526675,True,-48.88145349372993
+run-8055,Expo VM,ns,False,v.vib,arithmetic,wall,min,1068349,1803978,True,-40.77815804849061
+run-8055,Expo VM,ns,False,v.vib,arithmetic,wall,max,9713201,4529166,False,114.45893129110303
+run-8055,Expo VM,ns,False,v.vib,arithmetic,wall,mad,120433.0,196680.5,True,-38.767188409628815
+run-8055,Expo VM,us,True,v.vib,arithmetic,cpu,median,1202.5,2034.0,True,-40.88003933136677
+run-8055,Expo VM,KiB,True,v.vib,arithmetic,rss,median,2160.0,3688.0,True,-41.43167028199566
+run-8055,Expo VM,ns,True,v.vib,json,wall,median,1219368.5,1758615.5,True,-30.66315519225209
+run-8055,Expo VM,ns,True,v.vib,json,wall,p95,2199291,3224127,True,-31.786464987266317
+run-8055,Expo VM,ns,False,v.vib,json,wall,min,1028370,1432408,True,-28.206907529139748
+run-8055,Expo VM,ns,False,v.vib,json,wall,max,3557960,33934947,True,-89.51535123953487
+run-8055,Expo VM,ns,False,v.vib,json,wall,mad,115837.0,167367.5,True,-30.78883295741407
+run-8055,Expo VM,us,True,v.vib,json,cpu,median,1151.0,1667.5,True,-30.97451274362819
+run-8055,Expo VM,KiB,True,v.vib,json,rss,median,2632.0,4054.0,True,-35.076467686235816
+run-8055,Expo Rust host,ns,True,embedded,v,wall,median,15.1525,182.525,True,-91.6983974797973
+run-8055,Expo Rust host,ns,True,embedded,v,wall,p95,36.033,306.984,True,-88.26225471034321
+run-8055,Expo Rust host,ns,False,embedded,v,wall,min,15.073,174.217,True,-91.34814627734377
+run-8055,Expo Rust host,ns,False,embedded,v,wall,max,154.559,413.471,True,-62.61914378517478
+run-8055,Expo Rust host,ns,False,embedded,v,wall,mad,0.015000000000000568,7.611500000000007,True,-99.80292977731065
+run-8055,Expo Rust host,ns,True,embedded,v.no-memo,wall,median,35.192,182.525,True,-80.71935351321737
+run-8055,Expo Rust host,ns,True,embedded,v.no-memo,wall,p95,60.92,306.984,True,-80.15531754097933
+run-8055,Expo Rust host,ns,False,embedded,v.no-memo,wall,min,34.23,174.217,True,-80.35208963533984
+run-8055,Expo Rust host,ns,False,embedded,v.no-memo,wall,max,323.458,413.471,True,-21.770087865896272
+run-8055,Expo Rust host,ns,False,embedded,v.no-memo,wall,mad,0.46000000000000085,7.611500000000007,True,-93.95651317085988
+run-8055,Expo linked VM,ns,True,mcp,vMcp,wall,median,22704.0,48852.0,True,-53.52493244902972
+run-8055,Expo linked VM,ns,True,mcp,vMcp,wall,p95,75011,149120,True,-49.69755901287554
+run-8055,Expo via MCP,ns,True,mcp,vMiss,wall,median,3316544.0,5723897.5,True,-42.05794216266102
+run-8055,Expo via MCP,ns,True,mcp,vMiss,wall,p95,4178799,7486920,True,-44.18533923161995
+run-8055,Expo via MCP,ns,True,mcp,vHit,wall,median,228568.0,2979380.0,True,-92.32833676805241
+run-8055,Expo via MCP,ns,True,mcp,vHit,wall,p95,480541,4037179,True,-88.09710939247431
+run-8055,Expo via MCP,ns,True,mcp,vReplay,wall,median,194657.5,2984247.0,True,-93.47716526145456
+run-8055,Expo via MCP,ns,True,mcp,vReplay,wall,p95,337279,3967567,True,-91.49909755777281
+run-8055,Expo Rust host,ns,True,varying,first,wall,median,2404.0,3670.0,True,-34.49591280653951
+run-8055,Expo Rust host,ns,True,varying,first,wall,p95,3345.0,5348.0,True,-37.45325355272999
+run-8055,Expo Rust host,ns,False,varying,first,wall,mad,100.0,445.0,True,-77.52808988764045
+run-8055,Expo Rust host,ns,True,varying,cold,wall,median,36434.0,215769.0,True,-83.11434914190639
+run-8055,Expo Rust host,ns,True,varying,cold,wall,p95,175359.0,320865.0,True,-45.34804356972558
+run-8055,Expo Rust host,ns,False,varying,cold,wall,mad,2384.0,10786.0,True,-77.89727424439089
+run-8055,Expo Rust host,ns,True,varying,hot,wall,median,106.5325,251.14600000000002,True,-57.581446648562995
+run-8055,Expo Rust host,ns,True,varying,hot,wall,p95,186.927,319.212,True,-41.44111123641968
+run-8055,Expo Rust host,ns,False,varying,hot,wall,mad,2.1485000000000056,4.141500000000008,True,-48.12266087166481
+pooled,Expo compiler + VM,ns,True,v.source,quote,wall,median,1246708.0,3048572.5,True,-59.10518775590871
+pooled,Expo compiler + VM,ns,True,v.source,quote,wall,p95,2013306,4796372,True,-58.0243984411551
+pooled,Expo compiler + VM,ns,False,v.source,quote,wall,min,1016764,2480909,True,-59.01647339745231
+pooled,Expo compiler + VM,ns,False,v.source,quote,wall,max,9802733,6912711,False,41.80736038292356
+pooled,Expo compiler + VM,ns,False,v.source,quote,wall,mad,121924.5,274913.0,True,-55.64978738728252
+pooled,Expo compiler + VM,us,True,v.source,quote,cpu,median,1163.5,2897.0,True,-59.83776320331378
+pooled,Expo compiler + VM,KiB,True,v.source,quote,rss,median,2404.0,5258.0,True,-54.27919360973754
+pooled,Expo compiler + VM,ns,True,v.source,batch,wall,median,1287488.5,3210241.0,True,-59.8943350359054
+pooled,Expo compiler + VM,ns,True,v.source,batch,wall,p95,1899469,4621834,True,-58.902266935593104
+pooled,Expo compiler + VM,ns,False,v.source,batch,wall,min,1056742,2549419,True,-58.54969308693472
+pooled,Expo compiler + VM,ns,False,v.source,batch,wall,max,5729601,6709490,True,-14.604522847489154
+pooled,Expo compiler + VM,ns,False,v.source,batch,wall,mad,129401.0,289427.5,True,-55.29070319855577
+pooled,Expo compiler + VM,us,True,v.source,batch,cpu,median,1202.5,3051.5,True,-60.593150909388825
+pooled,Expo compiler + VM,KiB,True,v.source,batch,rss,median,2528.0,5254.0,True,-51.88427864484202
+pooled,Expo compiler + VM,ns,True,v.source,batch5000,wall,median,1314508.0,3685308.0,True,-64.3311223919412
+pooled,Expo compiler + VM,ns,True,v.source,batch5000,wall,p95,2003212,5747989,True,-65.14934179588722
+pooled,Expo compiler + VM,ns,False,v.source,batch5000,wall,min,1061478,3022937,True,-64.88587092618867
+pooled,Expo compiler + VM,ns,False,v.source,batch5000,wall,max,7372901,20975637,True,-64.85016879344356
+pooled,Expo compiler + VM,ns,False,v.source,batch5000,wall,mad,113507.5,311640.0,True,-63.57736490822744
+pooled,Expo compiler + VM,us,True,v.source,batch5000,cpu,median,1236.0,3521.0,True,-64.89633626810564
+pooled,Expo compiler + VM,KiB,True,v.source,batch5000,rss,median,2528.0,5260.0,True,-51.939163498098864
+pooled,Expo compiler + VM,ns,True,v.source,arithmetic,wall,median,1347322.0,3559127.0,True,-62.14459332302555
+pooled,Expo compiler + VM,ns,True,v.source,arithmetic,wall,p95,2155677,5771664,True,-62.650684447327485
+pooled,Expo compiler + VM,ns,False,v.source,arithmetic,wall,min,1078074,2934047,True,-63.25641681949881
+pooled,Expo compiler + VM,ns,False,v.source,arithmetic,wall,max,11652830,13762828,True,-15.331136885529627
+pooled,Expo compiler + VM,ns,False,v.source,arithmetic,wall,mad,136482.0,302621.5,True,-54.90009797717611
+pooled,Expo compiler + VM,us,True,v.source,arithmetic,cpu,median,1262.0,3385.0,True,-62.71787296898079
+pooled,Expo compiler + VM,KiB,True,v.source,arithmetic,rss,median,2408.0,5136.0,True,-53.11526479750779
+pooled,Expo compiler + VM,ns,True,v.source,json,wall,median,1318920.0,3320750.0,True,-60.28246631032146
+pooled,Expo compiler + VM,ns,True,v.source,json,wall,p95,2097301,4806016,True,-56.3609234759102
+pooled,Expo compiler + VM,ns,False,v.source,json,wall,min,1047459,2702486,True,-61.24090929610736
+pooled,Expo compiler + VM,ns,False,v.source,json,wall,max,6632616,14450961,True,-54.10259566820505
+pooled,Expo compiler + VM,ns,False,v.source,json,wall,mad,126722.5,270780.0,True,-53.20093803087378
+pooled,Expo compiler + VM,us,True,v.source,json,cpu,median,1231.0,3172.0,True,-61.19167717528373
+pooled,Expo compiler + VM,KiB,True,v.source,json,rss,median,2648.0,5320.0,True,-50.225563909774436
+pooled,Expo VM,ns,True,v.vib,quote,wall,median,1193093.5,1445532.0,True,-17.463362969481132
+pooled,Expo VM,ns,True,v.vib,quote,wall,p95,1859099,2703977,True,-31.245753939475073
+pooled,Expo VM,ns,False,v.vib,quote,wall,min,941341,1190030,True,-20.897708461131238
+pooled,Expo VM,ns,False,v.vib,quote,wall,max,23781851,4507604,False,427.5940610577149
+pooled,Expo VM,ns,False,v.vib,quote,wall,mad,127843.5,144704.0,True,-11.651716607695706
+pooled,Expo VM,us,True,v.vib,quote,cpu,median,1108.0,1373.0,True,-19.300801165331393
+pooled,Expo VM,KiB,True,v.vib,quote,rss,median,2232.0,3776.0,True,-40.88983050847458
+pooled,Expo VM,ns,True,v.vib,batch,wall,median,1197656.0,1524874.5,True,-21.458716766527342
+pooled,Expo VM,ns,True,v.vib,batch,wall,p95,2110871,2252090,True,-6.27057533224693
+pooled,Expo VM,ns,False,v.vib,batch,wall,min,961862,1246443,True,-22.831449171763175
+pooled,Expo VM,ns,False,v.vib,batch,wall,max,18709302,7185243,False,160.38509762300316
+pooled,Expo VM,ns,False,v.vib,batch,wall,mad,120844.0,150262.5,True,-19.5780717078446
+pooled,Expo VM,us,True,v.vib,batch,cpu,median,1109.0,1445.5,True,-23.279142165340716
+pooled,Expo VM,KiB,True,v.vib,batch,rss,median,2412.0,3776.0,True,-36.1228813559322
+pooled,Expo VM,ns,True,v.vib,batch5000,wall,median,1248275.0,2074793.0,True,-39.83616678868687
+pooled,Expo VM,ns,True,v.vib,batch5000,wall,p95,2161676,3333799,True,-35.15877831866888
+pooled,Expo VM,ns,False,v.vib,batch5000,wall,min,1006738,1735106,True,-41.97829988484854
+pooled,Expo VM,ns,False,v.vib,batch5000,wall,max,5772435,7054571,True,-18.174542434968753
+pooled,Expo VM,ns,False,v.vib,batch5000,wall,mad,136176.0,177472.5,True,-23.26923889616701
+pooled,Expo VM,us,True,v.vib,batch5000,cpu,median,1161.0,1987.0,True,-41.57020634121792
+pooled,Expo VM,KiB,True,v.vib,batch5000,rss,median,2412.0,3776.0,True,-36.1228813559322
+pooled,Expo VM,ns,True,v.vib,arithmetic,wall,median,1275385.5,2106965.0,True,-39.46812120751887
+pooled,Expo VM,ns,True,v.vib,arithmetic,wall,p95,1761815,3669796,True,-51.991473095507224
+pooled,Expo VM,ns,False,v.vib,arithmetic,wall,min,1059096,1788123,True,-40.77051746440261
+pooled,Expo VM,ns,False,v.vib,arithmetic,wall,max,9713201,5572840,False,74.29535030612757
+pooled,Expo VM,ns,False,v.vib,arithmetic,wall,mad,112291.0,169200.0,True,-33.63416075650119
+pooled,Expo VM,us,True,v.vib,arithmetic,cpu,median,1194.0,2015.0,True,-40.74441687344913
+pooled,Expo VM,KiB,True,v.vib,arithmetic,rss,median,2160.0,3720.0,True,-41.93548387096774
+pooled,Expo VM,ns,True,v.vib,json,wall,median,1254880.5,1743418.0,True,-28.021822649530982
+pooled,Expo VM,ns,True,v.vib,json,wall,p95,2217179,3224127,True,-31.23164813296747
+pooled,Expo VM,ns,False,v.vib,json,wall,min,1010594,1432408,True,-29.447894733902636
+pooled,Expo VM,ns,False,v.vib,json,wall,max,23679495,33934947,True,-30.22091650828275
+pooled,Expo VM,ns,False,v.vib,json,wall,mad,124884.5,162960.5,True,-23.365171314521007
+pooled,Expo VM,us,True,v.vib,json,cpu,median,1173.0,1659.0,True,-29.294755877034362
+pooled,Expo VM,KiB,True,v.vib,json,rss,median,2632.0,4052.0,True,-35.04442250740375
+pooled,Expo Rust host,ns,True,embedded,v,wall,median,14.562,177.22199999999998,True,-91.78318718894946
+pooled,Expo Rust host,ns,True,embedded,v,wall,p95,24.076,277.089,True,-91.31109499114002
+pooled,Expo Rust host,ns,False,embedded,v,wall,min,14.301,173.096,True,-91.73811064380459
+pooled,Expo Rust host,ns,False,embedded,v,wall,max,154.559,754.586,True,-79.51737774090694
+pooled,Expo Rust host,ns,False,embedded,v,wall,mad,0.21099999999999852,2.8799999999999812,True,-92.67361111111111
+pooled,Expo Rust host,ns,True,embedded,v.no-memo,wall,median,34.7415,177.22199999999998,True,-80.39662118698581
+pooled,Expo Rust host,ns,True,embedded,v.no-memo,wall,p95,52.548,277.089,True,-81.03569611207952
+pooled,Expo Rust host,ns,False,embedded,v.no-memo,wall,min,33.65,173.096,True,-80.55992050653973
+pooled,Expo Rust host,ns,False,embedded,v.no-memo,wall,max,323.458,754.586,True,-57.134375670897676
+pooled,Expo Rust host,ns,False,embedded,v.no-memo,wall,mad,0.47050000000000125,2.8799999999999812,True,-83.6631944444443
+pooled,Expo linked VM,ns,True,mcp,vMcp,wall,median,22648.5,49162.5,True,-53.931350114416475
+pooled,Expo linked VM,ns,True,mcp,vMcp,wall,p95,70735,137494,True,-48.55411872518074
+pooled,Expo via MCP,ns,True,mcp,vMiss,wall,median,3339232.5,5964723.5,True,-44.01697748437123
+pooled,Expo via MCP,ns,True,mcp,vMiss,wall,p95,4492242,8315463,True,-45.9772474485185
+pooled,Expo via MCP,ns,True,mcp,vHit,wall,median,236219.5,3031241.5,True,-92.20716990051766
+pooled,Expo via MCP,ns,True,mcp,vHit,wall,p95,467812,4310894,True,-89.14814421324208
+pooled,Expo via MCP,ns,True,mcp,vReplay,wall,median,196806.0,3042403.5,True,-93.53123279012794
+pooled,Expo via MCP,ns,True,mcp,vReplay,wall,p95,678303,4573121,True,-85.16761310273662
+pooled,Expo Rust host,ns,True,varying,first,wall,median,2384.0,3715.5,True,-35.83636118961109
+pooled,Expo Rust host,ns,True,varying,first,wall,p95,3395.0,5468.0,True,-37.91148500365764
+pooled,Expo Rust host,ns,False,varying,first,wall,mad,101.0,416.0,True,-75.72115384615384
+pooled,Expo Rust host,ns,True,varying,cold,wall,median,35798.0,220551.0,True,-83.76883351243023
+pooled,Expo Rust host,ns,True,varying,cold,wall,p95,116302.0,353503.0,True,-67.10013776403595
+pooled,Expo Rust host,ns,False,varying,cold,wall,mad,2364.0,14811.5,True,-84.03942882219897
+pooled,Expo Rust host,ns,True,varying,hot,wall,median,109.867,250.45499999999998,True,-56.13303787107464
+pooled,Expo Rust host,ns,True,varying,hot,wall,p95,195.068,346.623,True,-43.723295915158545
+pooled,Expo Rust host,ns,False,varying,hot,wall,mad,2.909000000000006,6.569499999999991,True,-55.719613364791684

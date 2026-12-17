@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-13T20:25:19.774812+00:00",
+  "seed": 8054,
+  "warmups": 5,
+  "rounds": 30,
+  "sizes": [
+    1,
+    50,
+    100,
+    200,
+    300,
+    400,
+    500,
+    1000,
+    2500,
+    5000
+  ],
+  "policy": "50d4cd9d2a2c2929f2dc3a36e3b6606e3ce634fb71e7834e24718aba591c5800",
+  "template": "a915a894aaa0547c4f47585c929643baa11178ff5a5744cefd7238b72a428b7c",
+  "binaries": {
+    "ibex-v": "3cd94d094901f68f5ed631c7e8cc1f4dd3cdce5bf720a86584d98dce4387fab8",
+    "ibex3c": "66dc980e52bf0df076499b0ecf28e1fcc5fcb5c5eeb554e62e3f042522ee3395",
+    "ibex3": "a3ac099156474b2ac6d7c4099640c9fde682826e1ad0949a2010cbe03806e47f",
+    "node": "a7ec1b37e6ff9d187e4198c5b6df9a4eb1c74dd31804fb3bac55cc4ceca1ac01"
+  },
+  "end_utc": "2026-12-13T20:25:40.007882+00:00"
+}

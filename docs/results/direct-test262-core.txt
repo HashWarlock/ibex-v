@@ -1,0 +1,4 @@
+Direct Expo baseline with ibex3c and ibex3 defaults.
+Interpreter suite against v24.22.3 or each fixture's expected output.
+
+Test262-core (interpreter): 107/107 active passed, 0 failed, 0 pending (total 107 cases).

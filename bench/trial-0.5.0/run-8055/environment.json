@@ -1,0 +1,205 @@
+{
+  "utc": "2026-12-14T02:09:17.879442+00:00",
+  "quick": false,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cpu_max": "400000 100000",
+  "memory_max": "17179869184",
+  "python": "3.12.14",
+  "v": "V 0.5.3 c53fad0",
+  "cc": "cc (Debian 14.2.0-19) 14.2.0",
+  "seed": 8055,
+  "cli_flags": [
+    "--fuel",
+    "1000000",
+    "--seed",
+    "1",
+    "--now-ms",
+    "0",
+    "--max-heap-mb",
+    "32"
+  ],
+  "rounds": 100,
+  "warmups": 5,
+  "embedded_iterations": 1000,
+  "embedded_warmups": 10,
+  "versions": {
+    "previous": "0.4.0",
+    "current": "0.5.0",
+    "ibex3": "ibex3 0.1.0 (ibc v2)",
+    "ibex3c": "ibex3c 0.1.0 (ibc v2)",
+    "node": "v24.22.3"
+  },
+  "binaries": {
+    "previous": {
+      "bytes": 9238008,
+      "sha256": "3ae9d209e5a5a47c54b210190cf58c21df515f38bd95dd5e3425e022fdcfb235"
+    },
+    "current": {
+      "bytes": 1521632,
+      "sha256": "e9d72cc85df0002047b02200810c48001f5302fa6f015e659149b85e95fce531"
+    },
+    "ibex3": {
+      "bytes": 3573000,
+      "sha256": "1f32ad93a729ff8c78e4b78827c5c032a883140a575473a5b11a4a9e4ea85a37"
+    },
+    "ibex3c": {
+      "bytes": 11690520,
+      "sha256": "481cd40af1771d6ea22db1ced24f160b9359dfd16a4b69ce0656bbe9c638f977"
+    },
+    "node": {
+      "bytes": 126891984,
+      "sha256": "a7ec1b37e6ff9d187e4198c5b6df9a4eb1c74dd31804fb3bac55cc4ceca1ac01"
+    },
+    "expo_host": {
+      "bytes": 3414056,
+      "sha256": "8b0ac7a62e1e58a22277795b8d03decab4900707d9b7de3faa3fde65da221e38"
+    },
+    "embedded": {
+      "bytes": 1714776,
+      "sha256": "eb8653255a10c12d0f5edc11c52db3717a369fdf64776e2ac72d5ad4dbb89539"
+    },
+    "linked-host": {
+      "bytes": 7773888,
+      "sha256": "ec2233dece8e1bf99f70f7db24e954db6376b1db8dc3a3918354c74aff8d2916"
+    },
+    "linked_archive": {
+      "bytes": 27367542,
+      "sha256": "cdf12d490e45cea1021b3ec627e77d8edf729429feee15f0631f185e2830f60b"
+    },
+    "linked_shared": {
+      "bytes": 4844224,
+      "sha256": "dec2c956d9804287155232e3d9badb395acc047a5e4ae058e60abf330699b64e"
+    }
+  },
+  "fixtures": {
+    "quote": {
+      "expected": "5080",
+      "source": {
+        "bytes": 493,
+        "sha256": "2fc1bab717a50c657bf0126455643c5175c80938aab74d1a98693b5ccfd45b68"
+      },
+      "previous_vib": {
+        "bytes": 1538,
+        "sha256": "b88d31c096b700f7f3b360277b704c1744e072a9720b3528229e4a3de691f552"
+      },
+      "vib": {
+        "bytes": 1538,
+        "sha256": "b88d31c096b700f7f3b360277b704c1744e072a9720b3528229e4a3de691f552"
+      },
+      "ibc": {
+        "bytes": 460,
+        "sha256": "a6818fd6e5c83739e5bd6150dd5de981db567e21c0ee88e15a7006999e9f96d2"
+      }
+    },
+    "batch": {
+      "expected": "2540000",
+      "source": {
+        "bytes": 602,
+        "sha256": "8c33e73445689c605131608229c50dc38024d80b10cf3ba9feb97447e0cd3503"
+      },
+      "previous_vib": {
+        "bytes": 1978,
+        "sha256": "2ba6d1f1784de172b0599894767182175eb8740139aeae1d7f72ea79b782071e"
+      },
+      "vib": {
+        "bytes": 1978,
+        "sha256": "2ba6d1f1784de172b0599894767182175eb8740139aeae1d7f72ea79b782071e"
+      },
+      "ibc": {
+        "bytes": 486,
+        "sha256": "fed0ad6caf7f239c245df5a3c2531ff42fc05b2ab0a716fe75b2e31549c10392"
+      }
+    },
+    "arithmetic": {
+      "expected": "254854",
+      "source": {
+        "bytes": 109,
+        "sha256": "7de1e75c60d8d9d229adbf6957ee213b3d32191adb2850acdadc5c08ea3a9d61"
+      },
+      "previous_vib": {
+        "bytes": 701,
+        "sha256": "8d2613ebc51e3bab95332be4bf8705c8af6155af747942391945e38eb700696e"
+      },
+      "vib": {
+        "bytes": 701,
+        "sha256": "8d2613ebc51e3bab95332be4bf8705c8af6155af747942391945e38eb700696e"
+      },
+      "ibc": {
+        "bytes": 245,
+        "sha256": "6f0ec719e0a99a88c3657a2f441d6c8392a670ee6f78676ebfb60e77423d4f66"
+      }
+    },
+    "json": {
+      "expected": "43000",
+      "source": {
+        "bytes": 388,
+        "sha256": "aa0e0c5c811c68173c1b57ab4611c3b2691fe53d7e7ef02f9d2cb30b731fd3bc"
+      },
+      "previous_vib": {
+        "bytes": 1521,
+        "sha256": "83171d68b9b95869d33f28dbd5b156192bb2f2d411a926d170d3b20cda815a1d"
+      },
+      "vib": {
+        "bytes": 1521,
+        "sha256": "83171d68b9b95869d33f28dbd5b156192bb2f2d411a926d170d3b20cda815a1d"
+      },
+      "ibc": {
+        "bytes": 757,
+        "sha256": "1312bd23be60e08319e4f4a2f3f86d70a0d47db5605772d35a7d0117e8cdf895"
+      }
+    },
+    "batch5000": {
+      "expected": "25400000",
+      "source": {
+        "bytes": 603,
+        "sha256": "3a5b7d91c34c8f2956689acafa4689b8eecc7f3ab52dbea6d2379f945174e937"
+      },
+      "previous_vib": {
+        "bytes": 1983,
+        "sha256": "d162913630069b9d732c8edef27acb722a25fc039fe2607c902d8007fa791aca"
+      },
+      "vib": {
+        "bytes": 1983,
+        "sha256": "d162913630069b9d732c8edef27acb722a25fc039fe2607c902d8007fa791aca"
+      },
+      "ibc": {
+        "bytes": 494,
+        "sha256": "4de67e2ea78aba45e1da5597740e0e6de8003fae2c078794ae619b4387c3ae42"
+      }
+    }
+  },
+  "embedded_build_flags": [
+    "-prod"
+  ],
+  "policy_sha256": "50d4cd9d2a2c2929f2dc3a36e3b6606e3ce634fb71e7834e24718aba591c5800",
+  "expected_quote": 5080,
+  "scripts": {
+    "bench/parity.py": "bd3e6476638bb966135f06e6cf81aad25aa4a0d7686910622a8706ffdd921fa4",
+    "bench/run.py": "d15246585a1d28378075be21f0a9270c25bb89221ca13417ba883f443c21f3d0",
+    "bench/observe.c": "6ff3f133fbf5fe30a8781506873fc8a5d97313fb28573aacf39a251dfb252dba",
+    "bench/embedded/main.v": "082d8087f5a71b2b6d629cbc61070e50a0d0b9c086eb8c7edea03f26e1cc9d60",
+    "bench/linked-host/main.v": "6ca3c293b1d19c78ccf1a7c552043a0cf65688590a3a8dce0abe7ba301389229",
+    "bench/embedded/node.mjs": "28fa5e55f947012a9875dcb7910a332bc937a96704426ddd089063d6200f308c"
+  },
+  "gc_environment": {},
+  "policy_ibc": {
+    "bytes": 425,
+    "sha256": "4cd5161fe64b27ac20d0fbbad5a7ab3bd50faaf96ab84cbcc7f2434e19a6cdd1"
+  },
+  "embedded_order": [
+    "expo",
+    "node",
+    "v.no-memo",
+    "v",
+    "linked"
+  ],
+  "end_utc": "2026-12-14T02:09:59.247229+00:00"
+}

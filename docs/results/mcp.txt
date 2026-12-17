@@ -1,0 +1,58 @@
+conformance 73/73
+test262-core 107/107
+real-libs 4/4
+v via MCP ibex_run: 184/184 single-source fixtures. Multi-file imports are CLI-only.
+conformance 73/73
+test262-core 107/107
+real-libs 4/4
+linked via MCP ibex_run: 184/184 single-source fixtures. Multi-file imports are CLI-only.
+conformance 73/73
+test262-core 107/107
+real-libs 4/4
+expo via MCP ibex_run: 184/184 single-source fixtures. Multi-file imports are CLI-only.
+Connected to { name: 'ibex-v', version: '0.6.0' } [
+  'ibex_describe',
+  'ibex_check',
+  'ibex_run',
+  'ibex_compare',
+  'ibex_disassemble',
+  'ibex_compile',
+  'ibex_run_bytecode',
+  'ibex_session_open',
+  'ibex_session_call',
+  'ibex_session_reset',
+  'ibex_session_close',
+  'ibex_cache_clear'
+]
+{
+  'ibex-v': '0.6.0',
+  ibex3: 'ibex3 0.1.0 (ibc v2)',
+  ibex3c: 'ibex3c 0.1.0 (ibc v2)'
+} [ 'expo', 'v', 'linked' ]
+Both engines returned 42
+expo bytecode replay, diagnostics and fuel passed
+v bytecode replay, diagnostics and fuel passed
+linked bytecode replay, diagnostics and fuel passed
+Discovered all 12 tools. Stateless operations, invalid inputs and recovery passed.
+✔ V sessions retain globals and RNG, recover from errors and reset in place (108.643258ms)
+✔ handles and digests stay local, cache clearing preserves live sessions (179.939735ms)
+✔ check, compile and run share artifacts by engine, language and source with fresh state on every run (177.955997ms)
+✔ LRU eviction removes the least recently used digest and source lookup together (101.516641ms)
+✔ open validates its source or digest and accepted engine (62.658666ms)
+✔ shared IBC digest resolves by engine regardless of LRU order (114.405022ms)
+✔ linked sessions preserve private fields, expose budgets and recover with reset (85.102438ms)
+✔ startup failure and close release capacity, EOF cleans up all live sessions (96.736704ms)
+✔ replays reset globals, seed, budgets and errors while preserving module + call semantics (144.047493ms)
+✔ an oversized replay is discarded, bounded split responses and later requests still work (76.421524ms)
+✔ the private replay worker retains no files and follows cache eviction, clear and disconnect (105.650799ms)
+✔ private V replay consumes only identical calls and stops at mutation, errors and reset (74.317167ms)
+✔ private session sends only used calls and retires an unpaid realm on reset failure (34.997423ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1374.867994
+Official SDK verified 12 listed tools, IBC replay, cache reuse and sessions for [ 'v', 'linked' ]

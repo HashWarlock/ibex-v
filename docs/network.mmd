@@ -1,0 +1,35 @@
+flowchart LR
+    subgraph local[Local process]
+        CLI[CLI] --> Compiler[Lexer and compiler]
+        Compiler --> Check[Verifier]
+        Check --> VM[Interpreter]
+        VM --> Logs[Report and logs]
+        Host[V host] --> Check
+        VM <-->|Explicit grants| Host
+        Host <--> State[Shared cells and checkpoints]
+        VM <--> State
+    end
+    Source[Source or stdin] --> CLI
+    File[VIB file] --> CLI
+    CLI -->|Explicit compile| File
+    CLI -->|Decode| Check
+    Client[MCP client] <-->|Local stdio| Server[Node MCP server]
+    Server -->|Inline source| CLI
+    Server <--> Cache[Eight compiled artifacts in memory]
+    Cache --> Replay[One replay worker]
+    Replay -->|Fresh realm| VM
+    Replay -->|Fresh realm| Linked
+    Server <-->|Session handle| Worker[Persistent V worker]
+    Worker --> Check
+    CLI <-->|Opt-in cache| Disk[Private VIB files]
+    Server -->|Inline source| ExpoCompiler[Expo ibex3c]
+    CLI -->|Explicit Expo engine| ExpoCompiler
+    VClient[V Expo client] --> CLI
+    ExpoCompiler --> IBC[IBC v2]
+    IBC --> ExpoRuntime[Expo ibex3]
+    ExpoRuntime --> Logs
+    CLI -->|Trusted relative files| Modules[Static module linker]
+    Modules --> Check
+    IBC --> Linked[Linked Expo VM]
+    Linked --> Logs
+    Worker --> Linked

@@ -1,0 +1,777 @@
+schedule,run,test,primary,unit,mode,workload,channel,metric,v,expo,met,delta_pct
+default,run-8053,Source,True,ns,v.source,quote,wall,median,1368408.5,3260867.5,True,-58.03544608911586
+default,run-8053,Source,True,ns,v.source,quote,wall,p95,1897726,4502051,True,-57.84752327328144
+default,run-8053,Source,False,ns,v.source,quote,wall,min,1123621,2627625,True,-57.23815232386661
+default,run-8053,Source,False,ns,v.source,quote,wall,max,5552649,5551057,False,0.028679222713789976
+default,run-8053,Source,False,ns,v.source,quote,wall,mad,115987.0,281005.5,True,-58.72429543193994
+default,run-8053,Source,True,us,v.source,quote,cpu,median,1297.5,3131.5,True,-58.566182340731274
+default,run-8053,Source,True,KiB,v.source,quote,rss,median,2404.0,5248.0,True,-54.19207317073172
+default,run-8053,Source,True,ns,v.source,batch,wall,median,1396925.0,3380904.5,True,-58.681914854442056
+default,run-8053,Source,True,ns,v.source,batch,wall,p95,1920349,4849176,True,-60.398447076369266
+default,run-8053,Source,False,ns,v.source,batch,wall,min,1114598,2829203,True,-60.603816693252476
+default,run-8053,Source,False,ns,v.source,batch,wall,max,6339624,6962234,True,-8.942675583727866
+default,run-8053,Source,False,ns,v.source,batch,wall,mad,125326.0,290531.0,True,-56.86312304022634
+default,run-8053,Source,True,us,v.source,batch,cpu,median,1314.0,3170.0,True,-58.54889589905363
+default,run-8053,Source,True,KiB,v.source,batch,rss,median,2516.0,5264.0,True,-52.20364741641337
+default,run-8053,Source,True,ns,v.source,batch5000,wall,median,1414982.0,4028661.5,True,-64.87711861619547
+default,run-8053,Source,True,ns,v.source,batch5000,wall,p95,1840897,4956081,True,-62.855792712023884
+default,run-8053,Source,False,ns,v.source,batch5000,wall,min,1162879,3329702,True,-65.07558334049112
+default,run-8053,Source,False,ns,v.source,batch5000,wall,max,11392108,10144468,False,12.298722811289853
+default,run-8053,Source,False,ns,v.source,batch5000,wall,mad,111569.5,292597.0,True,-61.86922627368019
+default,run-8053,Source,True,us,v.source,batch5000,cpu,median,1335.5,3847.5,True,-65.28914879792073
+default,run-8053,Source,True,KiB,v.source,batch5000,rss,median,2528.0,5268.0,True,-52.01214882308276
+default,run-8053,Source,True,ns,v.source,arithmetic,wall,median,1450174.0,3692038.5,True,-60.72159052512589
+default,run-8053,Source,True,ns,v.source,arithmetic,wall,p95,1909473,4866515,True,-60.763030628694246
+default,run-8053,Source,False,ns,v.source,arithmetic,wall,min,1181638,3176106,True,-62.79601499446177
+default,run-8053,Source,False,ns,v.source,arithmetic,wall,max,4690685,11325770,True,-58.58396382762496
+default,run-8053,Source,False,ns,v.source,arithmetic,wall,mad,134889.0,264506.5,True,-49.00352165258699
+default,run-8053,Source,True,us,v.source,arithmetic,cpu,median,1378.5,3557.0,True,-61.24543154343548
+default,run-8053,Source,True,KiB,v.source,arithmetic,rss,median,2392.0,5140.0,True,-53.463035019455255
+default,run-8053,Source,True,ns,v.source,json,wall,median,1398588.0,3544625.5,True,-60.54341989019715
+default,run-8053,Source,True,ns,v.source,json,wall,p95,2134305,4476488,True,-52.32188715796848
+default,run-8053,Source,False,ns,v.source,json,wall,min,1148207,2986645,True,-61.55529030065509
+default,run-8053,Source,False,ns,v.source,json,wall,max,8632283,6664464,False,29.527040734258602
+default,run-8053,Source,False,ns,v.source,json,wall,mad,142959.0,263820.0,True,-45.811917216283824
+default,run-8053,Source,True,us,v.source,json,cpu,median,1315.5,3412.0,True,-61.444900351699886
+default,run-8053,Source,True,KiB,v.source,json,rss,median,2664.0,5328.0,True,-50.0
+default,run-8053,Bytecode,True,ns,v.vib,quote,wall,median,1300858.0,1548414.5,True,-15.987741008625278
+default,run-8053,Bytecode,True,ns,v.vib,quote,wall,p95,2252520,2727122,True,-17.403035141075463
+default,run-8053,Bytecode,False,ns,v.vib,quote,wall,min,1002322,1324108,True,-24.30209620363294
+default,run-8053,Bytecode,False,ns,v.vib,quote,wall,max,6813974,7051796,True,-3.3725025511231466
+default,run-8053,Bytecode,False,ns,v.vib,quote,wall,mad,129035.5,113142.5,False,14.04688777426697
+default,run-8053,Bytecode,True,us,v.vib,quote,cpu,median,1234.5,1485.5,True,-16.896667788623354
+default,run-8053,Bytecode,True,KiB,v.vib,quote,rss,median,2228.0,3772.0,True,-40.93319194061505
+default,run-8053,Bytecode,True,ns,v.vib,batch,wall,median,1301614.0,1547557.5,True,-15.892365873319736
+default,run-8053,Bytecode,True,ns,v.vib,batch,wall,p95,1952296,2067346,True,-5.565106179613865
+default,run-8053,Bytecode,False,ns,v.vib,batch,wall,min,1057904,1317268,True,-19.68953925852598
+default,run-8053,Bytecode,False,ns,v.vib,batch,wall,max,2823114,3172650,True,-11.017162309110685
+default,run-8053,Bytecode,False,ns,v.vib,batch,wall,mad,116361.5,113302.5,False,2.6998521656627084
+default,run-8053,Bytecode,True,us,v.vib,batch,cpu,median,1227.5,1490.0,True,-17.61744966442953
+default,run-8053,Bytecode,True,KiB,v.vib,batch,rss,median,2400.0,3772.0,True,-36.37327677624602
+default,run-8053,Bytecode,True,ns,v.vib,batch5000,wall,median,1366873.5,2152202.5,True,-36.48954965901211
+default,run-8053,Bytecode,True,ns,v.vib,batch5000,wall,p95,2241564,3694963,True,-39.33460226800647
+default,run-8053,Bytecode,False,ns,v.vib,batch5000,wall,min,1081428,1805194,True,-40.09353011366091
+default,run-8053,Bytecode,False,ns,v.vib,batch5000,wall,max,4157517,4949868,True,-16.007517776231605
+default,run-8053,Bytecode,False,ns,v.vib,batch5000,wall,mad,145036.5,198553.0,True,-26.95325681304236
+default,run-8053,Bytecode,True,us,v.vib,batch5000,cpu,median,1284.0,2083.5,True,-38.37293016558675
+default,run-8053,Bytecode,True,KiB,v.vib,batch5000,rss,median,2406.0,3792.0,True,-36.5506329113924
+default,run-8053,Bytecode,True,ns,v.vib,arithmetic,wall,median,1431042.5,2185599.0,True,-34.524013782949204
+default,run-8053,Bytecode,True,ns,v.vib,arithmetic,wall,p95,2169388,3426977,True,-36.69674468197481
+default,run-8053,Bytecode,False,ns,v.vib,arithmetic,wall,min,1186775,1879309,True,-36.85045939757645
+default,run-8053,Bytecode,False,ns,v.vib,arithmetic,wall,max,3475804,5630549,True,-38.2688260061319
+default,run-8053,Bytecode,False,ns,v.vib,arithmetic,wall,mad,128331.0,160165.0,True,-19.875753129585117
+default,run-8053,Bytecode,True,us,v.vib,arithmetic,cpu,median,1364.0,2067.5,True,-34.02660217654172
+default,run-8053,Bytecode,True,KiB,v.vib,arithmetic,rss,median,2162.0,3656.0,True,-40.864332603938735
+default,run-8053,Bytecode,True,ns,v.vib,json,wall,median,1358088.0,1825889.5,True,-25.62047155646604
+default,run-8053,Bytecode,True,ns,v.vib,json,wall,p95,1873059,2385677,True,-21.48731785568625
+default,run-8053,Bytecode,False,ns,v.vib,json,wall,min,1125315,1500329,True,-24.995450997747824
+default,run-8053,Bytecode,False,ns,v.vib,json,wall,max,4726498,3926636,False,20.370159087829887
+default,run-8053,Bytecode,False,ns,v.vib,json,wall,mad,131246.5,140297.0,True,-6.450957611353059
+default,run-8053,Bytecode,True,us,v.vib,json,cpu,median,1281.0,1753.5,True,-26.94610778443114
+default,run-8053,Bytecode,True,KiB,v.vib,json,rss,median,2632.0,4064.0,True,-35.23622047244095
+default,run-8053,Fixed calls,True,ns,embedded,v,wall,median,14.541,176.04000000000002,True,-91.73994546693933
+default,run-8053,Fixed calls,True,ns,embedded,v,wall,p95,14.782,303.759,True,-95.13364213076814
+default,run-8053,Fixed calls,False,ns,embedded,v,wall,min,14.511,172.636,True,-91.59445306888482
+default,run-8053,Fixed calls,False,ns,embedded,v,wall,max,101.13,469.144,True,-78.44371877291407
+default,run-8053,Fixed calls,False,ns,embedded,v,wall,mad,0.019000000000000128,2.698500000000024,True,-99.29590513248101
+default,run-8053,Fixed calls,True,ns,embedded,v.no-memo,wall,median,34.2555,176.04000000000002,True,-80.54107021131561
+default,run-8053,Fixed calls,True,ns,embedded,v.no-memo,wall,p95,144.174,303.759,True,-52.536714961532006
+default,run-8053,Fixed calls,False,ns,embedded,v.no-memo,wall,min,33.67,172.636,True,-80.4965360643203
+default,run-8053,Fixed calls,False,ns,embedded,v.no-memo,wall,max,401.944,469.144,True,-14.323960233958012
+default,run-8053,Fixed calls,False,ns,embedded,v.no-memo,wall,mad,0.420499999999997,2.698500000000024,True,-84.41726885306677
+default,run-8053,MCP,True,ns,mcp,vMcp,wall,median,35993.0,68941.5,True,-47.791968553048605
+default,run-8053,MCP,True,ns,mcp,vMcp,wall,p95,113568,173807,True,-34.65855805577451
+default,run-8053,MCP,True,ns,mcp,vMiss,wall,median,3457496.5,6963824.0,True,-50.350604782659644
+default,run-8053,MCP,True,ns,mcp,vMiss,wall,p95,6223701,8949182,True,-30.455085168677986
+default,run-8053,MCP,True,ns,mcp,vHit,wall,median,343042.0,3421073.0,True,-89.97267816267002
+default,run-8053,MCP,True,ns,mcp,vHit,wall,p95,668078,4826712,True,-86.15873497320743
+default,run-8053,MCP,True,ns,mcp,vReplay,wall,median,273780.0,3364374.0,True,-91.8623791528528
+default,run-8053,MCP,True,ns,mcp,vReplay,wall,p95,545656,5100541,True,-89.30199757241436
+default,run-8053,Changing inputs,True,ns,varying,first,wall,median,2459.0,3600.0,True,-31.694444444444446
+default,run-8053,Changing inputs,True,ns,varying,first,wall,p95,4456.0,5518.0,True,-19.24610366074665
+default,run-8053,Changing inputs,False,ns,varying,first,wall,mad,120.5,325.0,True,-62.92307692307693
+default,run-8053,Changing inputs,True,ns,varying,cold,wall,median,35607.5,224086.5,True,-84.10993076334363
+default,run-8053,Changing inputs,True,ns,varying,cold,wall,p95,186716.0,333764.0,True,-44.05747773876152
+default,run-8053,Changing inputs,False,ns,varying,cold,wall,mad,2178.5,17666.0,True,-87.66840258122947
+default,run-8053,Changing inputs,True,ns,varying,hot,wall,median,109.4365,244.80200000000002,True,-55.295912615093016
+default,run-8053,Changing inputs,True,ns,varying,hot,wall,p95,230.671,363.217,True,-36.49223466963275
+default,run-8053,Changing inputs,False,ns,varying,hot,wall,mad,3.7354999999999947,6.174000000000021,True,-39.49627470035663
+default,run-8054,Source,True,ns,v.source,quote,wall,median,1379184.0,3394343.0,True,-59.368160495271106
+default,run-8054,Source,True,ns,v.source,quote,wall,p95,2293065,4808949,True,-52.31671203000905
+default,run-8054,Source,False,ns,v.source,quote,wall,min,1123681,2731413,True,-58.86081672745937
+default,run-8054,Source,False,ns,v.source,quote,wall,max,4037960,9117665,True,-55.71278392000584
+default,run-8054,Source,False,ns,v.source,quote,wall,mad,127047.5,283703.5,True,-55.218211971301024
+default,run-8054,Source,True,us,v.source,quote,cpu,median,1304.0,3259.0,True,-59.98772629640994
+default,run-8054,Source,True,KiB,v.source,quote,rss,median,2404.0,5248.0,True,-54.19207317073172
+default,run-8054,Source,True,ns,v.source,batch,wall,median,1458198.0,3495300.5,True,-58.28118354916838
+default,run-8054,Source,True,ns,v.source,batch,wall,p95,2223187,5975524,True,-62.795112194344796
+default,run-8054,Source,False,ns,v.source,batch,wall,min,1102070,2872387,True,-61.63225916284958
+default,run-8054,Source,False,ns,v.source,batch,wall,max,15367035,9445761,False,62.68710377067555
+default,run-8054,Source,False,ns,v.source,batch,wall,mad,140416.0,332819.5,True,-57.81016436837385
+default,run-8054,Source,True,us,v.source,batch,cpu,median,1393.0,3302.5,True,-57.81983345950038
+default,run-8054,Source,True,KiB,v.source,batch,rss,median,2520.0,5262.0,True,-52.109464082098064
+default,run-8054,Source,True,ns,v.source,batch5000,wall,median,1513179.5,4058496.0,True,-62.715757265745744
+default,run-8054,Source,True,ns,v.source,batch5000,wall,p95,2446217,5751373,True,-57.46725173276016
+default,run-8054,Source,False,ns,v.source,batch5000,wall,min,1198893,3301210,True,-63.683225241653815
+default,run-8054,Source,False,ns,v.source,batch5000,wall,max,7974720,10962076,True,-27.25173589382157
+default,run-8054,Source,False,ns,v.source,batch5000,wall,mad,170083.5,428236.0,True,-60.282764643794536
+default,run-8054,Source,True,us,v.source,batch5000,cpu,median,1440.5,3873.0,True,-62.80660986315518
+default,run-8054,Source,True,KiB,v.source,batch5000,rss,median,2512.0,5264.0,True,-52.27963525835866
+default,run-8054,Source,True,ns,v.source,arithmetic,wall,median,1520686.0,3907777.5,True,-61.08565546528686
+default,run-8054,Source,True,ns,v.source,arithmetic,wall,p95,2545579,6142913,True,-58.56071866881396
+default,run-8054,Source,False,ns,v.source,arithmetic,wall,min,1265251,3237507,True,-60.918972530406876
+default,run-8054,Source,False,ns,v.source,arithmetic,wall,max,4320799,10490975,True,-58.814133100117004
+default,run-8054,Source,False,ns,v.source,arithmetic,wall,mad,157510.5,313644.0,True,-49.78048360561655
+default,run-8054,Source,True,us,v.source,arithmetic,cpu,median,1419.0,3740.0,True,-62.05882352941177
+default,run-8054,Source,True,KiB,v.source,arithmetic,rss,median,2400.0,5140.0,True,-53.30739299610895
+default,run-8054,Source,True,ns,v.source,json,wall,median,1474084.5,3729619.5,True,-60.476276467344725
+default,run-8054,Source,True,ns,v.source,json,wall,p95,2235425,6620939,True,-66.23703979148576
+default,run-8054,Source,False,ns,v.source,json,wall,min,1128969,2990751,True,-62.25132082209453
+default,run-8054,Source,False,ns,v.source,json,wall,max,4831654,22494989,True,-78.52119865450923
+default,run-8054,Source,False,ns,v.source,json,wall,mad,152112.5,415600.0,True,-63.399302213666985
+default,run-8054,Source,True,us,v.source,json,cpu,median,1389.0,3556.5,True,-60.94474905103332
+default,run-8054,Source,True,KiB,v.source,json,rss,median,2656.0,5320.0,True,-50.075187969924805
+default,run-8054,Bytecode,True,ns,v.vib,quote,wall,median,1354693.5,1608473.0,True,-15.777666146711821
+default,run-8054,Bytecode,True,ns,v.vib,quote,wall,p95,2031964,3219409,True,-36.88394360579845
+default,run-8054,Bytecode,False,ns,v.vib,quote,wall,min,1022913,1275666,True,-19.813415110224774
+default,run-8054,Bytecode,False,ns,v.vib,quote,wall,max,3863782,9366388,True,-58.74843109211363
+default,run-8054,Bytecode,False,ns,v.vib,quote,wall,mad,154389.0,152154.5,False,1.4685730622492343
+default,run-8054,Bytecode,True,us,v.vib,quote,cpu,median,1253.5,1505.0,True,-16.710963455149496
+default,run-8054,Bytecode,True,KiB,v.vib,quote,rss,median,2244.0,3792.0,True,-40.82278481012658
+default,run-8054,Bytecode,True,ns,v.vib,batch,wall,median,1341443.0,1651659.5,True,-18.78210975082939
+default,run-8054,Bytecode,True,ns,v.vib,batch,wall,p95,2683707,2710998,True,-1.0066772457965611
+default,run-8054,Bytecode,False,ns,v.vib,batch,wall,min,1098955,1384352,True,-20.615927163033675
+default,run-8054,Bytecode,False,ns,v.vib,batch,wall,max,4484260,8391867,True,-46.564215090634775
+default,run-8054,Bytecode,False,ns,v.vib,batch,wall,mad,135611.0,125721.0,False,7.866625305239383
+default,run-8054,Bytecode,True,us,v.vib,batch,cpu,median,1280.0,1586.0,True,-19.293820933165197
+default,run-8054,Bytecode,True,KiB,v.vib,batch,rss,median,2412.0,3776.0,True,-36.1228813559322
+default,run-8054,Bytecode,True,ns,v.vib,batch5000,wall,median,1382692.0,2223782.5,True,-37.822516365696735
+default,run-8054,Bytecode,True,ns,v.vib,batch5000,wall,p95,2120535,2999865,True,-29.31231905435745
+default,run-8054,Bytecode,False,ns,v.vib,batch5000,wall,min,1127978,1826230,True,-38.23461447900867
+default,run-8054,Bytecode,False,ns,v.vib,batch5000,wall,max,4636715,5673448,True,-18.27342032569964
+default,run-8054,Bytecode,False,ns,v.vib,batch5000,wall,mad,140495.5,199520.5,True,-29.58342626446906
+default,run-8054,Bytecode,True,us,v.vib,batch5000,cpu,median,1321.0,2138.0,True,-38.2132834424696
+default,run-8054,Bytecode,True,KiB,v.vib,batch5000,rss,median,2408.0,3792.0,True,-36.49789029535865
+default,run-8054,Bytecode,True,ns,v.vib,arithmetic,wall,median,1437420.0,2295649.0,True,-37.385027066419994
+default,run-8054,Bytecode,True,ns,v.vib,arithmetic,wall,p95,2841496,3585046,True,-20.74031965001286
+default,run-8054,Bytecode,False,ns,v.vib,arithmetic,wall,min,1154907,1920850,True,-39.87521149491111
+default,run-8054,Bytecode,False,ns,v.vib,arithmetic,wall,max,5029091,4378724,False,14.85288864975276
+default,run-8054,Bytecode,False,ns,v.vib,arithmetic,wall,mad,158413.5,227135.0,True,-30.255795011777142
+default,run-8054,Bytecode,True,us,v.vib,arithmetic,cpu,median,1369.0,2237.0,True,-38.80196691998212
+default,run-8054,Bytecode,True,KiB,v.vib,arithmetic,rss,median,2160.0,3656.0,True,-40.91903719912473
+default,run-8054,Bytecode,True,ns,v.vib,json,wall,median,1428502.0,1944160.0,True,-26.523434285244008
+default,run-8054,Bytecode,True,ns,v.vib,json,wall,p95,2188606,2986936,True,-26.727388869396595
+default,run-8054,Bytecode,False,ns,v.vib,json,wall,min,1079005,1552901,True,-30.516819810148878
+default,run-8054,Bytecode,False,ns,v.vib,json,wall,max,3758146,8041314,True,-53.26452865787855
+default,run-8054,Bytecode,False,ns,v.vib,json,wall,mad,180236.5,189040.0,True,-4.656950909860347
+default,run-8054,Bytecode,True,us,v.vib,json,cpu,median,1336.0,1844.0,True,-27.54880694143167
+default,run-8054,Bytecode,True,KiB,v.vib,json,rss,median,2632.0,4064.0,True,-35.23622047244095
+default,run-8054,Fixed calls,True,ns,embedded,v,wall,median,14.391,180.62650000000002,True,-92.03273052403718
+default,run-8054,Fixed calls,True,ns,embedded,v,wall,p95,14.512,259.584,True,-94.409516765286
+default,run-8054,Fixed calls,False,ns,embedded,v,wall,min,14.311,177.252,True,-91.92618418974115
+default,run-8054,Fixed calls,False,ns,embedded,v,wall,max,35.222,335.596,True,-89.5046424867996
+default,run-8054,Fixed calls,False,ns,embedded,v,wall,mad,0.07000000000000028,2.543500000000023,True,-97.24788677019856
+default,run-8054,Fixed calls,True,ns,embedded,v.no-memo,wall,median,34.165499999999994,180.62650000000002,True,-81.08500137023084
+default,run-8054,Fixed calls,True,ns,embedded,v.no-memo,wall,p95,97.765,259.584,True,-62.33781743096647
+default,run-8054,Fixed calls,False,ns,embedded,v.no-memo,wall,min,33.649,177.252,True,-81.01629318710086
+default,run-8054,Fixed calls,False,ns,embedded,v.no-memo,wall,max,879.691,335.596,False,162.12797530363892
+default,run-8054,Fixed calls,False,ns,embedded,v.no-memo,wall,mad,0.3959999999999937,2.543500000000023,True,-84.43090229998074
+default,run-8054,MCP,True,ns,mcp,vMcp,wall,median,41596.0,93443.0,True,-55.485162077416184
+default,run-8054,MCP,True,ns,mcp,vMcp,wall,p95,106688,165865,True,-35.67781026738612
+default,run-8054,MCP,True,ns,mcp,vMiss,wall,median,3338290.5,6460756.5,True,-48.32972733146652
+default,run-8054,MCP,True,ns,mcp,vMiss,wall,p95,4631848,7718813,True,-39.9927424074142
+default,run-8054,MCP,True,ns,mcp,vHit,wall,median,351607.5,3261798.0,True,-89.22043915656334
+default,run-8054,MCP,True,ns,mcp,vHit,wall,p95,820002,4405814,True,-81.38818388611048
+default,run-8054,MCP,True,ns,mcp,vReplay,wall,median,270664.5,3247166.5,True,-91.66459434710231
+default,run-8054,MCP,True,ns,mcp,vReplay,wall,p95,527520,4005182,True,-86.82906294894963
+default,run-8054,Changing inputs,True,ns,varying,first,wall,median,2379.0,3691.0,True,-35.54592251422378
+default,run-8054,Changing inputs,True,ns,varying,first,wall,p95,2984.0,5198.0,True,-42.593305117352834
+default,run-8054,Changing inputs,False,ns,varying,first,wall,mad,75.0,441.5,True,-83.01245753114382
+default,run-8054,Changing inputs,True,ns,varying,cold,wall,median,35267.5,218188.0,True,-83.83618714136432
+default,run-8054,Changing inputs,True,ns,varying,cold,wall,p95,103153.0,308887.0,True,-66.60493967049439
+default,run-8054,Changing inputs,False,ns,varying,cold,wall,mad,1777.5,14427.0,True,-87.67935121646913
+default,run-8054,Changing inputs,True,ns,varying,hot,wall,median,109.437,245.8235,True,-55.481473496227984
+default,run-8054,Changing inputs,True,ns,varying,hot,wall,p95,231.552,309.648,True,-25.220895985118595
+default,run-8054,Changing inputs,False,ns,varying,hot,wall,mad,2.908999999999999,2.7889999999999873,False,4.3026174256010075
+default,run-8055,Source,True,ns,v.source,quote,wall,median,1380010.5,3369113.5,True,-59.03935857310832
+default,run-8055,Source,True,ns,v.source,quote,wall,p95,1971295,4622244,True,-57.351991803115546
+default,run-8055,Source,False,ns,v.source,quote,wall,min,1135639,2736486,True,-58.500098301252045
+default,run-8055,Source,False,ns,v.source,quote,wall,max,15410229,9364316,False,64.5633167441167
+default,run-8055,Source,False,ns,v.source,quote,wall,mad,138627.0,318878.5,True,-56.52670217653433
+default,run-8055,Source,True,us,v.source,quote,cpu,median,1305.5,3216.5,True,-59.41240478781285
+default,run-8055,Source,True,KiB,v.source,quote,rss,median,2404.0,5258.0,True,-54.27919360973754
+default,run-8055,Source,True,ns,v.source,batch,wall,median,1401312.0,3361275.0,True,-58.31010554030836
+default,run-8055,Source,True,ns,v.source,batch,wall,p95,1996291,5030508,True,-60.316313978628
+default,run-8055,Source,False,ns,v.source,batch,wall,min,1139825,2775193,True,-58.928081758638044
+default,run-8055,Source,False,ns,v.source,batch,wall,max,4786593,19934133,True,-75.98795493137324
+default,run-8055,Source,False,ns,v.source,batch,wall,mad,105360.0,269556.5,True,-60.913574705117476
+default,run-8055,Source,True,us,v.source,batch,cpu,median,1327.0,3212.5,True,-58.69260700389105
+default,run-8055,Source,True,KiB,v.source,batch,rss,median,2520.0,5266.0,True,-52.14584124572731
+default,run-8055,Source,True,ns,v.source,batch5000,wall,median,1422613.0,3844373.5,True,-62.994932724408805
+default,run-8055,Source,True,ns,v.source,batch5000,wall,p95,2104181,5010187,True,-58.00194683352138
+default,run-8055,Source,False,ns,v.source,batch5000,wall,min,1152664,3258338,True,-64.6241734282938
+default,run-8055,Source,False,ns,v.source,batch5000,wall,max,5412302,13874313,True,-60.990486519945165
+default,run-8055,Source,False,ns,v.source,batch5000,wall,mad,129909.5,291100.0,True,-55.372895912057714
+default,run-8055,Source,True,us,v.source,batch5000,cpu,median,1346.0,3679.5,True,-63.4189427911401
+default,run-8055,Source,True,KiB,v.source,batch5000,rss,median,2528.0,5252.0,True,-51.86595582635187
+default,run-8055,Source,True,ns,v.source,arithmetic,wall,median,1404945.0,3816963.0,True,-63.192071812066295
+default,run-8055,Source,True,ns,v.source,arithmetic,wall,p95,2061428,5539510,True,-62.786816884525884
+default,run-8055,Source,False,ns,v.source,arithmetic,wall,min,1200355,3166692,True,-62.09435587673193
+default,run-8055,Source,False,ns,v.source,arithmetic,wall,max,4894637,14185675,True,-65.49591753652892
+default,run-8055,Source,False,ns,v.source,arithmetic,wall,mad,130921.5,294935.5,True,-55.61012492561933
+default,run-8055,Source,True,us,v.source,arithmetic,cpu,median,1332.0,3680.5,True,-63.809265045510124
+default,run-8055,Source,True,KiB,v.source,arithmetic,rss,median,2414.0,5136.0,True,-52.99844236760125
+default,run-8055,Source,True,ns,v.source,json,wall,median,1395884.0,3634388.5,True,-61.59232839307081
+default,run-8055,Source,True,ns,v.source,json,wall,p95,1943253,5152629,True,-62.286184392472265
+default,run-8055,Source,False,ns,v.source,json,wall,min,1148929,3027335,True,-62.04817108116545
+default,run-8055,Source,False,ns,v.source,json,wall,max,6912265,8013699,True,-13.744389451113648
+default,run-8055,Source,False,ns,v.source,json,wall,mad,124068.5,326307.5,True,-61.97804218413613
+default,run-8055,Source,True,us,v.source,json,cpu,median,1311.5,3490.0,True,-62.42120343839541
+default,run-8055,Source,True,KiB,v.source,json,rss,median,2636.0,5320.0,True,-50.45112781954888
+default,run-8055,Bytecode,True,ns,v.vib,quote,wall,median,1274365.0,1541123.5,True,-17.309352559999247
+default,run-8055,Bytecode,True,ns,v.vib,quote,wall,p95,1956653,2162737,True,-9.528851635682011
+default,run-8055,Bytecode,False,ns,v.vib,quote,wall,min,1044504,1264890,True,-17.423333254275075
+default,run-8055,Bytecode,False,ns,v.vib,quote,wall,max,3822532,19722299,True,-80.61822305807249
+default,run-8055,Bytecode,False,ns,v.vib,quote,wall,mad,107226.5,129839.5,True,-17.41611759133391
+default,run-8055,Bytecode,True,us,v.vib,quote,cpu,median,1209.0,1490.5,True,-18.886279771888624
+default,run-8055,Bytecode,True,KiB,v.vib,quote,rss,median,2228.0,3776.0,True,-40.9957627118644
+default,run-8055,Bytecode,True,ns,v.vib,batch,wall,median,1299478.5,1608107.5,True,-19.192062719687584
+default,run-8055,Bytecode,True,ns,v.vib,batch,wall,p95,1994589,2361852,True,-15.549788894477723
+default,run-8055,Bytecode,False,ns,v.vib,batch,wall,min,1079115,1343897,True,-19.702551609237908
+default,run-8055,Bytecode,False,ns,v.vib,batch,wall,max,5900033,4074695,False,44.79692345071227
+default,run-8055,Bytecode,False,ns,v.vib,batch,wall,mad,102872.0,127543.5,True,-19.343596498449543
+default,run-8055,Bytecode,True,us,v.vib,batch,cpu,median,1228.5,1533.5,True,-19.889142484512558
+default,run-8055,Bytecode,True,KiB,v.vib,batch,rss,median,2408.0,3776.0,True,-36.228813559322035
+default,run-8055,Bytecode,True,ns,v.vib,batch5000,wall,median,1322024.5,2114676.5,True,-37.48336920564446
+default,run-8055,Bytecode,True,ns,v.vib,batch5000,wall,p95,1736633,3432605,True,-49.40772387152032
+default,run-8055,Bytecode,False,ns,v.vib,batch5000,wall,min,1061179,1839240,True,-42.303397055305446
+default,run-8055,Bytecode,False,ns,v.vib,batch5000,wall,max,2540326,5391261,True,-52.88067114539623
+default,run-8055,Bytecode,False,ns,v.vib,batch5000,wall,mad,94900.0,173611.5,True,-45.337722443501725
+default,run-8055,Bytecode,True,us,v.vib,batch5000,cpu,median,1248.5,2040.0,True,-38.799019607843135
+default,run-8055,Bytecode,True,KiB,v.vib,batch5000,rss,median,2412.0,3792.0,True,-36.39240506329114
+default,run-8055,Bytecode,True,ns,v.vib,arithmetic,wall,median,1342354.5,2221489.5,True,-39.57412357789673
+default,run-8055,Bytecode,True,ns,v.vib,arithmetic,wall,p95,1898497,3530911,True,-46.23209137811743
+default,run-8055,Bytecode,False,ns,v.vib,arithmetic,wall,min,1130291,1902213,True,-40.580208420402975
+default,run-8055,Bytecode,False,ns,v.vib,arithmetic,wall,max,5577015,3940236,False,41.54012602290826
+default,run-8055,Bytecode,False,ns,v.vib,arithmetic,wall,mad,77674.5,168359.0,True,-53.86376730676709
+default,run-8055,Bytecode,True,us,v.vib,arithmetic,cpu,median,1272.5,2120.5,True,-39.99056826220231
+default,run-8055,Bytecode,True,KiB,v.vib,arithmetic,rss,median,2160.0,3740.0,True,-42.24598930481284
+default,run-8055,Bytecode,True,ns,v.vib,json,wall,median,1349793.5,1834022.0,True,-26.40254588003852
+default,run-8055,Bytecode,True,ns,v.vib,json,wall,p95,2437454,3375110,True,-27.781494529067196
+default,run-8055,Bytecode,False,ns,v.vib,json,wall,min,1103441,1529782,True,-27.869395770116267
+default,run-8055,Bytecode,False,ns,v.vib,json,wall,max,14870536,4570372,False,225.3681757196132
+default,run-8055,Bytecode,False,ns,v.vib,json,wall,mad,110296.0,175494.5,True,-37.15130673610854
+default,run-8055,Bytecode,True,us,v.vib,json,cpu,median,1283.5,1757.0,True,-26.94934547524189
+default,run-8055,Bytecode,True,KiB,v.vib,json,rss,median,2616.0,4060.0,True,-35.566502463054185
+default,run-8055,Fixed calls,True,ns,embedded,v,wall,median,14.411,176.1805,True,-91.8203206370739
+default,run-8055,Fixed calls,True,ns,embedded,v,wall,p95,18.318,435.995,True,-95.79857567173934
+default,run-8055,Fixed calls,False,ns,embedded,v,wall,min,14.321,173.116,True,-91.72751218835926
+default,run-8055,Fixed calls,False,ns,embedded,v,wall,max,222.569,589.642,True,-62.25353689187677
+default,run-8055,Fixed calls,False,ns,embedded,v,wall,mad,0.05999999999999872,2.128,True,-97.18045112781961
+default,run-8055,Fixed calls,True,ns,embedded,v.no-memo,wall,median,34.256,176.1805,True,-80.55630447183428
+default,run-8055,Fixed calls,True,ns,embedded,v.no-memo,wall,p95,86.388,435.995,True,-80.18601130746912
+default,run-8055,Fixed calls,False,ns,embedded,v.no-memo,wall,min,33.54,173.116,True,-80.62570761801335
+default,run-8055,Fixed calls,False,ns,embedded,v.no-memo,wall,max,226.886,589.642,True,-61.521397729469754
+default,run-8055,Fixed calls,False,ns,embedded,v.no-memo,wall,mad,0.3760000000000012,2.128,True,-82.33082706766912
+default,run-8055,MCP,True,ns,mcp,vMcp,wall,median,37821.0,79463.0,True,-52.4042636195462
+default,run-8055,MCP,True,ns,mcp,vMcp,wall,p95,111515,186216,True,-40.115242514069685
+default,run-8055,MCP,True,ns,mcp,vMiss,wall,median,3609873.0,7107941.5,True,-49.21352405615607
+default,run-8055,MCP,True,ns,mcp,vMiss,wall,p95,6507792,10773755,True,-39.595879059807835
+default,run-8055,MCP,True,ns,mcp,vHit,wall,median,341770.0,3630032.0,True,-90.58493148269767
+default,run-8055,MCP,True,ns,mcp,vHit,wall,p95,585616,5710553,True,-89.7450211914678
+default,run-8055,MCP,True,ns,mcp,vReplay,wall,median,281236.0,3490150.0,True,-91.94200822314227
+default,run-8055,MCP,True,ns,mcp,vReplay,wall,p95,521040,5453043,True,-90.4449680664539
+default,run-8055,Changing inputs,True,ns,varying,first,wall,median,2448.5,5043.0,True,-51.447551060876464
+default,run-8055,Changing inputs,True,ns,varying,first,wall,p95,3765.0,30415.0,True,-87.6212395199737
+default,run-8055,Changing inputs,False,ns,varying,first,wall,mad,140.0,832.0,True,-83.17307692307692
+default,run-8055,Changing inputs,True,ns,varying,cold,wall,median,35988.0,322437.0,True,-88.83874989532839
+default,run-8055,Changing inputs,True,ns,varying,cold,wall,p95,209450.0,781776.0,True,-73.20843822271341
+default,run-8055,Changing inputs,False,ns,varying,cold,wall,mad,1838.0,89783.0,True,-97.952841852021
+default,run-8055,Changing inputs,True,ns,varying,hot,wall,median,109.3115,291.0095,True,-62.43713693195583
+default,run-8055,Changing inputs,True,ns,varying,hot,wall,p95,236.129,715.248,True,-66.98641590049886
+default,run-8055,Changing inputs,False,ns,varying,hot,wall,mad,2.6439999999999912,46.462999999999994,True,-94.30945053052969
+default,pooled,Source,True,ns,v.source,quote,wall,median,1372695.0,3366932.5,True,-59.230100395538074
+default,pooled,Source,True,ns,v.source,quote,wall,p95,2068529,4622244,True,-55.248381522048604
+default,pooled,Source,False,ns,v.source,quote,wall,min,1123621,2627625,True,-57.23815232386661
+default,pooled,Source,False,ns,v.source,quote,wall,max,15410229,9364316,False,64.5633167441167
+default,pooled,Source,False,ns,v.source,quote,wall,mad,125675.5,308499.5,True,-59.26233267801082
+default,pooled,Source,True,us,v.source,quote,cpu,median,1303.0,3201.0,True,-59.293970634176816
+default,pooled,Source,True,KiB,v.source,quote,rss,median,2404.0,5252.0,True,-54.226961157654216
+default,pooled,Source,True,ns,v.source,batch,wall,median,1417035.5,3387565.0,True,-58.169496378667276
+default,pooled,Source,True,ns,v.source,batch,wall,p95,2015349,5350260,True,-62.33175583990311
+default,pooled,Source,False,ns,v.source,batch,wall,min,1102070,2775193,True,-60.28852768077751
+default,pooled,Source,False,ns,v.source,batch,wall,max,15367035,19934133,True,-22.91094375662087
+default,pooled,Source,False,ns,v.source,batch,wall,mad,119201.0,288880.0,True,-58.73684574909996
+default,pooled,Source,True,us,v.source,batch,cpu,median,1348.5,3236.5,True,-58.33462073227251
+default,pooled,Source,True,KiB,v.source,batch,rss,median,2520.0,5264.0,True,-52.127659574468076
+default,pooled,Source,True,ns,v.source,batch5000,wall,median,1442365.0,3950606.5,True,-63.490036276708395
+default,pooled,Source,True,ns,v.source,batch5000,wall,p95,2104181,5659096,True,-62.81771858968288
+default,pooled,Source,False,ns,v.source,batch5000,wall,min,1152664,3258338,True,-64.6241734282938
+default,pooled,Source,False,ns,v.source,batch5000,wall,max,11392108,13874313,True,-17.89065159478527
+default,pooled,Source,False,ns,v.source,batch5000,wall,mad,132535.5,335158.5,True,-60.45587386266498
+default,pooled,Source,True,us,v.source,batch5000,cpu,median,1367.5,3807.5,True,-64.08404464871964
+default,pooled,Source,True,KiB,v.source,batch5000,rss,median,2526.0,5264.0,True,-52.01367781155015
+default,pooled,Source,True,ns,v.source,arithmetic,wall,median,1451631.0,3820002.5,True,-61.99921335130016
+default,pooled,Source,True,ns,v.source,arithmetic,wall,p95,2195838,5539510,True,-60.36042899101184
+default,pooled,Source,False,ns,v.source,arithmetic,wall,min,1181638,3166692,True,-62.68541430615924
+default,pooled,Source,False,ns,v.source,arithmetic,wall,max,4894637,14185675,True,-65.49591753652892
+default,pooled,Source,False,ns,v.source,arithmetic,wall,mad,135651.0,293448.5,True,-53.773490067252006
+default,pooled,Source,True,us,v.source,arithmetic,cpu,median,1377.5,3679.5,True,-62.56284821307243
+default,pooled,Source,True,KiB,v.source,arithmetic,rss,median,2400.0,5140.0,True,-53.30739299610895
+default,pooled,Source,True,ns,v.source,json,wall,median,1421311.5,3616150.5,True,-60.69545501493923
+default,pooled,Source,True,ns,v.source,json,wall,p95,2178666,5347755,True,-59.260175531601575
+default,pooled,Source,False,ns,v.source,json,wall,min,1128969,2986645,True,-62.1994244377889
+default,pooled,Source,False,ns,v.source,json,wall,max,8632283,22494989,True,-61.62575140623541
+default,pooled,Source,False,ns,v.source,json,wall,mad,132471.0,303307.0,True,-56.32445014457299
+default,pooled,Source,True,us,v.source,json,cpu,median,1343.0,3476.5,True,-61.36919315403423
+default,pooled,Source,True,KiB,v.source,json,rss,median,2652.0,5320.0,True,-50.150375939849624
+default,pooled,Bytecode,True,ns,v.vib,quote,wall,median,1300638.0,1565890.0,True,-16.93937632911635
+default,pooled,Bytecode,True,ns,v.vib,quote,wall,p95,2095158,2727243,True,-23.17670262605862
+default,pooled,Bytecode,False,ns,v.vib,quote,wall,min,1002322,1264890,True,-20.75816869451098
+default,pooled,Bytecode,False,ns,v.vib,quote,wall,max,6813974,19722299,True,-65.45040717616135
+default,pooled,Bytecode,False,ns,v.vib,quote,wall,mad,131152.0,126046.5,False,4.050489303550675
+default,pooled,Bytecode,True,us,v.vib,quote,cpu,median,1227.5,1493.5,True,-17.810512219618346
+default,pooled,Bytecode,True,KiB,v.vib,quote,rss,median,2228.0,3776.0,True,-40.9957627118644
+default,pooled,Bytecode,True,ns,v.vib,batch,wall,median,1315655.0,1605676.5,True,-18.062262230281135
+default,pooled,Bytecode,True,ns,v.vib,batch,wall,p95,2343705,2395291,True,-2.153642292314384
+default,pooled,Bytecode,False,ns,v.vib,batch,wall,min,1057904,1317268,True,-19.68953925852598
+default,pooled,Bytecode,False,ns,v.vib,batch,wall,max,5900033,8391867,True,-29.693440089076717
+default,pooled,Bytecode,False,ns,v.vib,batch,wall,mad,116511.5,131865.0,True,-11.6433473628332
+default,pooled,Bytecode,True,us,v.vib,batch,cpu,median,1237.5,1532.5,True,-19.249592169657426
+default,pooled,Bytecode,True,KiB,v.vib,batch,rss,median,2408.0,3776.0,True,-36.228813559322035
+default,pooled,Bytecode,True,ns,v.vib,batch5000,wall,median,1355524.0,2163191.0,True,-37.336832484972426
+default,pooled,Bytecode,True,ns,v.vib,batch5000,wall,p95,2083730,3400587,True,-38.724402581083794
+default,pooled,Bytecode,False,ns,v.vib,batch5000,wall,min,1061179,1805194,True,-41.21523780823557
+default,pooled,Bytecode,False,ns,v.vib,batch5000,wall,max,4636715,5673448,True,-18.27342032569964
+default,pooled,Bytecode,False,ns,v.vib,batch5000,wall,mad,119351.0,189508.0,True,-37.02060071342635
+default,pooled,Bytecode,True,us,v.vib,batch5000,cpu,median,1277.0,2087.5,True,-38.82634730538922
+default,pooled,Bytecode,True,KiB,v.vib,batch5000,rss,median,2408.0,3792.0,True,-36.49789029535865
+default,pooled,Bytecode,True,ns,v.vib,arithmetic,wall,median,1384907.5,2228682.0,True,-37.85979785361931
+default,pooled,Bytecode,True,ns,v.vib,arithmetic,wall,p95,2217939,3530911,True,-37.18507773206405
+default,pooled,Bytecode,False,ns,v.vib,arithmetic,wall,min,1130291,1879309,True,-39.85603219055515
+default,pooled,Bytecode,False,ns,v.vib,arithmetic,wall,max,5577015,5630549,True,-0.9507776239936816
+default,pooled,Bytecode,False,ns,v.vib,arithmetic,wall,mad,115681.0,184339.0,True,-37.24550963171114
+default,pooled,Bytecode,True,us,v.vib,arithmetic,cpu,median,1316.0,2143.5,True,-38.60508514112433
+default,pooled,Bytecode,True,KiB,v.vib,arithmetic,rss,median,2160.0,3656.0,True,-40.91903719912473
+default,pooled,Bytecode,True,ns,v.vib,json,wall,median,1371483.0,1857526.5,True,-26.16616775050047
+default,pooled,Bytecode,True,ns,v.vib,json,wall,p95,2202647,2957542,True,-25.524405063393864
+default,pooled,Bytecode,False,ns,v.vib,json,wall,min,1079005,1500329,True,-28.08210732446017
+default,pooled,Bytecode,False,ns,v.vib,json,wall,max,14870536,8041314,False,84.92669232913926
+default,pooled,Bytecode,False,ns,v.vib,json,wall,mad,136226.5,173601.5,True,-21.529191856061146
+default,pooled,Bytecode,True,us,v.vib,json,cpu,median,1300.0,1776.0,True,-26.801801801801805
+default,pooled,Bytecode,True,KiB,v.vib,json,rss,median,2632.0,4064.0,True,-35.23622047244095
+default,pooled,Fixed calls,True,ns,embedded,v,wall,median,14.491,179.6105,True,-91.93198615893837
+default,pooled,Fixed calls,True,ns,embedded,v,wall,p95,14.772,300.945,True,-95.09146189503065
+default,pooled,Fixed calls,False,ns,embedded,v,wall,min,14.311,172.636,True,-91.71030376051344
+default,pooled,Fixed calls,False,ns,embedded,v,wall,max,222.569,589.642,True,-62.25353689187677
+default,pooled,Fixed calls,False,ns,embedded,v,wall,mad,0.08000000000000007,5.663499999999999,True,-98.58744592566434
+default,pooled,Fixed calls,True,ns,embedded,v.no-memo,wall,median,34.2455,179.6105,True,-80.93346435759602
+default,pooled,Fixed calls,True,ns,embedded,v.no-memo,wall,p95,108.24,300.945,True,-64.03329512037084
+default,pooled,Fixed calls,False,ns,embedded,v.no-memo,wall,min,33.54,172.636,True,-80.57183901387891
+default,pooled,Fixed calls,False,ns,embedded,v.no-memo,wall,max,879.691,589.642,False,49.190695371089575
+default,pooled,Fixed calls,False,ns,embedded,v.no-memo,wall,mad,0.40549999999999997,5.663499999999999,True,-92.84011653571113
+default,pooled,MCP,True,ns,mcp,vMcp,wall,median,37615.0,76794.0,True,-51.01830872203558
+default,pooled,MCP,True,ns,mcp,vMcp,wall,p95,110724,174377,True,-36.50309387132478
+default,pooled,MCP,True,ns,mcp,vMiss,wall,median,3461815.5,6820369.0,True,-49.242988172634064
+default,pooled,MCP,True,ns,mcp,vMiss,wall,p95,6090424,9793169,True,-37.80946698663119
+default,pooled,MCP,True,ns,mcp,vHit,wall,median,347344.0,3417212.5,True,-89.83545799390585
+default,pooled,MCP,True,ns,mcp,vHit,wall,p95,706395,4950800,True,-85.73169992728448
+default,pooled,MCP,True,ns,mcp,vReplay,wall,median,274411.0,3379962.5,True,-91.88124128596101
+default,pooled,MCP,True,ns,mcp,vReplay,wall,p95,545656,5189633,True,-89.48565341711061
+default,pooled,Changing inputs,True,ns,varying,first,wall,median,2424.0,3880.5,True,-37.53382296095864
+default,pooled,Changing inputs,True,ns,varying,first,wall,p95,3906.0,8002.0,True,-51.187203199200205
+default,pooled,Changing inputs,False,ns,varying,first,wall,mad,110.0,625.5,True,-82.414068745004
+default,pooled,Changing inputs,True,ns,varying,cold,wall,median,35732.5,232343.5,True,-84.62083079578296
+default,pooled,Changing inputs,True,ns,varying,cold,wall,p95,185715.0,610112.0,True,-69.560506923319
+default,pooled,Changing inputs,False,ns,varying,cold,wall,mad,2082.5,27365.0,True,-92.38991412388087
+default,pooled,Changing inputs,True,ns,varying,hot,wall,median,109.362,252.514,True,-56.69071813840026
+default,pooled,Changing inputs,True,ns,varying,hot,wall,p95,236.129,460.34,True,-48.70552200547421
+default,pooled,Changing inputs,False,ns,varying,hot,wall,mad,3.024499999999996,10.581000000000017,True,-71.41574520366703
+single_cpu,run-8053,Source,True,ns,v.source,quote,wall,median,1240965.0,3093557.0,True,-59.88549750335941
+single_cpu,run-8053,Source,True,ns,v.source,quote,wall,p95,1987048,5538237,True,-64.1212898617376
+single_cpu,run-8053,Source,False,ns,v.source,quote,wall,min,1038946,2490161,True,-58.277958734395085
+single_cpu,run-8053,Source,False,ns,v.source,quote,wall,max,3859696,6912711,True,-44.16523416066431
+single_cpu,run-8053,Source,False,ns,v.source,quote,wall,mad,116602.0,254711.5,True,-54.22193344234556
+single_cpu,run-8053,Source,True,us,v.source,quote,cpu,median,1162.5,2924.5,True,-60.24961531885793
+single_cpu,run-8053,Source,True,KiB,v.source,quote,rss,median,2404.0,5252.0,True,-54.226961157654216
+single_cpu,run-8053,Source,True,ns,v.source,batch,wall,median,1244345.0,3222684.5,True,-61.387936051450275
+single_cpu,run-8053,Source,True,ns,v.source,batch,wall,p95,1872789,4621834,True,-59.47952695834597
+single_cpu,run-8053,Source,False,ns,v.source,batch,wall,min,1057464,2596339,True,-59.27095806826459
+single_cpu,run-8053,Source,False,ns,v.source,batch,wall,max,3731064,5961734,True,-37.416463062592186
+single_cpu,run-8053,Source,False,ns,v.source,batch,wall,mad,111294.5,302862.5,True,-63.25246605307689
+single_cpu,run-8053,Source,True,us,v.source,batch,cpu,median,1177.0,3068.0,True,-61.63624511082138
+single_cpu,run-8053,Source,True,KiB,v.source,batch,rss,median,2528.0,5252.0,True,-51.86595582635187
+single_cpu,run-8053,Source,True,ns,v.source,batch5000,wall,median,1304182.5,3708803.0,True,-64.83548735265798
+single_cpu,run-8053,Source,True,ns,v.source,batch5000,wall,p95,2953587,4901277,True,-39.738419191569875
+single_cpu,run-8053,Source,False,ns,v.source,batch5000,wall,min,1061478,3022937,True,-64.88587092618867
+single_cpu,run-8053,Source,False,ns,v.source,batch5000,wall,max,4316032,20975637,True,-79.42359509749335
+single_cpu,run-8053,Source,False,ns,v.source,batch5000,wall,mad,93533.5,305103.0,True,-69.34363149493777
+single_cpu,run-8053,Source,True,us,v.source,batch5000,cpu,median,1221.5,3522.0,True,-65.31800113571833
+single_cpu,run-8053,Source,True,KiB,v.source,batch5000,rss,median,2528.0,5268.0,True,-52.01214882308276
+single_cpu,run-8053,Source,True,ns,v.source,arithmetic,wall,median,1379855.0,3559127.0,True,-61.23052085525467
+single_cpu,run-8053,Source,True,ns,v.source,arithmetic,wall,p95,2384065,6651174,True,-64.15572649279662
+single_cpu,run-8053,Source,False,ns,v.source,arithmetic,wall,min,1089810,2934047,True,-62.85642322703079
+single_cpu,run-8053,Source,False,ns,v.source,arithmetic,wall,max,11652830,13762828,True,-15.331136885529627
+single_cpu,run-8053,Source,False,ns,v.source,arithmetic,wall,mad,155255.0,326747.5,True,-52.48471679201829
+single_cpu,run-8053,Source,True,us,v.source,arithmetic,cpu,median,1289.5,3391.5,True,-61.97847560076662
+single_cpu,run-8053,Source,True,KiB,v.source,arithmetic,rss,median,2400.0,5138.0,True,-53.289217594394714
+single_cpu,run-8053,Source,True,ns,v.source,json,wall,median,1308845.5,3365320.0,True,-61.10784412775011
+single_cpu,run-8053,Source,True,ns,v.source,json,wall,p95,2097301,4913053,True,-57.311655298650344
+single_cpu,run-8053,Source,False,ns,v.source,json,wall,min,1088599,2702486,True,-59.718607237928346
+single_cpu,run-8053,Source,False,ns,v.source,json,wall,max,6632616,14450961,True,-54.10259566820505
+single_cpu,run-8053,Source,False,ns,v.source,json,wall,mad,131069.5,267575.0,True,-51.01578996543026
+single_cpu,run-8053,Source,True,us,v.source,json,cpu,median,1230.0,3186.0,True,-61.39359698681732
+single_cpu,run-8053,Source,True,KiB,v.source,json,rss,median,2648.0,5312.0,True,-50.15060240963856
+single_cpu,run-8053,Bytecode,True,ns,v.vib,quote,wall,median,1190876.0,1465206.0,True,-18.722964552424713
+single_cpu,run-8053,Bytecode,True,ns,v.vib,quote,wall,p95,2160945,2703977,True,-20.082715200610068
+single_cpu,run-8053,Bytecode,False,ns,v.vib,quote,wall,min,941341,1192734,True,-21.077038132559313
+single_cpu,run-8053,Bytecode,False,ns,v.vib,quote,wall,max,23781851,3115235,False,663.4047190661379
+single_cpu,run-8053,Bytecode,False,ns,v.vib,quote,wall,mad,135830.5,160988.0,True,-15.626941138469952
+single_cpu,run-8053,Bytecode,True,us,v.vib,quote,cpu,median,1104.5,1383.0,True,-20.137382501807664
+single_cpu,run-8053,Bytecode,True,KiB,v.vib,quote,rss,median,2232.0,3772.0,True,-40.8271474019088
+single_cpu,run-8053,Bytecode,True,ns,v.vib,batch,wall,median,1197300.0,1537197.5,True,-22.111504865184862
+single_cpu,run-8053,Bytecode,True,ns,v.vib,batch,wall,p95,2110871,2268164,True,-6.934816000959366
+single_cpu,run-8053,Bytecode,False,ns,v.vib,batch,wall,min,961862,1248235,True,-22.942234435022247
+single_cpu,run-8053,Bytecode,False,ns,v.vib,batch,wall,max,18709302,7185243,False,160.38509762300316
+single_cpu,run-8053,Bytecode,False,ns,v.vib,batch,wall,mad,128305.0,158784.5,True,-19.195513415982035
+single_cpu,run-8053,Bytecode,True,us,v.vib,batch,cpu,median,1117.0,1452.0,True,-23.07162534435262
+single_cpu,run-8053,Bytecode,True,KiB,v.vib,batch,rss,median,2408.0,3776.0,True,-36.228813559322035
+single_cpu,run-8053,Bytecode,True,ns,v.vib,batch5000,wall,median,1242391.5,2125787.5,True,-41.55617624056968
+single_cpu,run-8053,Bytecode,True,ns,v.vib,batch5000,wall,p95,1697100,3638560,True,-53.357921815223605
+single_cpu,run-8053,Bytecode,False,ns,v.vib,batch5000,wall,min,1006738,1744529,True,-42.29170165700885
+single_cpu,run-8053,Bytecode,False,ns,v.vib,batch5000,wall,max,2681535,5852353,True,-54.18022460367651
+single_cpu,run-8053,Bytecode,False,ns,v.vib,batch5000,wall,mad,150978.0,204632.5,True,-26.219930851648687
+single_cpu,run-8053,Bytecode,True,us,v.vib,batch5000,cpu,median,1169.5,2037.0,True,-42.587137947962695
+single_cpu,run-8053,Bytecode,True,KiB,v.vib,batch5000,rss,median,2412.0,3776.0,True,-36.1228813559322
+single_cpu,run-8053,Bytecode,True,ns,v.vib,arithmetic,wall,median,1295616.0,2090495.5,True,-38.02349730004202
+single_cpu,run-8053,Bytecode,True,ns,v.vib,arithmetic,wall,p95,1789757,3048114,True,-41.28313442345004
+single_cpu,run-8053,Bytecode,False,ns,v.vib,arithmetic,wall,min,1078946,1788123,True,-39.660414859604174
+single_cpu,run-8053,Bytecode,False,ns,v.vib,arithmetic,wall,max,4537989,5268650,True,-13.868087650536665
+single_cpu,run-8053,Bytecode,False,ns,v.vib,arithmetic,wall,mad,128696.0,151904.5,True,-15.27834922599396
+single_cpu,run-8053,Bytecode,True,us,v.vib,arithmetic,cpu,median,1215.5,2013.0,True,-39.61748633879781
+single_cpu,run-8053,Bytecode,True,KiB,v.vib,arithmetic,rss,median,2160.0,3720.0,True,-41.93548387096774
+single_cpu,run-8053,Bytecode,True,ns,v.vib,json,wall,median,1294914.5,1737083.5,True,-25.45467733704223
+single_cpu,run-8053,Bytecode,True,ns,v.vib,json,wall,p95,3219980,3254122,True,-1.0491923781591472
+single_cpu,run-8053,Bytecode,False,ns,v.vib,json,wall,min,1010594,1438446,True,-29.744043224424132
+single_cpu,run-8053,Bytecode,False,ns,v.vib,json,wall,max,23679495,3788401,False,525.0524957627242
+single_cpu,run-8053,Bytecode,False,ns,v.vib,json,wall,mad,160687.5,185725.0,True,-13.480953021941044
+single_cpu,run-8053,Bytecode,True,us,v.vib,json,cpu,median,1201.0,1648.0,True,-27.123786407766993
+single_cpu,run-8053,Bytecode,True,KiB,v.vib,json,rss,median,2632.0,4052.0,True,-35.04442250740375
+single_cpu,run-8053,Fixed calls,True,ns,embedded,v,wall,median,14.361,175.394,True,-91.81214864818637
+single_cpu,run-8053,Fixed calls,True,ns,embedded,v,wall,p95,15.112,256.379,True,-94.10560147281953
+single_cpu,run-8053,Fixed calls,False,ns,embedded,v,wall,min,14.301,173.096,True,-91.73811064380459
+single_cpu,run-8053,Fixed calls,False,ns,embedded,v,wall,max,110.904,290.44,True,-61.815176972868755
+single_cpu,run-8053,Fixed calls,False,ns,embedded,v,wall,mad,0.05000000000000071,1.5320000000000107,True,-96.73629242819841
+single_cpu,run-8053,Fixed calls,True,ns,embedded,v.no-memo,wall,median,34.887,175.394,True,-80.10935379773538
+single_cpu,run-8053,Fixed calls,True,ns,embedded,v.no-memo,wall,p95,48.872,256.379,True,-80.93759629298812
+single_cpu,run-8053,Fixed calls,False,ns,embedded,v.no-memo,wall,min,34.281,173.096,True,-80.19538290890604
+single_cpu,run-8053,Fixed calls,False,ns,embedded,v.no-memo,wall,max,119.727,290.44,True,-58.77737226277372
+single_cpu,run-8053,Fixed calls,False,ns,embedded,v.no-memo,wall,mad,0.4454999999999991,1.5320000000000107,True,-70.9203655352483
+single_cpu,run-8053,MCP,True,ns,mcp,vMcp,wall,median,22454.0,49203.0,True,-54.36457126597971
+single_cpu,run-8053,MCP,True,ns,mcp,vMcp,wall,p95,61140,115471,True,-47.051640671683806
+single_cpu,run-8053,MCP,True,ns,mcp,vMiss,wall,median,3155980.5,5909446.5,True,-46.59431302068645
+single_cpu,run-8053,MCP,True,ns,mcp,vMiss,wall,p95,4208662,7422052,True,-43.29516958382938
+single_cpu,run-8053,MCP,True,ns,mcp,vHit,wall,median,227421.5,2946150.5,True,-92.28072360865475
+single_cpu,run-8053,MCP,True,ns,mcp,vHit,wall,p95,384699,3975718,True,-90.3237855401213
+single_cpu,run-8053,MCP,True,ns,mcp,vReplay,wall,median,190451.5,2855572.0,True,-93.33053062573804
+single_cpu,run-8053,MCP,True,ns,mcp,vReplay,wall,p95,679925,3966343,True,-82.85763485407087
+single_cpu,run-8053,Changing inputs,True,ns,varying,first,wall,median,2384.0,3766.0,True,-36.69676048858205
+single_cpu,run-8053,Changing inputs,True,ns,varying,first,wall,p95,3395.0,5889.0,True,-42.35014433689931
+single_cpu,run-8053,Changing inputs,False,ns,varying,first,wall,mad,105.5,415.0,True,-74.57831325301206
+single_cpu,run-8053,Changing inputs,True,ns,varying,cold,wall,median,35463.0,228262.0,True,-84.463905512087
+single_cpu,run-8053,Changing inputs,True,ns,varying,cold,wall,p95,102952.0,357959.0,True,-71.23916426182888
+single_cpu,run-8053,Changing inputs,False,ns,varying,cold,wall,mad,2029.0,20670.0,True,-90.1838413159168
+single_cpu,run-8053,Changing inputs,True,ns,varying,hot,wall,median,110.458,246.825,True,-55.24845538336878
+single_cpu,run-8053,Changing inputs,True,ns,varying,hot,wall,p95,250.47,361.895,True,-30.789317343428337
+single_cpu,run-8053,Changing inputs,False,ns,varying,hot,wall,mad,1.796999999999997,6.659999999999997,True,-73.01801801801805
+single_cpu,run-8054,Source,True,ns,v.source,quote,wall,median,1245997.5,2995589.0,True,-58.405592355960714
+single_cpu,run-8054,Source,True,ns,v.source,quote,wall,p95,1688236,3893957,True,-56.64471898379977
+single_cpu,run-8054,Source,False,ns,v.source,quote,wall,min,1030383,2480909,True,-58.46752138026827
+single_cpu,run-8054,Source,False,ns,v.source,quote,wall,max,9802733,5372924,False,82.4468948378946
+single_cpu,run-8054,Source,False,ns,v.source,quote,wall,mad,116152.5,237671.0,True,-51.128871423101685
+single_cpu,run-8054,Source,True,us,v.source,quote,cpu,median,1156.0,2860.0,True,-59.58041958041957
+single_cpu,run-8054,Source,True,KiB,v.source,quote,rss,median,2404.0,5262.0,True,-54.31394906879514
+single_cpu,run-8054,Source,True,ns,v.source,batch,wall,median,1320698.5,3207732.5,True,-58.82766097235353
+single_cpu,run-8054,Source,True,ns,v.source,batch,wall,p95,1830857,4585711,True,-60.07474086352149
+single_cpu,run-8054,Source,False,ns,v.source,batch,wall,min,1056742,2549419,True,-58.54969308693472
+single_cpu,run-8054,Source,False,ns,v.source,batch,wall,max,3108155,6709490,True,-53.67524208248318
+single_cpu,run-8054,Source,False,ns,v.source,batch,wall,mad,125536.0,265142.0,True,-52.65329521539401
+single_cpu,run-8054,Source,True,us,v.source,batch,cpu,median,1215.0,3047.5,True,-60.1312551271534
+single_cpu,run-8054,Source,True,KiB,v.source,batch,rss,median,2528.0,5260.0,True,-51.939163498098864
+single_cpu,run-8054,Source,True,ns,v.source,batch5000,wall,median,1311639.5,3671458.5,True,-64.2747017295715
+single_cpu,run-8054,Source,True,ns,v.source,batch5000,wall,p95,1764539,6516025,True,-72.92000874766441
+single_cpu,run-8054,Source,False,ns,v.source,batch5000,wall,min,1071314,3067044,True,-65.0701457168531
+single_cpu,run-8054,Source,False,ns,v.source,batch5000,wall,max,7372901,8523692,True,-13.50108614905372
+single_cpu,run-8054,Source,False,ns,v.source,batch5000,wall,mad,131825.0,402080.0,True,-67.2142359729407
+single_cpu,run-8054,Source,True,us,v.source,batch5000,cpu,median,1241.0,3505.0,True,-64.59343794579173
+single_cpu,run-8054,Source,True,KiB,v.source,batch5000,rss,median,2528.0,5252.0,True,-51.86595582635187
+single_cpu,run-8054,Source,True,ns,v.source,arithmetic,wall,median,1312430.5,3520429.5,True,-62.71959145893988
+single_cpu,run-8054,Source,True,ns,v.source,arithmetic,wall,p95,1899758,5187439,True,-63.37772839352907
+single_cpu,run-8054,Source,False,ns,v.source,arithmetic,wall,min,1089521,2971283,True,-63.331631487138715
+single_cpu,run-8054,Source,False,ns,v.source,arithmetic,wall,max,5511980,8238691,True,-33.09641058270058
+single_cpu,run-8054,Source,False,ns,v.source,arithmetic,wall,mad,112782.0,300950.0,True,-62.52467187240405
+single_cpu,run-8054,Source,True,us,v.source,arithmetic,cpu,median,1227.0,3317.0,True,-63.00874283991559
+single_cpu,run-8054,Source,True,KiB,v.source,arithmetic,rss,median,2408.0,5136.0,True,-53.11526479750779
+single_cpu,run-8054,Source,True,ns,v.source,json,wall,median,1289346.5,3281061.5,True,-60.70337297853149
+single_cpu,run-8054,Source,True,ns,v.source,json,wall,p95,1726092,4806016,True,-64.08476376275068
+single_cpu,run-8054,Source,False,ns,v.source,json,wall,min,1047459,2741534,True,-61.79295970795913
+single_cpu,run-8054,Source,False,ns,v.source,json,wall,max,3707525,8470082,True,-56.22799165344562
+single_cpu,run-8054,Source,False,ns,v.source,json,wall,mad,106803.0,275378.0,True,-61.215856023356984
+single_cpu,run-8054,Source,True,us,v.source,json,cpu,median,1209.0,3145.0,True,-61.55802861685215
+single_cpu,run-8054,Source,True,KiB,v.source,json,rss,median,2654.0,5320.0,True,-50.11278195488722
+single_cpu,run-8054,Bytecode,True,ns,v.vib,quote,wall,median,1210319.5,1435923.0,True,-15.711392602528129
+single_cpu,run-8054,Bytecode,True,ns,v.vib,quote,wall,p95,1770037,2064753,True,-14.273668569557717
+single_cpu,run-8054,Bytecode,False,ns,v.vib,quote,wall,min,970685,1190030,True,-18.43188827172424
+single_cpu,run-8054,Bytecode,False,ns,v.vib,quote,wall,max,7297039,2754182,False,164.94396521362785
+single_cpu,run-8054,Bytecode,False,ns,v.vib,quote,wall,mad,124078.5,137603.5,True,-9.828965106265464
+single_cpu,run-8054,Bytecode,True,us,v.vib,quote,cpu,median,1123.5,1345.0,True,-16.46840148698885
+single_cpu,run-8054,Bytecode,True,KiB,v.vib,quote,rss,median,2244.0,3784.0,True,-40.69767441860465
+single_cpu,run-8054,Bytecode,True,ns,v.vib,batch,wall,median,1190369.5,1505801.5,True,-20.947780965817874
+single_cpu,run-8054,Bytecode,True,ns,v.vib,batch,wall,p95,2398717,2191460,False,9.457484964361651
+single_cpu,run-8054,Bytecode,False,ns,v.vib,batch,wall,min,976865,1246443,True,-21.627784022213614
+single_cpu,run-8054,Bytecode,False,ns,v.vib,batch,wall,max,4681501,4496148,False,4.122484402203841
+single_cpu,run-8054,Bytecode,False,ns,v.vib,batch,wall,mad,135129.5,144724.0,True,-6.629515491556337
+single_cpu,run-8054,Bytecode,True,us,v.vib,batch,cpu,median,1105.0,1446.5,True,-23.608710680954026
+single_cpu,run-8054,Bytecode,True,KiB,v.vib,batch,rss,median,2416.0,3776.0,True,-36.016949152542374
+single_cpu,run-8054,Bytecode,True,ns,v.vib,batch5000,wall,median,1259307.0,2089204.0,True,-39.72311942730341
+single_cpu,run-8054,Bytecode,True,ns,v.vib,batch5000,wall,p95,1881202,3219110,True,-41.56142536291087
+single_cpu,run-8054,Bytecode,False,ns,v.vib,batch5000,wall,min,1012778,1745360,True,-41.97311729385341
+single_cpu,run-8054,Bytecode,False,ns,v.vib,batch5000,wall,max,4277064,5075234,True,-15.726762549273587
+single_cpu,run-8054,Bytecode,False,ns,v.vib,batch5000,wall,mad,136402.0,190457.0,True,-28.38173445974682
+single_cpu,run-8054,Bytecode,True,us,v.vib,batch5000,cpu,median,1172.5,2004.0,True,-41.49201596806387
+single_cpu,run-8054,Bytecode,True,KiB,v.vib,batch5000,rss,median,2414.0,3768.0,True,-35.93418259023354
+single_cpu,run-8054,Bytecode,True,ns,v.vib,arithmetic,wall,median,1253148.0,2091472.5,True,-40.08297981446086
+single_cpu,run-8054,Bytecode,True,ns,v.vib,arithmetic,wall,p95,1704090,3747551,True,-54.52790368963625
+single_cpu,run-8054,Bytecode,False,ns,v.vib,arithmetic,wall,min,1059096,1793782,True,-40.957373861483724
+single_cpu,run-8054,Bytecode,False,ns,v.vib,arithmetic,wall,max,2086766,5572840,True,-62.55471178070786
+single_cpu,run-8054,Bytecode,False,ns,v.vib,arithmetic,wall,mad,92197.0,172259.5,True,-46.47784302172013
+single_cpu,run-8054,Bytecode,True,us,v.vib,arithmetic,cpu,median,1175.0,1994.5,True,-41.08799197793933
+single_cpu,run-8054,Bytecode,True,KiB,v.vib,arithmetic,rss,median,2160.0,3720.0,True,-41.93548387096774
+single_cpu,run-8054,Bytecode,True,ns,v.vib,json,wall,median,1246468.0,1739337.0,True,-28.336601820118812
+single_cpu,run-8054,Bytecode,True,ns,v.vib,json,wall,p95,1536301,2342323,True,-34.4112233880639
+single_cpu,run-8054,Bytecode,False,ns,v.vib,json,wall,min,1039397,1444926,True,-28.06572793347203
+single_cpu,run-8054,Bytecode,False,ns,v.vib,json,wall,max,3332638,5206388,True,-35.989442200619706
+single_cpu,run-8054,Bytecode,False,ns,v.vib,json,wall,mad,111539.5,139301.0,True,-19.929146237284733
+single_cpu,run-8054,Bytecode,True,us,v.vib,json,cpu,median,1158.5,1658.0,True,-30.126658624849213
+single_cpu,run-8054,Bytecode,True,KiB,v.vib,json,rss,median,2634.0,4058.0,True,-35.09117792015771
+single_cpu,run-8054,Fixed calls,True,ns,embedded,v,wall,median,14.551,177.0615,True,-91.78195146883992
+single_cpu,run-8054,Fixed calls,True,ns,embedded,v,wall,p95,14.612,349.967,True,-95.82474919063797
+single_cpu,run-8054,Fixed calls,False,ns,embedded,v,wall,min,14.421,174.187,True,-91.72096654744614
+single_cpu,run-8054,Fixed calls,False,ns,embedded,v,wall,max,69.082,754.586,True,-90.84504615776068
+single_cpu,run-8054,Fixed calls,False,ns,embedded,v,wall,mad,0.0600000000000005,1.6269999999999953,True,-96.31223110018435
+single_cpu,run-8054,Fixed calls,True,ns,embedded,v.no-memo,wall,median,34.1205,177.0615,True,-80.7295770113774
+single_cpu,run-8054,Fixed calls,True,ns,embedded,v.no-memo,wall,p95,47.119,349.967,True,-86.5361591235745
+single_cpu,run-8054,Fixed calls,False,ns,embedded,v.no-memo,wall,min,33.65,174.187,True,-80.6816811817185
+single_cpu,run-8054,Fixed calls,False,ns,embedded,v.no-memo,wall,max,147.218,754.586,True,-80.49022907925671
+single_cpu,run-8054,Fixed calls,False,ns,embedded,v.no-memo,wall,mad,0.22050000000000125,1.6269999999999953,True,-86.44744929317751
+single_cpu,run-8054,MCP,True,ns,mcp,vMcp,wall,median,22778.5,49433.0,True,-53.92045799364797
+single_cpu,run-8054,MCP,True,ns,mcp,vMcp,wall,p95,76563,143092,True,-46.49386408744025
+single_cpu,run-8054,MCP,True,ns,mcp,vMiss,wall,median,3663746.5,6555712.5,True,-44.11367948182596
+single_cpu,run-8054,MCP,True,ns,mcp,vMiss,wall,p95,5211315,9488379,True,-45.07686718669227
+single_cpu,run-8054,MCP,True,ns,mcp,vHit,wall,median,248186.5,3398169.5,True,-92.6964649644463
+single_cpu,run-8054,MCP,True,ns,mcp,vHit,wall,p95,467812,4488402,True,-89.57731504441892
+single_cpu,run-8054,MCP,True,ns,mcp,vReplay,wall,median,210982.0,3331981.5,True,-93.66797204606327
+single_cpu,run-8054,MCP,True,ns,mcp,vReplay,wall,p95,792882,5039811,True,-84.26762432162634
+single_cpu,run-8054,Changing inputs,True,ns,varying,first,wall,median,2374.0,3695.5,True,-35.75970775267216
+single_cpu,run-8054,Changing inputs,True,ns,varying,first,wall,p95,3235.0,5218.0,True,-38.00306630893062
+single_cpu,run-8054,Changing inputs,False,ns,varying,first,wall,mad,91.0,350.5,True,-74.03708987161198
+single_cpu,run-8054,Changing inputs,True,ns,varying,cold,wall,median,35252.0,217832.0,True,-83.81688640787395
+single_cpu,run-8054,Changing inputs,True,ns,varying,cold,wall,p95,97314.0,357198.0,True,-72.75628642937531
+single_cpu,run-8054,Changing inputs,False,ns,varying,cold,wall,mad,2563.5,13560.0,True,-81.09513274336283
+single_cpu,run-8054,Changing inputs,True,ns,varying,hot,wall,median,110.223,250.2595,True,-55.95651713521366
+single_cpu,run-8054,Changing inputs,True,ns,varying,hot,wall,p95,149.391,357.459,True,-58.2075147079805
+single_cpu,run-8054,Changing inputs,False,ns,varying,hot,wall,mad,1.953000000000003,3.674999999999997,True,-46.85714285714273
+single_cpu,run-8055,Source,True,ns,v.source,quote,wall,median,1303076.5,3033105.0,True,-57.03820012825142
+single_cpu,run-8055,Source,True,ns,v.source,quote,wall,p95,2515359,4644188,True,-45.83856209094033
+single_cpu,run-8055,Source,False,ns,v.source,quote,wall,min,1016764,2573075,True,-60.484478687951196
+single_cpu,run-8055,Source,False,ns,v.source,quote,wall,max,5699598,5286907,False,7.805906175387611
+single_cpu,run-8055,Source,False,ns,v.source,quote,wall,mad,155885.5,296043.5,True,-47.34371806845954
+single_cpu,run-8055,Source,True,us,v.source,quote,cpu,median,1177.0,2887.0,True,-59.23103567717354
+single_cpu,run-8055,Source,True,KiB,v.source,quote,rss,median,2404.0,5264.0,True,-54.331306990881465
+single_cpu,run-8055,Source,True,ns,v.source,batch,wall,median,1318549.5,3241718.5,True,-59.32560152894213
+single_cpu,run-8055,Source,True,ns,v.source,batch,wall,p95,2139133,4613871,True,-53.636913559135046
+single_cpu,run-8055,Source,False,ns,v.source,batch,wall,min,1077974,2626274,True,-58.954244682771105
+single_cpu,run-8055,Source,False,ns,v.source,batch,wall,max,5729601,5702591,False,0.47364434868291116
+single_cpu,run-8055,Source,False,ns,v.source,batch,wall,mad,146626.5,317274.0,True,-53.78552922710338
+single_cpu,run-8055,Source,True,us,v.source,batch,cpu,median,1212.0,3044.5,True,-60.190507472491376
+single_cpu,run-8055,Source,True,KiB,v.source,batch,rss,median,2528.0,5266.0,True,-51.993923281428025
+single_cpu,run-8055,Source,True,ns,v.source,batch5000,wall,median,1345664.5,3686710.5,True,-63.49958858988249
+single_cpu,run-8055,Source,True,ns,v.source,batch5000,wall,p95,1716728,5698835,True,-69.8758079502214
+single_cpu,run-8055,Source,False,ns,v.source,batch5000,wall,min,1112976,3032753,True,-63.30146240066369
+single_cpu,run-8055,Source,False,ns,v.source,batch5000,wall,max,4530820,12309721,True,-63.19315441836577
+single_cpu,run-8055,Source,False,ns,v.source,batch5000,wall,mad,132585.5,265883.0,True,-50.13389347946278
+single_cpu,run-8055,Source,True,us,v.source,batch5000,cpu,median,1241.5,3522.5,True,-64.75514549325763
+single_cpu,run-8055,Source,True,KiB,v.source,batch5000,rss,median,2520.0,5252.0,True,-52.01827875095202
+single_cpu,run-8055,Source,True,ns,v.source,arithmetic,wall,median,1358088.0,3586368.0,True,-62.131939611328235
+single_cpu,run-8055,Source,True,ns,v.source,arithmetic,wall,p95,2119935,5201741,True,-59.2456640959248
+single_cpu,run-8055,Source,False,ns,v.source,arithmetic,wall,min,1078074,3027527,True,-64.39093689337865
+single_cpu,run-8055,Source,False,ns,v.source,arithmetic,wall,max,2934970,6984067,True,-57.97620498199688
+single_cpu,run-8055,Source,False,ns,v.source,arithmetic,wall,mad,142811.0,254521.5,True,-43.890398257121696
+single_cpu,run-8055,Source,True,us,v.source,arithmetic,cpu,median,1281.0,3442.5,True,-62.78867102396515
+single_cpu,run-8055,Source,True,KiB,v.source,arithmetic,rss,median,2408.0,5136.0,True,-53.11526479750779
+single_cpu,run-8055,Source,True,ns,v.source,json,wall,median,1338033.5,3334540.0,True,-59.873520785475655
+single_cpu,run-8055,Source,True,ns,v.source,json,wall,p95,2345328,4482197,True,-47.67458904639845
+single_cpu,run-8055,Source,False,ns,v.source,json,wall,min,1059497,2762075,True,-61.64126607713404
+single_cpu,run-8055,Source,False,ns,v.source,json,wall,max,3285778,10055909,True,-67.32490319870635
+single_cpu,run-8055,Source,False,ns,v.source,json,wall,mad,117428.5,251857.5,True,-53.37502357483894
+single_cpu,run-8055,Source,True,us,v.source,json,cpu,median,1265.0,3209.0,True,-60.57961981925833
+single_cpu,run-8055,Source,True,KiB,v.source,json,rss,median,2652.0,5320.0,True,-50.150375939849624
+single_cpu,run-8055,Bytecode,True,ns,v.vib,quote,wall,median,1181537.5,1443889.5,True,-18.16981147103016
+single_cpu,run-8055,Bytecode,True,ns,v.vib,quote,wall,p95,1516122,2747332,True,-44.81475118405784
+single_cpu,run-8055,Bytecode,False,ns,v.vib,quote,wall,min,976404,1192173,True,-18.098799419211808
+single_cpu,run-8055,Bytecode,False,ns,v.vib,quote,wall,max,3724327,4507604,True,-17.37679263750764
+single_cpu,run-8055,Bytecode,False,ns,v.vib,quote,wall,mad,117744.5,156691.5,True,-24.855847317818768
+single_cpu,run-8055,Bytecode,True,us,v.vib,quote,cpu,median,1100.0,1376.5,True,-20.087177624409737
+single_cpu,run-8055,Bytecode,True,KiB,v.vib,quote,rss,median,2220.0,3772.0,True,-41.14528101802757
+single_cpu,run-8055,Bytecode,True,ns,v.vib,batch,wall,median,1202088.0,1514679.5,True,-20.63746819046538
+single_cpu,run-8055,Bytecode,True,ns,v.vib,batch,wall,p95,1580266,2061488,True,-23.34342960036634
+single_cpu,run-8055,Bytecode,False,ns,v.vib,batch,wall,min,984025,1261125,True,-21.97244523738725
+single_cpu,run-8055,Bytecode,False,ns,v.vib,batch,wall,max,3102647,3225519,True,-3.8093714530901823
+single_cpu,run-8055,Bytecode,False,ns,v.vib,batch,wall,mad,97254.0,151999.5,True,-36.01689479241708
+single_cpu,run-8055,Bytecode,True,us,v.vib,batch,cpu,median,1113.0,1442.5,True,-22.842287694974004
+single_cpu,run-8055,Bytecode,True,KiB,v.vib,batch,rss,median,2416.0,3776.0,True,-36.016949152542374
+single_cpu,run-8055,Bytecode,True,ns,v.vib,batch5000,wall,median,1233483.5,2027733.0,True,-39.169333437883594
+single_cpu,run-8055,Bytecode,True,ns,v.vib,batch5000,wall,p95,2434079,3037000,True,-19.852518933157725
+single_cpu,run-8055,Bytecode,False,ns,v.vib,batch5000,wall,min,1013028,1735106,True,-41.615786009615555
+single_cpu,run-8055,Bytecode,False,ns,v.vib,batch5000,wall,max,5772435,7054571,True,-18.174542434968753
+single_cpu,run-8055,Bytecode,False,ns,v.vib,batch5000,wall,mad,135355.0,142831.0,True,-5.234157850886712
+single_cpu,run-8055,Bytecode,True,us,v.vib,batch5000,cpu,median,1154.5,1931.5,True,-40.22780222624903
+single_cpu,run-8055,Bytecode,True,KiB,v.vib,batch5000,rss,median,2412.0,3776.0,True,-36.1228813559322
+single_cpu,run-8055,Bytecode,True,ns,v.vib,arithmetic,wall,median,1277819.0,2184800.5,True,-41.5132411403238
+single_cpu,run-8055,Bytecode,True,ns,v.vib,arithmetic,wall,p95,1802785,3526675,True,-48.88145349372993
+single_cpu,run-8055,Bytecode,False,ns,v.vib,arithmetic,wall,min,1068349,1803978,True,-40.77815804849061
+single_cpu,run-8055,Bytecode,False,ns,v.vib,arithmetic,wall,max,9713201,4529166,False,114.45893129110303
+single_cpu,run-8055,Bytecode,False,ns,v.vib,arithmetic,wall,mad,120433.0,196680.5,True,-38.767188409628815
+single_cpu,run-8055,Bytecode,True,us,v.vib,arithmetic,cpu,median,1202.5,2034.0,True,-40.88003933136677
+single_cpu,run-8055,Bytecode,True,KiB,v.vib,arithmetic,rss,median,2160.0,3688.0,True,-41.43167028199566
+single_cpu,run-8055,Bytecode,True,ns,v.vib,json,wall,median,1219368.5,1758615.5,True,-30.66315519225209
+single_cpu,run-8055,Bytecode,True,ns,v.vib,json,wall,p95,2199291,3224127,True,-31.786464987266317
+single_cpu,run-8055,Bytecode,False,ns,v.vib,json,wall,min,1028370,1432408,True,-28.206907529139748
+single_cpu,run-8055,Bytecode,False,ns,v.vib,json,wall,max,3557960,33934947,True,-89.51535123953487
+single_cpu,run-8055,Bytecode,False,ns,v.vib,json,wall,mad,115837.0,167367.5,True,-30.78883295741407
+single_cpu,run-8055,Bytecode,True,us,v.vib,json,cpu,median,1151.0,1667.5,True,-30.97451274362819
+single_cpu,run-8055,Bytecode,True,KiB,v.vib,json,rss,median,2632.0,4054.0,True,-35.076467686235816
+single_cpu,run-8055,Fixed calls,True,ns,embedded,v,wall,median,15.1525,182.525,True,-91.6983974797973
+single_cpu,run-8055,Fixed calls,True,ns,embedded,v,wall,p95,36.033,306.984,True,-88.26225471034321
+single_cpu,run-8055,Fixed calls,False,ns,embedded,v,wall,min,15.073,174.217,True,-91.34814627734377
+single_cpu,run-8055,Fixed calls,False,ns,embedded,v,wall,max,154.559,413.471,True,-62.61914378517478
+single_cpu,run-8055,Fixed calls,False,ns,embedded,v,wall,mad,0.015000000000000568,7.611500000000007,True,-99.80292977731065
+single_cpu,run-8055,Fixed calls,True,ns,embedded,v.no-memo,wall,median,35.192,182.525,True,-80.71935351321737
+single_cpu,run-8055,Fixed calls,True,ns,embedded,v.no-memo,wall,p95,60.92,306.984,True,-80.15531754097933
+single_cpu,run-8055,Fixed calls,False,ns,embedded,v.no-memo,wall,min,34.23,174.217,True,-80.35208963533984
+single_cpu,run-8055,Fixed calls,False,ns,embedded,v.no-memo,wall,max,323.458,413.471,True,-21.770087865896272
+single_cpu,run-8055,Fixed calls,False,ns,embedded,v.no-memo,wall,mad,0.46000000000000085,7.611500000000007,True,-93.95651317085988
+single_cpu,run-8055,MCP,True,ns,mcp,vMcp,wall,median,22704.0,48852.0,True,-53.52493244902972
+single_cpu,run-8055,MCP,True,ns,mcp,vMcp,wall,p95,75011,149120,True,-49.69755901287554
+single_cpu,run-8055,MCP,True,ns,mcp,vMiss,wall,median,3316544.0,5723897.5,True,-42.05794216266102
+single_cpu,run-8055,MCP,True,ns,mcp,vMiss,wall,p95,4178799,7486920,True,-44.18533923161995
+single_cpu,run-8055,MCP,True,ns,mcp,vHit,wall,median,228568.0,2979380.0,True,-92.32833676805241
+single_cpu,run-8055,MCP,True,ns,mcp,vHit,wall,p95,480541,4037179,True,-88.09710939247431
+single_cpu,run-8055,MCP,True,ns,mcp,vReplay,wall,median,194657.5,2984247.0,True,-93.47716526145456
+single_cpu,run-8055,MCP,True,ns,mcp,vReplay,wall,p95,337279,3967567,True,-91.49909755777281
+single_cpu,run-8055,Changing inputs,True,ns,varying,first,wall,median,2404.0,3670.0,True,-34.49591280653951
+single_cpu,run-8055,Changing inputs,True,ns,varying,first,wall,p95,3345.0,5348.0,True,-37.45325355272999
+single_cpu,run-8055,Changing inputs,False,ns,varying,first,wall,mad,100.0,445.0,True,-77.52808988764045
+single_cpu,run-8055,Changing inputs,True,ns,varying,cold,wall,median,36434.0,215769.0,True,-83.11434914190639
+single_cpu,run-8055,Changing inputs,True,ns,varying,cold,wall,p95,175359.0,320865.0,True,-45.34804356972558
+single_cpu,run-8055,Changing inputs,False,ns,varying,cold,wall,mad,2384.0,10786.0,True,-77.89727424439089
+single_cpu,run-8055,Changing inputs,True,ns,varying,hot,wall,median,106.5325,251.14600000000002,True,-57.581446648562995
+single_cpu,run-8055,Changing inputs,True,ns,varying,hot,wall,p95,186.927,319.212,True,-41.44111123641968
+single_cpu,run-8055,Changing inputs,False,ns,varying,hot,wall,mad,2.1485000000000056,4.141500000000008,True,-48.12266087166481
+single_cpu,pooled,Source,True,ns,v.source,quote,wall,median,1246708.0,3048572.5,True,-59.10518775590871
+single_cpu,pooled,Source,True,ns,v.source,quote,wall,p95,2013306,4796372,True,-58.0243984411551
+single_cpu,pooled,Source,False,ns,v.source,quote,wall,min,1016764,2480909,True,-59.01647339745231
+single_cpu,pooled,Source,False,ns,v.source,quote,wall,max,9802733,6912711,False,41.80736038292356
+single_cpu,pooled,Source,False,ns,v.source,quote,wall,mad,121924.5,274913.0,True,-55.64978738728252
+single_cpu,pooled,Source,True,us,v.source,quote,cpu,median,1163.5,2897.0,True,-59.83776320331378
+single_cpu,pooled,Source,True,KiB,v.source,quote,rss,median,2404.0,5258.0,True,-54.27919360973754
+single_cpu,pooled,Source,True,ns,v.source,batch,wall,median,1287488.5,3210241.0,True,-59.8943350359054
+single_cpu,pooled,Source,True,ns,v.source,batch,wall,p95,1899469,4621834,True,-58.902266935593104
+single_cpu,pooled,Source,False,ns,v.source,batch,wall,min,1056742,2549419,True,-58.54969308693472
+single_cpu,pooled,Source,False,ns,v.source,batch,wall,max,5729601,6709490,True,-14.604522847489154
+single_cpu,pooled,Source,False,ns,v.source,batch,wall,mad,129401.0,289427.5,True,-55.29070319855577
+single_cpu,pooled,Source,True,us,v.source,batch,cpu,median,1202.5,3051.5,True,-60.593150909388825
+single_cpu,pooled,Source,True,KiB,v.source,batch,rss,median,2528.0,5254.0,True,-51.88427864484202
+single_cpu,pooled,Source,True,ns,v.source,batch5000,wall,median,1314508.0,3685308.0,True,-64.3311223919412
+single_cpu,pooled,Source,True,ns,v.source,batch5000,wall,p95,2003212,5747989,True,-65.14934179588722
+single_cpu,pooled,Source,False,ns,v.source,batch5000,wall,min,1061478,3022937,True,-64.88587092618867
+single_cpu,pooled,Source,False,ns,v.source,batch5000,wall,max,7372901,20975637,True,-64.85016879344356
+single_cpu,pooled,Source,False,ns,v.source,batch5000,wall,mad,113507.5,311640.0,True,-63.57736490822744
+single_cpu,pooled,Source,True,us,v.source,batch5000,cpu,median,1236.0,3521.0,True,-64.89633626810564
+single_cpu,pooled,Source,True,KiB,v.source,batch5000,rss,median,2528.0,5260.0,True,-51.939163498098864
+single_cpu,pooled,Source,True,ns,v.source,arithmetic,wall,median,1347322.0,3559127.0,True,-62.14459332302555
+single_cpu,pooled,Source,True,ns,v.source,arithmetic,wall,p95,2155677,5771664,True,-62.650684447327485
+single_cpu,pooled,Source,False,ns,v.source,arithmetic,wall,min,1078074,2934047,True,-63.25641681949881
+single_cpu,pooled,Source,False,ns,v.source,arithmetic,wall,max,11652830,13762828,True,-15.331136885529627
+single_cpu,pooled,Source,False,ns,v.source,arithmetic,wall,mad,136482.0,302621.5,True,-54.90009797717611
+single_cpu,pooled,Source,True,us,v.source,arithmetic,cpu,median,1262.0,3385.0,True,-62.71787296898079
+single_cpu,pooled,Source,True,KiB,v.source,arithmetic,rss,median,2408.0,5136.0,True,-53.11526479750779
+single_cpu,pooled,Source,True,ns,v.source,json,wall,median,1318920.0,3320750.0,True,-60.28246631032146
+single_cpu,pooled,Source,True,ns,v.source,json,wall,p95,2097301,4806016,True,-56.3609234759102
+single_cpu,pooled,Source,False,ns,v.source,json,wall,min,1047459,2702486,True,-61.24090929610736
+single_cpu,pooled,Source,False,ns,v.source,json,wall,max,6632616,14450961,True,-54.10259566820505
+single_cpu,pooled,Source,False,ns,v.source,json,wall,mad,126722.5,270780.0,True,-53.20093803087378
+single_cpu,pooled,Source,True,us,v.source,json,cpu,median,1231.0,3172.0,True,-61.19167717528373
+single_cpu,pooled,Source,True,KiB,v.source,json,rss,median,2648.0,5320.0,True,-50.225563909774436
+single_cpu,pooled,Bytecode,True,ns,v.vib,quote,wall,median,1193093.5,1445532.0,True,-17.463362969481132
+single_cpu,pooled,Bytecode,True,ns,v.vib,quote,wall,p95,1859099,2703977,True,-31.245753939475073
+single_cpu,pooled,Bytecode,False,ns,v.vib,quote,wall,min,941341,1190030,True,-20.897708461131238
+single_cpu,pooled,Bytecode,False,ns,v.vib,quote,wall,max,23781851,4507604,False,427.5940610577149
+single_cpu,pooled,Bytecode,False,ns,v.vib,quote,wall,mad,127843.5,144704.0,True,-11.651716607695706
+single_cpu,pooled,Bytecode,True,us,v.vib,quote,cpu,median,1108.0,1373.0,True,-19.300801165331393
+single_cpu,pooled,Bytecode,True,KiB,v.vib,quote,rss,median,2232.0,3776.0,True,-40.88983050847458
+single_cpu,pooled,Bytecode,True,ns,v.vib,batch,wall,median,1197656.0,1524874.5,True,-21.458716766527342
+single_cpu,pooled,Bytecode,True,ns,v.vib,batch,wall,p95,2110871,2252090,True,-6.27057533224693
+single_cpu,pooled,Bytecode,False,ns,v.vib,batch,wall,min,961862,1246443,True,-22.831449171763175
+single_cpu,pooled,Bytecode,False,ns,v.vib,batch,wall,max,18709302,7185243,False,160.38509762300316
+single_cpu,pooled,Bytecode,False,ns,v.vib,batch,wall,mad,120844.0,150262.5,True,-19.5780717078446
+single_cpu,pooled,Bytecode,True,us,v.vib,batch,cpu,median,1109.0,1445.5,True,-23.279142165340716
+single_cpu,pooled,Bytecode,True,KiB,v.vib,batch,rss,median,2412.0,3776.0,True,-36.1228813559322
+single_cpu,pooled,Bytecode,True,ns,v.vib,batch5000,wall,median,1248275.0,2074793.0,True,-39.83616678868687
+single_cpu,pooled,Bytecode,True,ns,v.vib,batch5000,wall,p95,2161676,3333799,True,-35.15877831866888
+single_cpu,pooled,Bytecode,False,ns,v.vib,batch5000,wall,min,1006738,1735106,True,-41.97829988484854
+single_cpu,pooled,Bytecode,False,ns,v.vib,batch5000,wall,max,5772435,7054571,True,-18.174542434968753
+single_cpu,pooled,Bytecode,False,ns,v.vib,batch5000,wall,mad,136176.0,177472.5,True,-23.26923889616701
+single_cpu,pooled,Bytecode,True,us,v.vib,batch5000,cpu,median,1161.0,1987.0,True,-41.57020634121792
+single_cpu,pooled,Bytecode,True,KiB,v.vib,batch5000,rss,median,2412.0,3776.0,True,-36.1228813559322
+single_cpu,pooled,Bytecode,True,ns,v.vib,arithmetic,wall,median,1275385.5,2106965.0,True,-39.46812120751887
+single_cpu,pooled,Bytecode,True,ns,v.vib,arithmetic,wall,p95,1761815,3669796,True,-51.991473095507224
+single_cpu,pooled,Bytecode,False,ns,v.vib,arithmetic,wall,min,1059096,1788123,True,-40.77051746440261
+single_cpu,pooled,Bytecode,False,ns,v.vib,arithmetic,wall,max,9713201,5572840,False,74.29535030612757
+single_cpu,pooled,Bytecode,False,ns,v.vib,arithmetic,wall,mad,112291.0,169200.0,True,-33.63416075650119
+single_cpu,pooled,Bytecode,True,us,v.vib,arithmetic,cpu,median,1194.0,2015.0,True,-40.74441687344913
+single_cpu,pooled,Bytecode,True,KiB,v.vib,arithmetic,rss,median,2160.0,3720.0,True,-41.93548387096774
+single_cpu,pooled,Bytecode,True,ns,v.vib,json,wall,median,1254880.5,1743418.0,True,-28.021822649530982
+single_cpu,pooled,Bytecode,True,ns,v.vib,json,wall,p95,2217179,3224127,True,-31.23164813296747
+single_cpu,pooled,Bytecode,False,ns,v.vib,json,wall,min,1010594,1432408,True,-29.447894733902636
+single_cpu,pooled,Bytecode,False,ns,v.vib,json,wall,max,23679495,33934947,True,-30.22091650828275
+single_cpu,pooled,Bytecode,False,ns,v.vib,json,wall,mad,124884.5,162960.5,True,-23.365171314521007
+single_cpu,pooled,Bytecode,True,us,v.vib,json,cpu,median,1173.0,1659.0,True,-29.294755877034362
+single_cpu,pooled,Bytecode,True,KiB,v.vib,json,rss,median,2632.0,4052.0,True,-35.04442250740375
+single_cpu,pooled,Fixed calls,True,ns,embedded,v,wall,median,14.562,177.22199999999998,True,-91.78318718894946
+single_cpu,pooled,Fixed calls,True,ns,embedded,v,wall,p95,24.076,277.089,True,-91.31109499114002
+single_cpu,pooled,Fixed calls,False,ns,embedded,v,wall,min,14.301,173.096,True,-91.73811064380459
+single_cpu,pooled,Fixed calls,False,ns,embedded,v,wall,max,154.559,754.586,True,-79.51737774090694
+single_cpu,pooled,Fixed calls,False,ns,embedded,v,wall,mad,0.21099999999999852,2.8799999999999812,True,-92.67361111111111
+single_cpu,pooled,Fixed calls,True,ns,embedded,v.no-memo,wall,median,34.7415,177.22199999999998,True,-80.39662118698581
+single_cpu,pooled,Fixed calls,True,ns,embedded,v.no-memo,wall,p95,52.548,277.089,True,-81.03569611207952
+single_cpu,pooled,Fixed calls,False,ns,embedded,v.no-memo,wall,min,33.65,173.096,True,-80.55992050653973
+single_cpu,pooled,Fixed calls,False,ns,embedded,v.no-memo,wall,max,323.458,754.586,True,-57.134375670897676
+single_cpu,pooled,Fixed calls,False,ns,embedded,v.no-memo,wall,mad,0.47050000000000125,2.8799999999999812,True,-83.6631944444443
+single_cpu,pooled,MCP,True,ns,mcp,vMcp,wall,median,22648.5,49162.5,True,-53.931350114416475
+single_cpu,pooled,MCP,True,ns,mcp,vMcp,wall,p95,70735,137494,True,-48.55411872518074
+single_cpu,pooled,MCP,True,ns,mcp,vMiss,wall,median,3339232.5,5964723.5,True,-44.01697748437123
+single_cpu,pooled,MCP,True,ns,mcp,vMiss,wall,p95,4492242,8315463,True,-45.9772474485185
+single_cpu,pooled,MCP,True,ns,mcp,vHit,wall,median,236219.5,3031241.5,True,-92.20716990051766
+single_cpu,pooled,MCP,True,ns,mcp,vHit,wall,p95,467812,4310894,True,-89.14814421324208
+single_cpu,pooled,MCP,True,ns,mcp,vReplay,wall,median,196806.0,3042403.5,True,-93.53123279012794
+single_cpu,pooled,MCP,True,ns,mcp,vReplay,wall,p95,678303,4573121,True,-85.16761310273662
+single_cpu,pooled,Changing inputs,True,ns,varying,first,wall,median,2384.0,3715.5,True,-35.83636118961109
+single_cpu,pooled,Changing inputs,True,ns,varying,first,wall,p95,3395.0,5468.0,True,-37.91148500365764
+single_cpu,pooled,Changing inputs,False,ns,varying,first,wall,mad,101.0,416.0,True,-75.72115384615384
+single_cpu,pooled,Changing inputs,True,ns,varying,cold,wall,median,35798.0,220551.0,True,-83.76883351243023
+single_cpu,pooled,Changing inputs,True,ns,varying,cold,wall,p95,116302.0,353503.0,True,-67.10013776403595
+single_cpu,pooled,Changing inputs,False,ns,varying,cold,wall,mad,2364.0,14811.5,True,-84.03942882219897
+single_cpu,pooled,Changing inputs,True,ns,varying,hot,wall,median,109.867,250.45499999999998,True,-56.13303787107464
+single_cpu,pooled,Changing inputs,True,ns,varying,hot,wall,p95,195.068,346.623,True,-43.723295915158545
+single_cpu,pooled,Changing inputs,False,ns,varying,hot,wall,mad,2.909000000000006,6.569499999999991,True,-55.719613364791684

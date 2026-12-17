@@ -1,0 +1,5593 @@
+{
+  "runs": {
+    "run-8053": {
+      "met": 55,
+      "total": 58,
+      "strict": false,
+      "distribution_met": 89,
+      "distribution_total": 97,
+      "metrics": [
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1498510.5,
+          "expo": 3240735.0,
+          "met": true,
+          "delta_pct": -53.76016551800748
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2342543,
+          "expo": 5172209,
+          "met": true,
+          "delta_pct": -54.709042113340736
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1245442,
+          "expo": 2661233,
+          "met": true,
+          "delta_pct": -53.200565301873226
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "max",
+          "v": 8348225,
+          "expo": 7807389,
+          "met": false,
+          "delta_pct": 6.927232651018156
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 159556.5,
+          "expo": 282993.0,
+          "met": true,
+          "delta_pct": -43.61821670500684
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1421.0,
+          "expo": 3064.0,
+          "met": true,
+          "delta_pct": -53.62271540469974
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2412.0,
+          "expo": 5672.0,
+          "met": true,
+          "delta_pct": -57.475317348378
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1541244.5,
+          "expo": 3305876.5,
+          "met": true,
+          "delta_pct": -53.37864254759668
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 3360508,
+          "expo": 5462115,
+          "met": true,
+          "delta_pct": -38.47606650537383
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1292030,
+          "expo": 2755415,
+          "met": true,
+          "delta_pct": -53.10942271853787
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "max",
+          "v": 7757061,
+          "expo": 8988096,
+          "met": true,
+          "delta_pct": -13.696282282699245
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 138669.0,
+          "expo": 280612.5,
+          "met": true,
+          "delta_pct": -50.58345583322197
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1480.5,
+          "expo": 3161.0,
+          "met": true,
+          "delta_pct": -53.16355583676051
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2646.0,
+          "expo": 5684.0,
+          "met": true,
+          "delta_pct": -53.448275862068975
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1565544.5,
+          "expo": 3971928.0,
+          "met": true,
+          "delta_pct": -60.584771425866734
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2715044,
+          "expo": 5904910,
+          "met": true,
+          "delta_pct": -54.02056932281779
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1232042,
+          "expo": 3179087,
+          "met": true,
+          "delta_pct": -61.2454141707981
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "max",
+          "v": 8987234,
+          "expo": 7867855,
+          "met": false,
+          "delta_pct": 14.22724490982612
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 140206.5,
+          "expo": 295330.0,
+          "met": true,
+          "delta_pct": -52.525479971557246
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1486.5,
+          "expo": 3813.5,
+          "met": true,
+          "delta_pct": -61.020060312049296
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2648.0,
+          "expo": 5668.0,
+          "met": true,
+          "delta_pct": -53.28158080451658
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1558108.5,
+          "expo": 3727868.5,
+          "met": true,
+          "delta_pct": -58.20376979499142
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2834831,
+          "expo": 5133504,
+          "met": true,
+          "delta_pct": -44.77785543753351
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1303067,
+          "expo": 3159590,
+          "met": true,
+          "delta_pct": -58.758351558271805
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "max",
+          "v": 5694593,
+          "expo": 9908917,
+          "met": true,
+          "delta_pct": -42.530621661277415
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 131003.0,
+          "expo": 299789.5,
+          "met": true,
+          "delta_pct": -56.301671672957184
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1498.5,
+          "expo": 3586.0,
+          "met": true,
+          "delta_pct": -58.21249302844396
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2436.0,
+          "expo": 5632.0,
+          "met": true,
+          "delta_pct": -56.74715909090908
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1559951.5,
+          "expo": 3519335.5,
+          "met": true,
+          "delta_pct": -55.67482838734755
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 3566653,
+          "expo": 5507372,
+          "met": true,
+          "delta_pct": -35.23856750551806
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1305510,
+          "expo": 3026834,
+          "met": true,
+          "delta_pct": -56.86879425829101
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "max",
+          "v": 6963335,
+          "expo": 7148608,
+          "met": true,
+          "delta_pct": -2.5917353420414124
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 159517.5,
+          "expo": 293349.5,
+          "met": true,
+          "delta_pct": -45.622031058515525
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1470.5,
+          "expo": 3350.0,
+          "met": true,
+          "delta_pct": -56.104477611940304
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2668.0,
+          "expo": 5764.0,
+          "met": true,
+          "delta_pct": -53.71269951422624
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1438868.0,
+          "expo": 1543222.0,
+          "met": true,
+          "delta_pct": -6.7620860770517766
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2136930,
+          "expo": 2674183,
+          "met": true,
+          "delta_pct": -20.09036030817637
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1135388,
+          "expo": 1266624,
+          "met": true,
+          "delta_pct": -10.361085847102213
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "max",
+          "v": 3996989,
+          "expo": 25726317,
+          "met": true,
+          "delta_pct": -84.46342319423337
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 155170.0,
+          "expo": 137373.5,
+          "met": false,
+          "delta_pct": 12.954827532238756
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1361.0,
+          "expo": 1478.0,
+          "met": true,
+          "delta_pct": -7.916102841677941
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2260.0,
+          "expo": 3980.0,
+          "met": true,
+          "delta_pct": -43.21608040201005
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1388526.0,
+          "expo": 1602604.5,
+          "met": true,
+          "delta_pct": -13.358161667460688
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 1910204,
+          "expo": 2783266,
+          "met": true,
+          "delta_pct": -31.3682558548123
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1163520,
+          "expo": 1350817,
+          "met": true,
+          "delta_pct": -13.865460680462272
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "max",
+          "v": 2795084,
+          "expo": 4603059,
+          "met": true,
+          "delta_pct": -39.277684687508895
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 106642.5,
+          "expo": 148810.5,
+          "met": true,
+          "delta_pct": -28.336710111181674
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1315.0,
+          "expo": 1535.5,
+          "met": true,
+          "delta_pct": -14.360143275805925
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2364.0,
+          "expo": 3980.0,
+          "met": true,
+          "delta_pct": -40.60301507537688
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1465114.5,
+          "expo": 2192990.0,
+          "met": true,
+          "delta_pct": -33.19100862293034
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2826148,
+          "expo": 4447064,
+          "met": true,
+          "delta_pct": -36.449126884614216
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1211871,
+          "expo": 1805610,
+          "met": true,
+          "delta_pct": -32.883014604482696
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "max",
+          "v": 5581641,
+          "expo": 6001062,
+          "met": true,
+          "delta_pct": -6.98911292701192
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 133537.0,
+          "expo": 208241.5,
+          "met": true,
+          "delta_pct": -35.873973247407456
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1393.5,
+          "expo": 2133.5,
+          "met": true,
+          "delta_pct": -34.68479025076165
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2364.0,
+          "expo": 4042.0,
+          "met": true,
+          "delta_pct": -41.514101929737755
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1620136.0,
+          "expo": 2235032.0,
+          "met": true,
+          "delta_pct": -27.511731375658155
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2764766,
+          "expo": 3442229,
+          "met": true,
+          "delta_pct": -19.680939298344178
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1245511,
+          "expo": 1861162,
+          "met": true,
+          "delta_pct": -33.07885073948425
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "max",
+          "v": 7728018,
+          "expo": 5987922,
+          "met": false,
+          "delta_pct": 29.06009797722815
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 170222.5,
+          "expo": 200816.0,
+          "met": true,
+          "delta_pct": -15.234592861126606
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1541.5,
+          "expo": 2157.0,
+          "met": true,
+          "delta_pct": -28.53500231803431
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2252.0,
+          "expo": 4008.0,
+          "met": true,
+          "delta_pct": -43.812375249501
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1498307.5,
+          "expo": 1946553.0,
+          "met": true,
+          "delta_pct": -23.02765452571802
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 3080305,
+          "expo": 3572915,
+          "met": true,
+          "delta_pct": -13.787341708380973
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1161969,
+          "expo": 1568620,
+          "met": true,
+          "delta_pct": -25.92412438959085
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "max",
+          "v": 8989148,
+          "expo": 9741560,
+          "met": true,
+          "delta_pct": -7.72373213325176
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 166481.0,
+          "expo": 145199.5,
+          "met": false,
+          "delta_pct": 14.656730911607818
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1429.5,
+          "expo": 1853.0,
+          "met": true,
+          "delta_pct": -22.854830005396654
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2608.0,
+          "expo": 4222.0,
+          "met": true,
+          "delta_pct": -38.22832780672667
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "median",
+          "v": 13.851,
+          "expo": 174.933,
+          "met": true,
+          "delta_pct": -92.08211143695014
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 14.001,
+          "expo": 242.628,
+          "met": true,
+          "delta_pct": -94.22943765764875
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "min",
+          "v": 13.72,
+          "expo": 172.405,
+          "met": true,
+          "delta_pct": -92.04199414170122
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "max",
+          "v": 67.67,
+          "expo": 353.743,
+          "met": true,
+          "delta_pct": -80.87029283971697
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 0.06050000000000111,
+          "expo": 2.347999999999999,
+          "met": true,
+          "delta_pct": -97.423339011925
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "median",
+          "v": 71.411,
+          "expo": 174.933,
+          "met": true,
+          "delta_pct": -59.178085324095505
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 152.941,
+          "expo": 242.628,
+          "met": true,
+          "delta_pct": -36.96481856999192
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "min",
+          "v": 70.164,
+          "expo": 172.405,
+          "met": true,
+          "delta_pct": -59.30280444302659
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "max",
+          "v": 326.112,
+          "expo": 353.743,
+          "met": true,
+          "delta_pct": -7.81103795693483
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 0.35549999999999926,
+          "expo": 2.347999999999999,
+          "met": true,
+          "delta_pct": -84.85945485519593
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "metric": "median",
+          "v": 38366.5,
+          "expo": 85917.0,
+          "met": true,
+          "delta_pct": -55.34469313407126
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 123453,
+          "expo": 223580,
+          "met": true,
+          "delta_pct": -44.78352267644691
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "metric": "median",
+          "v": 4163936.0,
+          "expo": 7536096.0,
+          "met": true,
+          "delta_pct": -44.746776049562
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 8509861,
+          "expo": 13429282,
+          "met": true,
+          "delta_pct": -36.632047789301026
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "metric": "median",
+          "v": 401393.5,
+          "expo": 3742537.5,
+          "met": true,
+          "delta_pct": -89.27483024552191
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 895044,
+          "expo": 8020337,
+          "met": true,
+          "delta_pct": -88.84031930329112
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "metric": "median",
+          "v": 346011.0,
+          "expo": 3798277.5,
+          "met": true,
+          "delta_pct": -90.89031804548246
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 739979,
+          "expo": 8041663,
+          "met": true,
+          "delta_pct": -90.79818440538978
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "median",
+          "v": 3660.5,
+          "expo": 4286.5,
+          "met": true,
+          "delta_pct": -14.603989268634088
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 8693.0,
+          "expo": 7862.0,
+          "met": false,
+          "delta_pct": 10.569829559908417
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 511.0,
+          "expo": 741.5,
+          "met": true,
+          "delta_pct": -31.085637221847605
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "median",
+          "v": 62467.5,
+          "expo": 260059.5,
+          "met": true,
+          "delta_pct": -75.97953545246376
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 1286962.0,
+          "expo": 1277438.0,
+          "met": false,
+          "delta_pct": 0.7455547744782853
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 11172.0,
+          "expo": 42277.5,
+          "met": true,
+          "delta_pct": -73.57459641653361
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "median",
+          "v": 116.0365,
+          "expo": 245.623,
+          "met": true,
+          "delta_pct": -52.7582921794783
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 483.239,
+          "expo": 353.873,
+          "met": false,
+          "delta_pct": 36.55718294416359
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 4.2515,
+          "expo": 7.9315,
+          "met": true,
+          "delta_pct": -46.39727668158608
+        }
+      ],
+      "paired": [
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "n": 100,
+          "losses": 2,
+          "ties": 0,
+          "worst_index": 39,
+          "worst_delta": 5031230
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 3,
+          "ties": 0,
+          "worst_index": 39,
+          "worst_delta": 5049
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 90,
+          "worst_delta": -2772
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "n": 100,
+          "losses": 5,
+          "ties": 0,
+          "worst_index": 80,
+          "worst_delta": 4753950
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 7,
+          "ties": 0,
+          "worst_index": 80,
+          "worst_delta": 4826
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 1,
+          "worst_delta": -2592
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 4,
+          "worst_delta": 5456445
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 4,
+          "worst_delta": 5469
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 62,
+          "worst_delta": -2464
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "n": 100,
+          "losses": 3,
+          "ties": 0,
+          "worst_index": 80,
+          "worst_delta": 1057404
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 4,
+          "ties": 0,
+          "worst_index": 10,
+          "worst_delta": 1959
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 51,
+          "worst_delta": -2584
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "n": 100,
+          "losses": 5,
+          "ties": 0,
+          "worst_index": 96,
+          "worst_delta": 3524657
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 5,
+          "ties": 0,
+          "worst_index": 56,
+          "worst_delta": 1795
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 97,
+          "worst_delta": -2544
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "n": 100,
+          "losses": 33,
+          "ties": 0,
+          "worst_index": 51,
+          "worst_delta": 2025447
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 35,
+          "ties": 0,
+          "worst_index": 3,
+          "worst_delta": 1552
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 53,
+          "worst_delta": -1512
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "n": 100,
+          "losses": 21,
+          "ties": 0,
+          "worst_index": 80,
+          "worst_delta": 1261145
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 19,
+          "ties": 0,
+          "worst_index": 19,
+          "worst_delta": 1511
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 40,
+          "worst_delta": -1360
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "n": 100,
+          "losses": 7,
+          "ties": 0,
+          "worst_index": 22,
+          "worst_delta": 3677847
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 6,
+          "ties": 0,
+          "worst_index": 22,
+          "worst_delta": 3410
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 31,
+          "worst_delta": -1376
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "n": 100,
+          "losses": 6,
+          "ties": 0,
+          "worst_index": 39,
+          "worst_delta": 5650326
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 5,
+          "ties": 0,
+          "worst_index": 45,
+          "worst_delta": 4446
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 63,
+          "worst_delta": -1432
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "n": 100,
+          "losses": 14,
+          "ties": 0,
+          "worst_index": 45,
+          "worst_delta": 7402823
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 14,
+          "ties": 0,
+          "worst_index": 45,
+          "worst_delta": 7308
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 19,
+          "worst_delta": -1388
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 43,
+          "worst_delta": -119.126
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "n": 100,
+          "losses": 3,
+          "ties": 0,
+          "worst_index": 70,
+          "worst_delta": 152.455
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "n": 10000,
+          "losses": 831,
+          "ties": 0,
+          "worst_index": 5545,
+          "worst_delta": 4130256
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "n": 100,
+          "losses": 4,
+          "ties": 0,
+          "worst_index": 71,
+          "worst_delta": 3121835
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 78,
+          "worst_delta": -1136300
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 78,
+          "worst_delta": -2374640
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "n": 100,
+          "losses": 48,
+          "ties": 0,
+          "worst_index": 89,
+          "worst_delta": 26248.0
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "n": 100,
+          "losses": 14,
+          "ties": 0,
+          "worst_index": 24,
+          "worst_delta": 2026425.0
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "n": 100,
+          "losses": 11,
+          "ties": 0,
+          "worst_index": 34,
+          "worst_delta": 3066.973
+        }
+      ]
+    },
+    "run-8054": {
+      "met": 57,
+      "total": 58,
+      "strict": false,
+      "distribution_met": 90,
+      "distribution_total": 97,
+      "metrics": [
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1513677.5,
+          "expo": 3207651.5,
+          "met": true,
+          "delta_pct": -52.81041285189492
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2196497,
+          "expo": 4314879,
+          "met": true,
+          "delta_pct": -49.09481818609513
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1233733,
+          "expo": 2680091,
+          "met": true,
+          "delta_pct": -53.96674963648622
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "max",
+          "v": 3084150,
+          "expo": 5210383,
+          "met": true,
+          "delta_pct": -40.807614334685184
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 162480.5,
+          "expo": 264871.0,
+          "met": true,
+          "delta_pct": -38.65674233872338
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1443.0,
+          "expo": 3050.0,
+          "met": true,
+          "delta_pct": -52.68852459016393
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2412.0,
+          "expo": 5678.0,
+          "met": true,
+          "delta_pct": -57.52025361042621
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1602103.5,
+          "expo": 3365571.0,
+          "met": true,
+          "delta_pct": -52.39727523204829
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2536310,
+          "expo": 4500043,
+          "met": true,
+          "delta_pct": -43.63809412487836
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1293808,
+          "expo": 2634655,
+          "met": true,
+          "delta_pct": -50.89269752586202
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "max",
+          "v": 15516150,
+          "expo": 8761248,
+          "met": false,
+          "delta_pct": 77.0997693479285
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 203658.5,
+          "expo": 297824.5,
+          "met": true,
+          "delta_pct": -31.617949497103158
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1516.0,
+          "expo": 3208.0,
+          "met": true,
+          "delta_pct": -52.7431421446384
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2642.0,
+          "expo": 5668.0,
+          "met": true,
+          "delta_pct": -53.387438249823575
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1591117.5,
+          "expo": 3837112.0,
+          "met": true,
+          "delta_pct": -58.53346214548858
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2986665,
+          "expo": 5926236,
+          "met": true,
+          "delta_pct": -49.60266516554521
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1297428,
+          "expo": 3121054,
+          "met": true,
+          "delta_pct": -58.42981249283095
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "max",
+          "v": 6969403,
+          "expo": 13719312,
+          "met": true,
+          "delta_pct": -49.20005463830839
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 153161.0,
+          "expo": 356457.0,
+          "met": true,
+          "delta_pct": -57.0324050306208
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1513.0,
+          "expo": 3688.5,
+          "met": true,
+          "delta_pct": -58.980615426325066
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2638.0,
+          "expo": 5672.0,
+          "met": true,
+          "delta_pct": -53.49083215796897
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1597529.5,
+          "expo": 3805083.5,
+          "met": true,
+          "delta_pct": -58.01591476244871
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 3005441,
+          "expo": 6081160,
+          "met": true,
+          "delta_pct": -50.57783383433424
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1300303,
+          "expo": 3060755,
+          "met": true,
+          "delta_pct": -57.51691984494022
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "max",
+          "v": 6497355,
+          "expo": 8749700,
+          "met": true,
+          "delta_pct": -25.741968296055862
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 182374.5,
+          "expo": 371188.0,
+          "met": true,
+          "delta_pct": -50.86735023761544
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1511.5,
+          "expo": 3609.0,
+          "met": true,
+          "delta_pct": -58.118592407869215
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2432.0,
+          "expo": 5644.0,
+          "met": true,
+          "delta_pct": -56.90999291282779
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1516247.0,
+          "expo": 3553568.5,
+          "met": true,
+          "delta_pct": -57.331707549748934
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 3016570,
+          "expo": 5788873,
+          "met": true,
+          "delta_pct": -47.89020246255187
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1309797,
+          "expo": 2882751,
+          "met": true,
+          "delta_pct": -54.564338022951
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "max",
+          "v": 9518263,
+          "expo": 7950333,
+          "met": false,
+          "delta_pct": 19.721563864054502
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 156026.0,
+          "expo": 381163.0,
+          "met": true,
+          "delta_pct": -59.06580649223561
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1449.0,
+          "expo": 3417.0,
+          "met": true,
+          "delta_pct": -57.59438103599649
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2660.0,
+          "expo": 5772.0,
+          "met": true,
+          "delta_pct": -53.91545391545392
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1486357.5,
+          "expo": 1559976.5,
+          "met": true,
+          "delta_pct": -4.719237757748274
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2977161,
+          "expo": 2545673,
+          "met": false,
+          "delta_pct": 16.949859624547226
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1189328,
+          "expo": 1253983,
+          "met": true,
+          "delta_pct": -5.155971013961114
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "max",
+          "v": 6773163,
+          "expo": 3363192,
+          "met": false,
+          "delta_pct": 101.39091077761839
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 175865.0,
+          "expo": 157465.5,
+          "met": false,
+          "delta_pct": 11.68478174584273
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1375.0,
+          "expo": 1490.0,
+          "met": true,
+          "delta_pct": -7.718120805369133
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2264.0,
+          "expo": 3980.0,
+          "met": true,
+          "delta_pct": -43.11557788944723
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1438148.5,
+          "expo": 1610453.0,
+          "met": true,
+          "delta_pct": -10.699132480115846
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2707493,
+          "expo": 2974166,
+          "met": true,
+          "delta_pct": -8.966311900546241
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1136951,
+          "expo": 1365539,
+          "met": true,
+          "delta_pct": -16.739763565888634
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "max",
+          "v": 7180095,
+          "expo": 3419597,
+          "met": false,
+          "delta_pct": 109.96904021146352
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 158619.5,
+          "expo": 165499.5,
+          "met": true,
+          "delta_pct": -4.15711225713673
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1364.5,
+          "expo": 1522.0,
+          "met": true,
+          "delta_pct": -10.348226018396844
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2352.0,
+          "expo": 3980.0,
+          "met": true,
+          "delta_pct": -40.90452261306533
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1462902.0,
+          "expo": 2182596.5,
+          "met": true,
+          "delta_pct": -32.97423504527749
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 3018171,
+          "expo": 3301148,
+          "met": true,
+          "delta_pct": -8.572078561760943
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1211181,
+          "expo": 1809986,
+          "met": true,
+          "delta_pct": -33.08340506501155
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "max",
+          "v": 8612653,
+          "expo": 13750889,
+          "met": true,
+          "delta_pct": -37.366573172105454
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 142920.5,
+          "expo": 185089.0,
+          "met": true,
+          "delta_pct": -22.782823398473163
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1382.0,
+          "expo": 2115.5,
+          "met": true,
+          "delta_pct": -34.672654218860785
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2374.0,
+          "expo": 4044.0,
+          "met": true,
+          "delta_pct": -41.29574678536103
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1516152.0,
+          "expo": 2216056.0,
+          "met": true,
+          "delta_pct": -31.58331738909125
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2379607,
+          "expo": 3321931,
+          "met": true,
+          "delta_pct": -28.36675415594123
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1273733,
+          "expo": 1834401,
+          "met": true,
+          "delta_pct": -30.564091493626535
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "max",
+          "v": 6081635,
+          "expo": 5833685,
+          "met": false,
+          "delta_pct": 4.250315195283938
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 143236.0,
+          "expo": 204076.5,
+          "met": true,
+          "delta_pct": -29.812594786758883
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1452.0,
+          "expo": 2088.0,
+          "met": true,
+          "delta_pct": -30.45977011494253
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2248.0,
+          "expo": 3984.0,
+          "met": true,
+          "delta_pct": -43.57429718875502
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1458025.5,
+          "expo": 1867580.5,
+          "met": true,
+          "delta_pct": -21.92971066039724
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2024756,
+          "expo": 2876892,
+          "met": true,
+          "delta_pct": -29.620020494339027
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1219943,
+          "expo": 1493468,
+          "met": true,
+          "delta_pct": -18.31475465158946
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "max",
+          "v": 4662047,
+          "expo": 5348557,
+          "met": true,
+          "delta_pct": -12.835424582742593
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 137816.5,
+          "expo": 202378.5,
+          "met": true,
+          "delta_pct": -31.901610101863586
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1365.0,
+          "expo": 1763.0,
+          "met": true,
+          "delta_pct": -22.575155984117977
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2620.0,
+          "expo": 4220.0,
+          "met": true,
+          "delta_pct": -37.91469194312796
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "median",
+          "v": 13.75,
+          "expo": 174.909,
+          "met": true,
+          "delta_pct": -92.13876930289466
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 42.042,
+          "expo": 317.359,
+          "met": true,
+          "delta_pct": -86.75254207380286
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "min",
+          "v": 13.63,
+          "expo": 172.936,
+          "met": true,
+          "delta_pct": -92.11847157329879
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "max",
+          "v": 92.977,
+          "expo": 1431.576,
+          "met": true,
+          "delta_pct": -93.50526971673176
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 0.10449999999999982,
+          "expo": 1.5429999999999922,
+          "met": true,
+          "delta_pct": -93.22747893713543
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "median",
+          "v": 66.78399999999999,
+          "expo": 174.909,
+          "met": true,
+          "delta_pct": -61.81785957269209
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 162.441,
+          "expo": 317.359,
+          "met": true,
+          "delta_pct": -48.814749227215856
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "min",
+          "v": 65.547,
+          "expo": 172.936,
+          "met": true,
+          "delta_pct": -62.09753897395569
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "max",
+          "v": 261.006,
+          "expo": 1431.576,
+          "met": true,
+          "delta_pct": -81.76792569867055
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 0.33099999999999596,
+          "expo": 1.5429999999999922,
+          "met": true,
+          "delta_pct": -78.54828256642918
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "metric": "median",
+          "v": 52397.0,
+          "expo": 98315.0,
+          "met": true,
+          "delta_pct": -46.70497889437014
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 135170,
+          "expo": 176061,
+          "met": true,
+          "delta_pct": -23.225472989475236
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "metric": "median",
+          "v": 4047348.0,
+          "expo": 7060343.0,
+          "met": true,
+          "delta_pct": -42.67490970339543
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 7171142,
+          "expo": 10199078,
+          "met": true,
+          "delta_pct": -29.68833065106473
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "metric": "median",
+          "v": 385325.0,
+          "expo": 3561365.0,
+          "met": true,
+          "delta_pct": -89.18041256652997
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 915904,
+          "expo": 4546892,
+          "met": true,
+          "delta_pct": -79.85648218607348
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "metric": "median",
+          "v": 322121.0,
+          "expo": 3699138.5,
+          "met": true,
+          "delta_pct": -91.2919994750129
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 757490,
+          "expo": 5596384,
+          "met": true,
+          "delta_pct": -86.46465289015192
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "median",
+          "v": 3310.0,
+          "expo": 4101.0,
+          "met": true,
+          "delta_pct": -19.287978541819072
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 4878.0,
+          "expo": 6249.0,
+          "met": true,
+          "delta_pct": -21.93951032165147
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 160.5,
+          "expo": 711.0,
+          "met": true,
+          "delta_pct": -77.42616033755274
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "median",
+          "v": 49994.0,
+          "expo": 236299.0,
+          "met": true,
+          "delta_pct": -78.84290665639719
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 213676.0,
+          "expo": 338351.0,
+          "met": true,
+          "delta_pct": -36.84782962071931
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 3270.0,
+          "expo": 26178.5,
+          "met": true,
+          "delta_pct": -87.50883358481197
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "median",
+          "v": 114.45400000000001,
+          "expo": 256.334,
+          "met": true,
+          "delta_pct": -55.349660989178176
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 199.805,
+          "expo": 397.127,
+          "met": true,
+          "delta_pct": -49.68737960400576
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 2.343500000000006,
+          "expo": 17.921000000000006,
+          "met": true,
+          "delta_pct": -86.92316276993468
+        }
+      ],
+      "paired": [
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 30,
+          "worst_delta": 255478
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 99,
+          "worst_delta": -715
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 20,
+          "worst_delta": -2796
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "n": 100,
+          "losses": 3,
+          "ties": 0,
+          "worst_index": 4,
+          "worst_delta": 11463459
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 4,
+          "ties": 0,
+          "worst_index": 4,
+          "worst_delta": 11381
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 72,
+          "worst_delta": -2464
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "n": 100,
+          "losses": 4,
+          "ties": 0,
+          "worst_index": 4,
+          "worst_delta": 2664249
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 4,
+          "ties": 0,
+          "worst_index": 32,
+          "worst_delta": 2466
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 73,
+          "worst_delta": -2568
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 78,
+          "worst_delta": 1805980
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 78,
+          "worst_delta": 1791
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 19,
+          "worst_delta": -2700
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 73,
+          "worst_delta": 5553210
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 2,
+          "ties": 0,
+          "worst_index": 73,
+          "worst_delta": 5265
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 8,
+          "worst_delta": -2484
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "n": 100,
+          "losses": 36,
+          "ties": 0,
+          "worst_index": 56,
+          "worst_delta": 5220117
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 34,
+          "ties": 0,
+          "worst_index": 56,
+          "worst_delta": 5179
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 4,
+          "worst_delta": -1480
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "n": 100,
+          "losses": 31,
+          "ties": 0,
+          "worst_index": 56,
+          "worst_delta": 5226527
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 31,
+          "ties": 0,
+          "worst_index": 56,
+          "worst_delta": 5160
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 9,
+          "worst_delta": -1408
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "n": 100,
+          "losses": 12,
+          "ties": 0,
+          "worst_index": 78,
+          "worst_delta": 2487747
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 8,
+          "ties": 0,
+          "worst_index": 78,
+          "worst_delta": 2425
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 70,
+          "worst_delta": -1368
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "n": 100,
+          "losses": 8,
+          "ties": 0,
+          "worst_index": 70,
+          "worst_delta": 3265402
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 9,
+          "ties": 0,
+          "worst_index": 70,
+          "worst_delta": 5136
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 18,
+          "worst_delta": -1524
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "n": 100,
+          "losses": 11,
+          "ties": 0,
+          "worst_index": 70,
+          "worst_delta": 2551722
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 13,
+          "ties": 0,
+          "worst_index": 95,
+          "worst_delta": 2420
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 60,
+          "worst_delta": -1408
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 67,
+          "worst_delta": -80.68
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "n": 100,
+          "losses": 3,
+          "ties": 0,
+          "worst_index": 86,
+          "worst_delta": 75.52099999999999
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "n": 10000,
+          "losses": 896,
+          "ties": 0,
+          "worst_index": 7900,
+          "worst_delta": 17357401
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "n": 100,
+          "losses": 4,
+          "ties": 0,
+          "worst_index": 77,
+          "worst_delta": 6913641
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 66,
+          "worst_delta": 117874
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 66,
+          "worst_delta": -1801764
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "n": 100,
+          "losses": 21,
+          "ties": 2,
+          "worst_index": 73,
+          "worst_delta": 1843.0
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "n": 100,
+          "losses": 2,
+          "ties": 0,
+          "worst_index": 74,
+          "worst_delta": 727365.0
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 91,
+          "worst_delta": 43.48399999999998
+        }
+      ]
+    },
+    "run-8055": {
+      "met": 55,
+      "total": 58,
+      "strict": false,
+      "distribution_met": 90,
+      "distribution_total": 97,
+      "metrics": [
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1585118.5,
+          "expo": 3545952.0,
+          "met": true,
+          "delta_pct": -55.29780154948516
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2153584,
+          "expo": 6023902,
+          "met": true,
+          "delta_pct": -64.24935199809028
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1244560,
+          "expo": 2632512,
+          "met": true,
+          "delta_pct": -52.7234823620937
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "max",
+          "v": 3509638,
+          "expo": 7662693,
+          "met": true,
+          "delta_pct": -54.19837386151318
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 142564.0,
+          "expo": 370507.5,
+          "met": true,
+          "delta_pct": -61.521966491906376
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1508.5,
+          "expo": 3345.0,
+          "met": true,
+          "delta_pct": -54.902840059790734
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2412.0,
+          "expo": 5688.0,
+          "met": true,
+          "delta_pct": -57.59493670886076
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1622644.0,
+          "expo": 3548270.5,
+          "met": true,
+          "delta_pct": -54.269439153525646
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2347831,
+          "expo": 5265835,
+          "met": true,
+          "delta_pct": -55.413889724991385
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1275916,
+          "expo": 2746050,
+          "met": true,
+          "delta_pct": -53.53631579905682
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "max",
+          "v": 10355804,
+          "expo": 10183996,
+          "met": false,
+          "delta_pct": 1.6870391543751584
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 149576.5,
+          "expo": 335926.0,
+          "met": true,
+          "delta_pct": -55.47337806540726
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1527.5,
+          "expo": 3331.5,
+          "met": true,
+          "delta_pct": -54.14978238030916
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2644.0,
+          "expo": 5682.0,
+          "met": true,
+          "delta_pct": -53.467089053150296
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1658091.0,
+          "expo": 4098038.5,
+          "met": true,
+          "delta_pct": -59.5393991540099
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2512609,
+          "expo": 5821102,
+          "met": true,
+          "delta_pct": -56.83619699500198
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1290177,
+          "expo": 3219520,
+          "met": true,
+          "delta_pct": -59.92641760262399
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "max",
+          "v": 8555078,
+          "expo": 26254909,
+          "met": true,
+          "delta_pct": -67.41532031209859
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 179305.5,
+          "expo": 416160.0,
+          "met": true,
+          "delta_pct": -56.914287773933104
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1566.0,
+          "expo": 3902.5,
+          "met": true,
+          "delta_pct": -59.871877001921845
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2640.0,
+          "expo": 5662.0,
+          "met": true,
+          "delta_pct": -53.373366301660184
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1678641.5,
+          "expo": 3999883.0,
+          "met": true,
+          "delta_pct": -58.0327349574975
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2537296,
+          "expo": 7197450,
+          "met": true,
+          "delta_pct": -64.74729244385165
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1328464,
+          "expo": 3248363,
+          "met": true,
+          "delta_pct": -59.103585405941395
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "max",
+          "v": 4000544,
+          "expo": 16501476,
+          "met": true,
+          "delta_pct": -75.75644748384931
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 184697.5,
+          "expo": 453720.5,
+          "met": true,
+          "delta_pct": -59.292670267268065
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1612.5,
+          "expo": 3805.0,
+          "met": true,
+          "delta_pct": -57.62155059132721
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2436.0,
+          "expo": 5636.0,
+          "met": true,
+          "delta_pct": -56.777856635911995
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1628803.0,
+          "expo": 3723004.5,
+          "met": true,
+          "delta_pct": -56.250308050930364
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2662096,
+          "expo": 6815505,
+          "met": true,
+          "delta_pct": -60.94059060920651
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1324549,
+          "expo": 3141233,
+          "met": true,
+          "delta_pct": -57.83346857746623
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "max",
+          "v": 9801851,
+          "expo": 11801668,
+          "met": true,
+          "delta_pct": -16.945206389469693
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 207352.0,
+          "expo": 286647.0,
+          "met": true,
+          "delta_pct": -27.662944318273
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1552.5,
+          "expo": 3567.0,
+          "met": true,
+          "delta_pct": -56.476030277544155
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2664.0,
+          "expo": 5772.0,
+          "met": true,
+          "delta_pct": -53.84615384615385
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1481170.5,
+          "expo": 1666589.0,
+          "met": true,
+          "delta_pct": -11.125628454285973
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2249696,
+          "expo": 2372847,
+          "met": true,
+          "delta_pct": -5.1900101439325885
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1179343,
+          "expo": 1318730,
+          "met": true,
+          "delta_pct": -10.569790631895836
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "max",
+          "v": 3094675,
+          "expo": 7942742,
+          "met": true,
+          "delta_pct": -61.03769957528521
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 138659.5,
+          "expo": 183764.0,
+          "met": true,
+          "delta_pct": -24.544796586926708
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1414.0,
+          "expo": 1576.0,
+          "met": true,
+          "delta_pct": -10.279187817258883
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2260.0,
+          "expo": 4004.0,
+          "met": true,
+          "delta_pct": -43.55644355644356
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1551057.5,
+          "expo": 1705841.5,
+          "met": true,
+          "delta_pct": -9.073762128544772
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2165882,
+          "expo": 2314762,
+          "met": true,
+          "delta_pct": -6.431762747098835
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1201626,
+          "expo": 1339410,
+          "met": true,
+          "delta_pct": -10.286917374067684
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "max",
+          "v": 2717698,
+          "expo": 4440905,
+          "met": true,
+          "delta_pct": -38.803059286339156
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 163573.5,
+          "expo": 166787.0,
+          "met": true,
+          "delta_pct": -1.926708916162534
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1468.5,
+          "expo": 1617.5,
+          "met": true,
+          "delta_pct": -9.211746522411124
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2372.0,
+          "expo": 3976.0,
+          "met": true,
+          "delta_pct": -40.3420523138833
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1542480.5,
+          "expo": 2238750.0,
+          "met": true,
+          "delta_pct": -31.100815187046337
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2425847,
+          "expo": 3442209,
+          "met": true,
+          "delta_pct": -29.5264465347688
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1183400,
+          "expo": 1826901,
+          "met": true,
+          "delta_pct": -35.22363828143944
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "max",
+          "v": 15071511,
+          "expo": 6154418,
+          "met": false,
+          "delta_pct": 144.889297412038
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 211993.5,
+          "expo": 219194.5,
+          "met": true,
+          "delta_pct": -3.285210167225916
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1462.0,
+          "expo": 2127.0,
+          "met": true,
+          "delta_pct": -31.2646920545369
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2368.0,
+          "expo": 4044.0,
+          "met": true,
+          "delta_pct": -41.44411473788329
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1632817.0,
+          "expo": 2262577.5,
+          "met": true,
+          "delta_pct": -27.83376481026617
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 2461604,
+          "expo": 3572662,
+          "met": true,
+          "delta_pct": -31.09888368952899
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1252972,
+          "expo": 1859920,
+          "met": true,
+          "delta_pct": -32.63301647382683
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "max",
+          "v": 3615846,
+          "expo": 4714364,
+          "met": true,
+          "delta_pct": -23.30151002340931
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 150661.0,
+          "expo": 165216.5,
+          "met": true,
+          "delta_pct": -8.809955422127935
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1527.0,
+          "expo": 2194.5,
+          "met": true,
+          "delta_pct": -30.416951469583054
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2256.0,
+          "expo": 4016.0,
+          "met": true,
+          "delta_pct": -43.82470119521913
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "median",
+          "v": 1610330.5,
+          "expo": 1935494.0,
+          "met": true,
+          "delta_pct": -16.80002624652931
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 3479684,
+          "expo": 2586539,
+          "met": false,
+          "delta_pct": 34.53050582264563
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "min",
+          "v": 1248736,
+          "expo": 1537683,
+          "met": true,
+          "delta_pct": -18.79106421804755
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "max",
+          "v": 15544245,
+          "expo": 6260255,
+          "met": false,
+          "delta_pct": 148.30050852561118
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 200532.0,
+          "expo": 194783.0,
+          "met": false,
+          "delta_pct": 2.951489606382496
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "cpu",
+          "metric": "median",
+          "v": 1515.5,
+          "expo": 1862.0,
+          "met": true,
+          "delta_pct": -18.609022556390975
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "rss",
+          "metric": "median",
+          "v": 2612.0,
+          "expo": 4220.0,
+          "met": true,
+          "delta_pct": -38.10426540284361
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "median",
+          "v": 13.77,
+          "expo": 175.054,
+          "met": true,
+          "delta_pct": -92.13385583876975
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 13.86,
+          "expo": 239.244,
+          "met": true,
+          "delta_pct": -94.20675126648945
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "min",
+          "v": 13.66,
+          "expo": 173.106,
+          "met": true,
+          "delta_pct": -92.10888126350328
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "max",
+          "v": 82.722,
+          "expo": 374.573,
+          "met": true,
+          "delta_pct": -77.91565329054684
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 0.049999999999998934,
+          "expo": 1.1770000000000067,
+          "met": true,
+          "delta_pct": -95.75191163976223
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "median",
+          "v": 70.414,
+          "expo": 175.054,
+          "met": true,
+          "delta_pct": -59.7758405977584
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 142.651,
+          "expo": 239.244,
+          "met": true,
+          "delta_pct": -40.3742622594506
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "min",
+          "v": 69.823,
+          "expo": 173.106,
+          "met": true,
+          "delta_pct": -59.664598569662516
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "max",
+          "v": 274.326,
+          "expo": 374.573,
+          "met": true,
+          "delta_pct": -26.7630074778481
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 0.5405000000000015,
+          "expo": 1.1770000000000067,
+          "met": true,
+          "delta_pct": -54.0781648258285
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "metric": "median",
+          "v": 38016.5,
+          "expo": 81581.0,
+          "met": true,
+          "delta_pct": -53.400301540799944
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 129221,
+          "expo": 197242,
+          "met": true,
+          "delta_pct": -34.486062806096065
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "metric": "median",
+          "v": 3482198.0,
+          "expo": 6612100.0,
+          "met": true,
+          "delta_pct": -47.33597495500673
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 4466092,
+          "expo": 8197529,
+          "met": true,
+          "delta_pct": -45.519046044240895
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "metric": "median",
+          "v": 372110.0,
+          "expo": 3317654.5,
+          "met": true,
+          "delta_pct": -88.78394359629672
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 695258,
+          "expo": 4054725,
+          "met": true,
+          "delta_pct": -82.85314047191856
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "metric": "median",
+          "v": 325250.5,
+          "expo": 3318460.5,
+          "met": true,
+          "delta_pct": -90.19875330744482
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 571575,
+          "expo": 4504048,
+          "met": true,
+          "delta_pct": -87.30974891919446
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "median",
+          "v": 3074.5,
+          "expo": 3776.0,
+          "met": true,
+          "delta_pct": -18.577860169491522
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 17536.0,
+          "expo": 5347.0,
+          "met": false,
+          "delta_pct": 227.95960351599027
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 220.5,
+          "expo": 460.5,
+          "met": true,
+          "delta_pct": -52.11726384364821
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "median",
+          "v": 50564.5,
+          "expo": 220781.5,
+          "met": true,
+          "delta_pct": -77.0974923170646
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 587689.0,
+          "expo": 349206.0,
+          "met": false,
+          "delta_pct": 68.29292738383647
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 5443.0,
+          "expo": 16785.0,
+          "met": true,
+          "delta_pct": -67.57223711647305
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "median",
+          "v": 117.3785,
+          "expo": 263.204,
+          "met": true,
+          "delta_pct": -55.40398322213949
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "p95",
+          "v": 233.085,
+          "expo": 455.554,
+          "met": true,
+          "delta_pct": -48.83482528964732
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "metric": "mad",
+          "v": 3.405000000000001,
+          "expo": 28.4465,
+          "met": true,
+          "delta_pct": -88.03016188283269
+        }
+      ],
+      "paired": [
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 63,
+          "worst_delta": -121820
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 60,
+          "worst_delta": 168
+        },
+        {
+          "mode": "v.source",
+          "workload": "quote",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 81,
+          "worst_delta": -2848
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "wall",
+          "n": 100,
+          "losses": 2,
+          "ties": 0,
+          "worst_index": 21,
+          "worst_delta": 6519266
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 3,
+          "ties": 0,
+          "worst_index": 21,
+          "worst_delta": 6596
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 84,
+          "worst_delta": -2520
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "wall",
+          "n": 100,
+          "losses": 3,
+          "ties": 0,
+          "worst_index": 63,
+          "worst_delta": 3991803
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 3,
+          "ties": 0,
+          "worst_index": 63,
+          "worst_delta": 3264
+        },
+        {
+          "mode": "v.source",
+          "workload": "batch5000",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 7,
+          "worst_delta": -2508
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 64,
+          "worst_delta": -314560
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 65,
+          "worst_delta": -968
+        },
+        {
+          "mode": "v.source",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 99,
+          "worst_delta": -2712
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "wall",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 74,
+          "worst_delta": 6338671
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 2,
+          "ties": 0,
+          "worst_index": 74,
+          "worst_delta": 6374
+        },
+        {
+          "mode": "v.source",
+          "workload": "json",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 76,
+          "worst_delta": -2532
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "wall",
+          "n": 100,
+          "losses": 34,
+          "ties": 0,
+          "worst_index": 57,
+          "worst_delta": 1736296
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 34,
+          "ties": 0,
+          "worst_index": 57,
+          "worst_delta": 1754
+        },
+        {
+          "mode": "v.vib",
+          "workload": "quote",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 26,
+          "worst_delta": -1480
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "wall",
+          "n": 100,
+          "losses": 35,
+          "ties": 0,
+          "worst_index": 91,
+          "worst_delta": 1129059
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 33,
+          "ties": 0,
+          "worst_index": 47,
+          "worst_delta": 1583
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 20,
+          "worst_delta": -1380
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "wall",
+          "n": 100,
+          "losses": 6,
+          "ties": 0,
+          "worst_index": 74,
+          "worst_delta": 12799482
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 6,
+          "ties": 0,
+          "worst_index": 74,
+          "worst_delta": 12230
+        },
+        {
+          "mode": "v.vib",
+          "workload": "batch5000",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 4,
+          "worst_delta": -1380
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "wall",
+          "n": 100,
+          "losses": 9,
+          "ties": 0,
+          "worst_index": 64,
+          "worst_delta": 1351834
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 8,
+          "ties": 0,
+          "worst_index": 64,
+          "worst_delta": 1139
+        },
+        {
+          "mode": "v.vib",
+          "workload": "arithmetic",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 0,
+          "worst_delta": -1436
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "wall",
+          "n": 100,
+          "losses": 26,
+          "ties": 0,
+          "worst_index": 69,
+          "worst_delta": 10227821
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "cpu",
+          "n": 100,
+          "losses": 24,
+          "ties": 0,
+          "worst_index": 69,
+          "worst_delta": 10345
+        },
+        {
+          "mode": "v.vib",
+          "workload": "json",
+          "channel": "rss",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 92,
+          "worst_delta": -1400
+        },
+        {
+          "mode": "embedded",
+          "workload": "v",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 94,
+          "worst_delta": -92.76700000000001
+        },
+        {
+          "mode": "embedded",
+          "workload": "v.no-memo",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 49,
+          "worst_delta": -4.806999999999988
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMcp",
+          "channel": "wall",
+          "n": 10000,
+          "losses": 981,
+          "ties": 0,
+          "worst_index": 2390,
+          "worst_delta": 2320501
+        },
+        {
+          "mode": "mcp",
+          "workload": "vMiss",
+          "channel": "wall",
+          "n": 100,
+          "losses": 1,
+          "ties": 0,
+          "worst_index": 34,
+          "worst_delta": 890325
+        },
+        {
+          "mode": "mcp",
+          "workload": "vHit",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 60,
+          "worst_delta": -1624301
+        },
+        {
+          "mode": "mcp",
+          "workload": "vReplay",
+          "channel": "wall",
+          "n": 100,
+          "losses": 0,
+          "ties": 0,
+          "worst_index": 51,
+          "worst_delta": -2065804
+        },
+        {
+          "mode": "varying",
+          "workload": "first",
+          "channel": "wall",
+          "n": 100,
+          "losses": 19,
+          "ties": 1,
+          "worst_index": 2,
+          "worst_delta": 32228.0
+        },
+        {
+          "mode": "varying",
+          "workload": "cold",
+          "channel": "wall",
+          "n": 100,
+          "losses": 13,
+          "ties": 0,
+          "worst_index": 10,
+          "worst_delta": 556022.0
+        },
+        {
+          "mode": "varying",
+          "workload": "hot",
+          "channel": "wall",
+          "n": 100,
+          "losses": 4,
+          "ties": 0,
+          "worst_index": 52,
+          "worst_delta": 214.58799999999997
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "met": 56,
+    "total": 58,
+    "strict": false,
+    "distribution_met": 89,
+    "distribution_total": 97,
+    "metrics": [
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1548258.5,
+        "expo": 3291694.5,
+        "met": true,
+        "delta_pct": -52.96469645041482
+      },
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 2337466,
+        "expo": 4936262,
+        "met": true,
+        "delta_pct": -52.64704345109721
+      },
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1233733,
+        "expo": 2632512,
+        "met": true,
+        "delta_pct": -53.134762538594316
+      },
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "max",
+        "v": 8348225,
+        "expo": 7807389,
+        "met": false,
+        "delta_pct": 6.927232651018156
+      },
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 155143.5,
+        "expo": 311921.0,
+        "met": true,
+        "delta_pct": -50.26192529518691
+      },
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1468.5,
+        "expo": 3126.5,
+        "met": true,
+        "delta_pct": -53.030545338237644
+      },
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2412.0,
+        "expo": 5680.0,
+        "met": true,
+        "delta_pct": -57.53521126760563
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1574708.0,
+        "expo": 3407367.0,
+        "met": true,
+        "delta_pct": -53.78519543095885
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 2590840,
+        "expo": 5038237,
+        "met": true,
+        "delta_pct": -48.57645640727104
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1275916,
+        "expo": 2634655,
+        "met": true,
+        "delta_pct": -51.571799723303435
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "max",
+        "v": 15516150,
+        "expo": 10183996,
+        "met": false,
+        "delta_pct": 52.358170604151844
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 162210.0,
+        "expo": 299071.5,
+        "met": true,
+        "delta_pct": -45.76213380412376
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1500.5,
+        "expo": 3236.0,
+        "met": true,
+        "delta_pct": -53.6310259579728
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2644.0,
+        "expo": 5678.0,
+        "met": true,
+        "delta_pct": -53.43430785487848
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1591117.5,
+        "expo": 3971928.0,
+        "met": true,
+        "delta_pct": -59.940927932228384
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 2859598,
+        "expo": 5926236,
+        "met": true,
+        "delta_pct": -51.7468085982401
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1232042,
+        "expo": 3121054,
+        "met": true,
+        "delta_pct": -60.5248098879417
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "max",
+        "v": 8987234,
+        "expo": 26254909,
+        "met": true,
+        "delta_pct": -65.76931955848714
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 153662.5,
+        "expo": 364173.5,
+        "met": true,
+        "delta_pct": -57.805139583193174
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1524.0,
+        "expo": 3808.5,
+        "met": true,
+        "delta_pct": -59.984245766049625
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2640.0,
+        "expo": 5668.0,
+        "met": true,
+        "delta_pct": -53.422724064925895
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1605404.0,
+        "expo": 3837142.0,
+        "met": true,
+        "delta_pct": -58.161464965330964
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 3005441,
+        "expo": 6487887,
+        "met": true,
+        "delta_pct": -53.67611982144571
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1300303,
+        "expo": 3060755,
+        "met": true,
+        "delta_pct": -57.51691984494022
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "max",
+        "v": 6497355,
+        "expo": 16501476,
+        "met": true,
+        "delta_pct": -60.62561312697119
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 162967.0,
+        "expo": 385679.0,
+        "met": true,
+        "delta_pct": -57.74543078570521
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1536.5,
+        "expo": 3661.0,
+        "met": true,
+        "delta_pct": -58.030592734225614
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2436.0,
+        "expo": 5636.0,
+        "met": true,
+        "delta_pct": -56.777856635911995
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1563517.0,
+        "expo": 3644836.5,
+        "met": true,
+        "delta_pct": -57.10323357440039
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 3016570,
+        "expo": 5972809,
+        "met": true,
+        "delta_pct": -49.49495287728103
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1305510,
+        "expo": 2882751,
+        "met": true,
+        "delta_pct": -54.713050138565556
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "max",
+        "v": 9801851,
+        "expo": 11801668,
+        "met": true,
+        "delta_pct": -16.945206389469693
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 166195.5,
+        "expo": 330510.0,
+        "met": true,
+        "delta_pct": -49.71543977489334
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1480.0,
+        "expo": 3481.5,
+        "met": true,
+        "delta_pct": -57.489587821341374
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2664.0,
+        "expo": 5772.0,
+        "met": true,
+        "delta_pct": -53.84615384615385
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1467734.5,
+        "expo": 1584036.5,
+        "met": true,
+        "delta_pct": -7.342128795643276
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 2389824,
+        "expo": 2652656,
+        "met": true,
+        "delta_pct": -9.90825798746615
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1135388,
+        "expo": 1253983,
+        "met": true,
+        "delta_pct": -9.457464734370403
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "max",
+        "v": 6773163,
+        "expo": 25726317,
+        "met": true,
+        "delta_pct": -73.67223998678085
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 154949.5,
+        "expo": 166055.5,
+        "met": true,
+        "delta_pct": -6.688125355679276
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1389.0,
+        "expo": 1509.0,
+        "met": true,
+        "delta_pct": -7.952286282306165
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2260.0,
+        "expo": 3980.0,
+        "met": true,
+        "delta_pct": -43.21608040201005
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1452617.5,
+        "expo": 1644216.0,
+        "met": true,
+        "delta_pct": -11.652878940479837
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 2248875,
+        "expo": 2686372,
+        "met": true,
+        "delta_pct": -16.285793627986
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1136951,
+        "expo": 1339410,
+        "met": true,
+        "delta_pct": -15.11553594493098
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "max",
+        "v": 7180095,
+        "expo": 4603059,
+        "met": false,
+        "delta_pct": 55.985291520269456
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 151844.0,
+        "expo": 157057.0,
+        "met": true,
+        "delta_pct": -3.319177114041394
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1374.5,
+        "expo": 1556.0,
+        "met": true,
+        "delta_pct": -11.664524421593825
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2364.0,
+        "expo": 3980.0,
+        "met": true,
+        "delta_pct": -40.60301507537688
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1491886.0,
+        "expo": 2201722.5,
+        "met": true,
+        "delta_pct": -32.24005295853587
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 2826148,
+        "expo": 3573252,
+        "met": true,
+        "delta_pct": -20.908237090471093
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1183400,
+        "expo": 1805610,
+        "met": true,
+        "delta_pct": -34.45982244227712
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "max",
+        "v": 15071511,
+        "expo": 13750889,
+        "met": false,
+        "delta_pct": 9.603902700399946
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 163041.0,
+        "expo": 193050.5,
+        "met": true,
+        "delta_pct": -15.544896283614907
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1414.5,
+        "expo": 2122.0,
+        "met": true,
+        "delta_pct": -33.3411875589067
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2372.0,
+        "expo": 4044.0,
+        "met": true,
+        "delta_pct": -41.34520276953511
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1592680.0,
+        "expo": 2245759.5,
+        "met": true,
+        "delta_pct": -29.080562722767066
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 2505014,
+        "expo": 3474001,
+        "met": true,
+        "delta_pct": -27.8925365882163
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1245511,
+        "expo": 1834401,
+        "met": true,
+        "delta_pct": -32.102577353588444
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "max",
+        "v": 7728018,
+        "expo": 5987922,
+        "met": false,
+        "delta_pct": 29.06009797722815
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 165369.5,
+        "expo": 187952.5,
+        "met": true,
+        "delta_pct": -12.015269815511898
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1508.5,
+        "expo": 2162.0,
+        "met": true,
+        "delta_pct": -30.226641998149862
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2254.0,
+        "expo": 4006.0,
+        "met": true,
+        "delta_pct": -43.7343984023964
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "median",
+        "v": 1507773.5,
+        "expo": 1907995.5,
+        "met": true,
+        "delta_pct": -20.976045278932787
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 2938065,
+        "expo": 3100193,
+        "met": true,
+        "delta_pct": -5.229609898480514
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "min",
+        "v": 1161969,
+        "expo": 1493468,
+        "met": true,
+        "delta_pct": -22.19659209303447
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "max",
+        "v": 15544245,
+        "expo": 9741560,
+        "met": false,
+        "delta_pct": 59.56628096526635
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 162145.5,
+        "expo": 187249.0,
+        "met": true,
+        "delta_pct": -13.406480141415978
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "cpu",
+        "metric": "median",
+        "v": 1436.5,
+        "expo": 1830.5,
+        "met": true,
+        "delta_pct": -21.524173723026497
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "rss",
+        "metric": "median",
+        "v": 2612.0,
+        "expo": 4220.0,
+        "met": true,
+        "delta_pct": -38.10426540284361
+      },
+      {
+        "mode": "embedded",
+        "workload": "v",
+        "channel": "wall",
+        "metric": "median",
+        "v": 13.785499999999999,
+        "expo": 174.9385,
+        "met": true,
+        "delta_pct": -92.11980210188152
+      },
+      {
+        "mode": "embedded",
+        "workload": "v",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 21.823,
+        "expo": 282.107,
+        "met": true,
+        "delta_pct": -92.26428270124455
+      },
+      {
+        "mode": "embedded",
+        "workload": "v",
+        "channel": "wall",
+        "metric": "min",
+        "v": 13.63,
+        "expo": 172.405,
+        "met": true,
+        "delta_pct": -92.09419680403701
+      },
+      {
+        "mode": "embedded",
+        "workload": "v",
+        "channel": "wall",
+        "metric": "max",
+        "v": 92.977,
+        "expo": 1431.576,
+        "met": true,
+        "delta_pct": -93.50526971673176
+      },
+      {
+        "mode": "embedded",
+        "workload": "v",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 0.07450000000000045,
+        "expo": 1.8230000000000075,
+        "met": true,
+        "delta_pct": -95.91332967635763
+      },
+      {
+        "mode": "embedded",
+        "workload": "v.no-memo",
+        "channel": "wall",
+        "metric": "median",
+        "v": 71.13,
+        "expo": 174.9385,
+        "met": true,
+        "delta_pct": -59.339996627386206
+      },
+      {
+        "mode": "embedded",
+        "workload": "v.no-memo",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 155.65,
+        "expo": 282.107,
+        "met": true,
+        "delta_pct": -44.8258993927836
+      },
+      {
+        "mode": "embedded",
+        "workload": "v.no-memo",
+        "channel": "wall",
+        "metric": "min",
+        "v": 65.547,
+        "expo": 172.405,
+        "met": true,
+        "delta_pct": -61.98080102085206
+      },
+      {
+        "mode": "embedded",
+        "workload": "v.no-memo",
+        "channel": "wall",
+        "metric": "max",
+        "v": 326.112,
+        "expo": 1431.576,
+        "met": true,
+        "delta_pct": -77.22007074720447
+      },
+      {
+        "mode": "embedded",
+        "workload": "v.no-memo",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 1.2970000000000041,
+        "expo": 1.8230000000000075,
+        "met": true,
+        "delta_pct": -28.853538123971546
+      },
+      {
+        "mode": "mcp",
+        "workload": "vMcp",
+        "channel": "wall",
+        "metric": "median",
+        "v": 42743.0,
+        "expo": 88475.5,
+        "met": true,
+        "delta_pct": -51.689450751903074
+      },
+      {
+        "mode": "mcp",
+        "workload": "vMcp",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 129882,
+        "expo": 196871,
+        "met": true,
+        "delta_pct": -34.02685006933475
+      },
+      {
+        "mode": "mcp",
+        "workload": "vMiss",
+        "channel": "wall",
+        "metric": "median",
+        "v": 3863812.5,
+        "expo": 7032427.0,
+        "met": true,
+        "delta_pct": -45.05719718100166
+      },
+      {
+        "mode": "mcp",
+        "workload": "vMiss",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 7164932,
+        "expo": 11213392,
+        "met": true,
+        "delta_pct": -36.10379446290649
+      },
+      {
+        "mode": "mcp",
+        "workload": "vHit",
+        "channel": "wall",
+        "metric": "median",
+        "v": 386095.5,
+        "expo": 3530899.5,
+        "met": true,
+        "delta_pct": -89.06523677606796
+      },
+      {
+        "mode": "mcp",
+        "workload": "vHit",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 895044,
+        "expo": 5963206,
+        "met": true,
+        "delta_pct": -84.99055709294632
+      },
+      {
+        "mode": "mcp",
+        "workload": "vReplay",
+        "channel": "wall",
+        "metric": "median",
+        "v": 329748.0,
+        "expo": 3550341.5,
+        "met": true,
+        "delta_pct": -90.71221740218512
+      },
+      {
+        "mode": "mcp",
+        "workload": "vReplay",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 739979,
+        "expo": 6416365,
+        "met": true,
+        "delta_pct": -88.4673175544097
+      },
+      {
+        "mode": "varying",
+        "workload": "first",
+        "channel": "wall",
+        "metric": "median",
+        "v": 3325.0,
+        "expo": 4031.0,
+        "met": true,
+        "delta_pct": -17.514264450508556
+      },
+      {
+        "mode": "varying",
+        "workload": "first",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 8212.0,
+        "expo": 6189.0,
+        "met": false,
+        "delta_pct": 32.68702536758765
+      },
+      {
+        "mode": "varying",
+        "workload": "first",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 300.5,
+        "expo": 636.0,
+        "met": true,
+        "delta_pct": -52.75157232704403
+      },
+      {
+        "mode": "varying",
+        "workload": "cold",
+        "channel": "wall",
+        "metric": "median",
+        "v": 52939.0,
+        "expo": 233560.5,
+        "met": true,
+        "delta_pct": -77.33392418666683
+      },
+      {
+        "mode": "varying",
+        "workload": "cold",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 589862.0,
+        "expo": 401574.0,
+        "met": false,
+        "delta_pct": 46.88749769656402
+      },
+      {
+        "mode": "varying",
+        "workload": "cold",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 6766.0,
+        "expo": 25608.0,
+        "met": true,
+        "delta_pct": -73.5785691971259
+      },
+      {
+        "mode": "varying",
+        "workload": "hot",
+        "channel": "wall",
+        "metric": "median",
+        "v": 116.151,
+        "expo": 252.959,
+        "met": true,
+        "delta_pct": -54.08307275092012
+      },
+      {
+        "mode": "varying",
+        "workload": "hot",
+        "channel": "wall",
+        "metric": "p95",
+        "v": 243.119,
+        "expo": 404.137,
+        "met": true,
+        "delta_pct": -39.842429671126375
+      },
+      {
+        "mode": "varying",
+        "workload": "hot",
+        "channel": "wall",
+        "metric": "mad",
+        "v": 4.0504999999999995,
+        "expo": 17.72099999999999,
+        "met": true,
+        "delta_pct": -77.14293775746287
+      }
+    ],
+    "paired": [
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "wall",
+        "n": 300,
+        "losses": 3,
+        "ties": 0,
+        "worst_index": 39,
+        "worst_delta": 5031230
+      },
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 4,
+        "ties": 0,
+        "worst_index": 39,
+        "worst_delta": 5049
+      },
+      {
+        "mode": "v.source",
+        "workload": "quote",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 90,
+        "worst_delta": -2772
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "wall",
+        "n": 300,
+        "losses": 10,
+        "ties": 0,
+        "worst_index": 104,
+        "worst_delta": 11463459
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 14,
+        "ties": 0,
+        "worst_index": 104,
+        "worst_delta": 11381
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 172,
+        "worst_delta": -2464
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "wall",
+        "n": 300,
+        "losses": 8,
+        "ties": 0,
+        "worst_index": 4,
+        "worst_delta": 5456445
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 8,
+        "ties": 0,
+        "worst_index": 4,
+        "worst_delta": 5469
+      },
+      {
+        "mode": "v.source",
+        "workload": "batch5000",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 62,
+        "worst_delta": -2464
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "n": 300,
+        "losses": 4,
+        "ties": 0,
+        "worst_index": 178,
+        "worst_delta": 1805980
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 5,
+        "ties": 0,
+        "worst_index": 10,
+        "worst_delta": 1959
+      },
+      {
+        "mode": "v.source",
+        "workload": "arithmetic",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 51,
+        "worst_delta": -2584
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "wall",
+        "n": 300,
+        "losses": 7,
+        "ties": 0,
+        "worst_index": 274,
+        "worst_delta": 6338671
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 9,
+        "ties": 0,
+        "worst_index": 274,
+        "worst_delta": 6374
+      },
+      {
+        "mode": "v.source",
+        "workload": "json",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 108,
+        "worst_delta": -2484
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "wall",
+        "n": 300,
+        "losses": 103,
+        "ties": 0,
+        "worst_index": 156,
+        "worst_delta": 5220117
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 103,
+        "ties": 0,
+        "worst_index": 156,
+        "worst_delta": 5179
+      },
+      {
+        "mode": "v.vib",
+        "workload": "quote",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 104,
+        "worst_delta": -1480
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "wall",
+        "n": 300,
+        "losses": 87,
+        "ties": 0,
+        "worst_index": 156,
+        "worst_delta": 5226527
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 83,
+        "ties": 0,
+        "worst_index": 156,
+        "worst_delta": 5160
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 40,
+        "worst_delta": -1360
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "wall",
+        "n": 300,
+        "losses": 25,
+        "ties": 0,
+        "worst_index": 274,
+        "worst_delta": 12799482
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 20,
+        "ties": 0,
+        "worst_index": 274,
+        "worst_delta": 12230
+      },
+      {
+        "mode": "v.vib",
+        "workload": "batch5000",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 170,
+        "worst_delta": -1368
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "wall",
+        "n": 300,
+        "losses": 23,
+        "ties": 0,
+        "worst_index": 39,
+        "worst_delta": 5650326
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 22,
+        "ties": 0,
+        "worst_index": 170,
+        "worst_delta": 5136
+      },
+      {
+        "mode": "v.vib",
+        "workload": "arithmetic",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 63,
+        "worst_delta": -1432
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "wall",
+        "n": 300,
+        "losses": 51,
+        "ties": 0,
+        "worst_index": 269,
+        "worst_delta": 10227821
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "cpu",
+        "n": 300,
+        "losses": 51,
+        "ties": 0,
+        "worst_index": 269,
+        "worst_delta": 10345
+      },
+      {
+        "mode": "v.vib",
+        "workload": "json",
+        "channel": "rss",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 19,
+        "worst_delta": -1388
+      },
+      {
+        "mode": "embedded",
+        "workload": "v",
+        "channel": "wall",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 167,
+        "worst_delta": -80.68
+      },
+      {
+        "mode": "embedded",
+        "workload": "v.no-memo",
+        "channel": "wall",
+        "n": 300,
+        "losses": 6,
+        "ties": 0,
+        "worst_index": 70,
+        "worst_delta": 152.455
+      },
+      {
+        "mode": "mcp",
+        "workload": "vMcp",
+        "channel": "wall",
+        "n": 30000,
+        "losses": 2708,
+        "ties": 0,
+        "worst_index": 17900,
+        "worst_delta": 17357401
+      },
+      {
+        "mode": "mcp",
+        "workload": "vMiss",
+        "channel": "wall",
+        "n": 300,
+        "losses": 9,
+        "ties": 0,
+        "worst_index": 177,
+        "worst_delta": 6913641
+      },
+      {
+        "mode": "mcp",
+        "workload": "vHit",
+        "channel": "wall",
+        "n": 300,
+        "losses": 1,
+        "ties": 0,
+        "worst_index": 166,
+        "worst_delta": 117874
+      },
+      {
+        "mode": "mcp",
+        "workload": "vReplay",
+        "channel": "wall",
+        "n": 300,
+        "losses": 0,
+        "ties": 0,
+        "worst_index": 166,
+        "worst_delta": -1801764
+      },
+      {
+        "mode": "varying",
+        "workload": "first",
+        "channel": "wall",
+        "n": 300,
+        "losses": 88,
+        "ties": 3,
+        "worst_index": 202,
+        "worst_delta": 32228.0
+      },
+      {
+        "mode": "varying",
+        "workload": "cold",
+        "channel": "wall",
+        "n": 300,
+        "losses": 29,
+        "ties": 0,
+        "worst_index": 24,
+        "worst_delta": 2026425.0
+      },
+      {
+        "mode": "varying",
+        "workload": "hot",
+        "channel": "wall",
+        "n": 300,
+        "losses": 16,
+        "ties": 0,
+        "worst_index": 34,
+        "worst_delta": 3066.973
+      }
+    ]
+  },
+  "workers": {
+    "vCli": {
+      "samples": 30000,
+      "medianNs": 20189.0,
+      "p95Ns": 54501
+    },
+    "vMcp": {
+      "samples": 30000,
+      "medianNs": 42743.0,
+      "p95Ns": 129882
+    },
+    "linkedMcp": {
+      "samples": 30000,
+      "medianNs": 88475.5,
+      "p95Ns": 196871
+    },
+    "nodeCli": {
+      "samples": 30000,
+      "medianNs": 26319.0,
+      "p95Ns": 93468
+    },
+    "expoMiss": {
+      "samples": 300,
+      "medianNs": 7032427.0,
+      "p95Ns": 11213392
+    },
+    "expoHit": {
+      "samples": 300,
+      "medianNs": 3530899.5,
+      "p95Ns": 5963206
+    },
+    "expoReplay": {
+      "samples": 300,
+      "medianNs": 3550341.5,
+      "p95Ns": 6416365
+    },
+    "vMiss": {
+      "samples": 300,
+      "medianNs": 3863812.5,
+      "p95Ns": 7164932
+    },
+    "vHit": {
+      "samples": 300,
+      "medianNs": 386095.5,
+      "p95Ns": 895044
+    },
+    "vReplay": {
+      "samples": 300,
+      "medianNs": 329748.0,
+      "p95Ns": 739979
+    }
+  },
+  "changing": {
+    "v": {
+      "coldNs": {
+        "samples": 300,
+        "medianNs": 52939.0,
+        "p95Ns": 589862.0
+      },
+      "firstNs": {
+        "samples": 300,
+        "medianNs": 3325.0,
+        "p95Ns": 8212.0
+      },
+      "hotNs": {
+        "samples": 300,
+        "medianNs": 116.151,
+        "p95Ns": 243.119
+      }
+    },
+    "expo": {
+      "coldNs": {
+        "samples": 300,
+        "medianNs": 233560.5,
+        "p95Ns": 401574.0
+      },
+      "firstNs": {
+        "samples": 300,
+        "medianNs": 4031.0,
+        "p95Ns": 6189.0
+      },
+      "hotNs": {
+        "samples": 300,
+        "medianNs": 252.959,
+        "p95Ns": 404.137
+      }
+    },
+    "node": {
+      "coldNs": {
+        "samples": 300,
+        "medianNs": 1046973.0,
+        "p95Ns": 2276696.0
+      },
+      "firstNs": {
+        "samples": 300,
+        "medianNs": 5493.0,
+        "p95Ns": 8934.0
+      },
+      "hotNs": {
+        "samples": 300,
+        "medianNs": 264.9465,
+        "p95Ns": 466.259
+      }
+    }
+  }
+}
